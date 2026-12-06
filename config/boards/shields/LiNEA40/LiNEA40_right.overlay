@@ -1,4 +1,5 @@
 #include "LiNEA40.dtsi"
+#include <input/processors.dtsi>
 &default_transform {
     col-offset = <6>;
 };
@@ -11,6 +12,15 @@
         , <&xiao_d 7 GPIO_ACTIVE_HIGH>  //col3-D7
         , <&gpio0 10 GPIO_ACTIVE_HIGH>  //col4-NFC2
         ;
+};
+
+//2026.12.7 AML setting
+&zip_temp_layer {
+    excluded-positions = <
+        7 // I
+        16 // J
+        18 // K
+    >;
 };
 
 / {
