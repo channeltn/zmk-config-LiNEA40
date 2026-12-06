@@ -57,7 +57,7 @@
         layers = <SCROLL>;
         input-processors =
             <&zip_xy_transform INPUT_TRANSFORM_Y_INVERT>,
-            //スクロール方向を逆転,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+            //スクロール方向を逆転,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
             <&zip_xy_to_scroll_mapper>;
     };
 };
@@ -182,7 +182,7 @@
     };
 
     macros {
-        BTWinW_lay5: BTWinW_lay0 {
+        BTWinW_lay6: BTWinW_lay0 {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
             bindings = <&bt BT_SEL 0>, <&macro_wait_time 200>, <&to 6>;
@@ -190,7 +190,7 @@
             label = "BTWIN1_LAY0";
         };
 
-        BTMac_lay7: BTMac_lay3 {
+        BTMac_lay8: BTMac_lay3 {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
             bindings = <&bt BT_SEL 1>, <&macro_wait_time 200>, <&to 8>;
@@ -198,7 +198,7 @@
             label = "BTMAC_LAY3";
         };
 
-        BTWinP_lay5: BTWin2_lay0 {
+        BTWinP_lay6: BTWin2_lay0 {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
             bindings = <&bt BT_SEL 2>, <&macro_wait_time 200>, <&to 6>;
@@ -206,7 +206,7 @@
             label = "BTWIN2_LAY0";
         };
 
-        BTiPad_lay7: BTiPad_layer3 {
+        BTiPad_lay8: BTiPad_layer3 {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
             bindings = <&bt BT_SEL 3>, <&macro_wait_time 200>, <&to 8>;
@@ -232,7 +232,7 @@
             bindings = <
 &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4                    &trans  &trans  &trans  &trans  &trans
 &to 6         &to 8         &to 6         &to 8         &trans                          &trans  &trans  &trans  &trans  &trans
-&BTWinW_lay5  &BTMac_lay7   &BTWinP_lay5  &BTiPad_lay7  &trans                          &trans  &trans  &trans  &trans  &trans
+&BTWinW_lay6  &BTMac_lay8   &BTWinP_lay6  &BTiPad_lay8  &trans                          &trans  &trans  &trans  &trans  &trans
 &trans        &trans        &trans        &trans        &trans        &trans    &trans  &trans          &trans  &trans  &trans
             >;
         };
