@@ -21,7 +21,7 @@
         16 // J
         18 // K
     >;
-    require-prior-idle-ms = <200>;
+    require-prior-idle-ms = <250>;
 };
 
 / {
