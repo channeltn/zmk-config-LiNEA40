@@ -57,7 +57,7 @@
         layers = <SCROLL>;
         input-processors =
             <&zip_xy_transform INPUT_TRANSFORM_Y_INVERT>,
-            //スクロール方向を逆転,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+            //スクロール方向を逆転,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
             <&zip_xy_to_scroll_mapper>;
     };
 };
@@ -296,6 +296,15 @@
 &trans         &kp LS(LC(TAB))  &kp LS(LG(T))     &kp LC(TAB)    &kp SPACE                            &kp LC(K)     &kp LA(LEFT)            &trans   &trans             &kp LA(RIGHT)
 &trans         &kp LG(LEFT)     &trans            &kp LG(RIGHT)  &kp LC(LG(SPACE))                    &kp LC(SEMI)  &ForwardWordDelete_Mac  &trans   &trans             &kp LA(DELETE)
 &trans         &trans           &trans            &trans         &trans             &trans    &trans  &trans                                &trans   &trans             &trans
+            >;
+        };
+
+        Snp {
+            bindings = <
+&trans  &trans  &trans  &trans  &trans                    &trans  &trans    &mkp MB3  &trans    &trans
+&trans  &trans  &trans  &trans  &trans                    &trans  &mkp MB1  &trans    &mkp MB2  &trans
+&trans  &trans  &trans  &trans  &trans                    &trans  &trans    &trans    &trans    &trans
+&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans            &trans    &trans    &trans
             >;
         };
     };
