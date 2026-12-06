@@ -57,7 +57,7 @@
         layers = <SCROLL>;
         input-processors =
             <&zip_xy_transform INPUT_TRANSFORM_Y_INVERT>,
-            //スクロール方向を逆転,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+            //スクロール方向を逆転,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
             <&zip_xy_to_scroll_mapper>;
     };
 };
@@ -230,10 +230,10 @@
 
         Num {
             bindings = <
-&trans  &trans  &trans  &trans  &trans                    &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans                    &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans                    &trans  &trans  &trans  &trans  &trans
-&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans          &trans  &trans  &trans
+&kp KP_N1  &kp KP_N2  &kp KP_N3  &kp KP_N4  &kp KP_N5                    &kp KP_N6     &kp KP_N7  &kp KP_N8  &kp KP_N9  &kp KP_N0
+&trans     &trans     &trans     &trans     &trans                       &kp SLASH     &kp KP_N4  &kp KP_N5  &kp KP_N6  &kp MINUS
+&trans     &trans     &trans     &trans     &trans                       &kp ASTERISK  &kp KP_N1  &kp KP_N2  &kp KP_N3  &kp PLUS
+&trans     &trans     &trans     &trans     &trans     &trans    &trans  &kp EQUAL                &trans     &trans     &trans
             >;
         };
 
