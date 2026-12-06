@@ -33,6 +33,12 @@
     acceleration-exponent = <0>;
 };
 
+//2026.12.7 AML Setting
+
+&mkp_input_listener {
+    input-processors = <&zip_temp_layer 1 250>;
+};
+
 / {
     input_processors {
         zip_wheel_scaler: zip_wheel_scaler {
