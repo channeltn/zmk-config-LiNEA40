@@ -18,6 +18,8 @@
         compatible = "zmk,input-listener";
         device = <&trackball>;
 
+        //2026.12.7 AML setting
+        input-processors = <&zip_temp_layer 5 10000>;
     };
 };
 
