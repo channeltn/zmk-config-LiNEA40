@@ -57,7 +57,7 @@
         layers = <SCROLL>;
         input-processors =
             <&zip_xy_transform INPUT_TRANSFORM_Y_INVERT>,
-            //スクロール方向を逆転,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+            //スクロール方向を逆転,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
             <&zip_xy_to_scroll_mapper>;
     };
 };
@@ -68,12 +68,12 @@
 
         Backspace {
             bindings = <&kp BACKSPACE>;
-            key-positions = <7 8>;
+            key-positions = <12 13>;
         };
 
         Delete {
             bindings = <&kp DELETE>;
-            key-positions = <28 27>;
+            key-positions = <16 17>;
         };
 
         Tab {
@@ -86,14 +86,29 @@
             key-positions = <1 2>;
         };
 
-        Home {
-            bindings = <&kp HOME>;
-            key-positions = <20 21>;
+        Semicolon {
+            bindings = <&kp SEMICOLON>;
+            key-positions = <6 7>;
         };
 
-        End {
-            bindings = <&kp END>;
-            key-positions = <29 28>;
+        Colon {
+            bindings = <&kp COLON>;
+            key-positions = <26 27>;
+        };
+
+        Dquote {
+            bindings = <&kp DOUBLE_QUOTES>;
+            key-positions = <8 7>;
+        };
+
+        SnipeMode {
+            bindings = <&mo 2>;
+            key-positions = <18 19>;
+        };
+
+        AdjustMode {
+            bindings = <&none>;
+            key-positions = <34 37>;
         };
     };
 
@@ -165,7 +180,7 @@
         BTWinW_lay5: BTWinW_lay0 {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&bt BT_SEL 0>, <&macro_wait_time 200>, <&to 5>;
+            bindings = <&bt BT_SEL 0>, <&macro_wait_time 200>, <&to 6>;
 
             label = "BTWIN1_LAY0";
         };
@@ -173,7 +188,7 @@
         BTMac_lay7: BTMac_lay3 {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&bt BT_SEL 1>, <&macro_wait_time 200>, <&to 7>;
+            bindings = <&bt BT_SEL 1>, <&macro_wait_time 200>, <&to 8>;
 
             label = "BTMAC_LAY3";
         };
@@ -181,7 +196,7 @@
         BTWinP_lay5: BTWin2_lay0 {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&bt BT_SEL 2>, <&macro_wait_time 200>, <&to 5>;
+            bindings = <&bt BT_SEL 2>, <&macro_wait_time 200>, <&to 6>;
 
             label = "BTWIN2_LAY0";
         };
@@ -189,7 +204,7 @@
         BTiPad_lay7: BTiPad_layer3 {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&bt BT_SEL 3>, <&macro_wait_time 200>, <&to 7>;
+            bindings = <&bt BT_SEL 3>, <&macro_wait_time 200>, <&to 8>;
 
             label = "BTIPAD_LAYER3";
         };
@@ -211,7 +226,7 @@
         Adj {
             bindings = <
 &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4                    &trans  &trans  &trans  &trans  &trans
-&to 5         &to 7         &to 5         &to 7         &trans                          &trans  &trans  &trans  &trans  &trans
+&to 6         &to 8         &to 6         &to 8         &trans                          &trans  &trans  &trans  &trans  &trans
 &BTWinW_lay5  &BTMac_lay7   &BTWinP_lay5  &BTiPad_lay7  &trans                          &trans  &trans  &trans  &trans  &trans
 &trans        &trans        &trans        &trans        &trans        &trans    &trans  &trans          &trans  &trans  &trans
             >;
@@ -226,6 +241,15 @@
             >;
 
             sensor-bindings = <&mouse_scrl SCRL_DOWN SCRL_UP>;
+        };
+
+        Snp {
+            bindings = <
+&trans  &trans  &trans  &trans  &trans                    &trans  &trans    &mkp MB3  &trans    &trans
+&trans  &trans  &trans  &trans  &trans                    &trans  &mkp MB1  &trans    &mkp MB2  &trans
+&trans  &trans  &trans  &trans  &trans                    &trans  &trans    &trans    &trans    &trans
+&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans            &trans    &trans    &trans
+            >;
         };
 
         Num {
@@ -264,7 +288,7 @@
 &kp Q              &kp W            &kp E            &kp R                &kp T                                   &kp Y             &kp U                 &kp I             &kp O             &kp P
 &hml LEFT_SHIFT A  &hml LEFT_GUI S  &hml LEFT_ALT D  &hml LEFT_CONTROL F  &kp G                                   &kp H             &hmr RIGHT_CONTROL J  &hmr RIGHT_ALT K  &hmr RIGHT_GUI L  &hmr RIGHT_SHIFT MINUS
 &kp Z              &kp X            &kp C            &kp V                &kp B                                   &kp N             &kp M                 &kp COMMA         &kp PERIOD        &kp QUESTION
-&trans             &trans           &trans           &trans               &lt 2 LANGUAGE_2  &lt 6 SPACE    &mo 3  &lt 4 LANGUAGE_1                        &trans            &trans            &trans
+&trans             &trans           &trans           &trans               &lt 3 LANGUAGE_2  &lt 7 SPACE    &mo 4  &lt 5 LANGUAGE_1                        &trans            &trans            &trans
             >;
 
             sensor-bindings = <&mouse_scrl SCRL_DOWN SCRL_UP>;
@@ -284,7 +308,7 @@
 &kp Q              &kp W                &kp E            &kp R            &kp T                                   &kp Y             &kp U             &kp I             &kp O                 &kp P
 &hml LEFT_SHIFT A  &hml LEFT_CONTROL S  &hml LEFT_ALT D  &hml LEFT_GUI F  &kp G                                   &kp H             &hmr RIGHT_GUI J  &hmr RIGHT_ALT K  &hmr RIGHT_CONTROL L  &hmr RIGHT_SHIFT MINUS
 &kp Z              &kp X                &kp C            &kp V            &kp B                                   &kp N             &kp M             &kp COMMA         &kp PERIOD            &kp QUESTION
-&trans             &trans               &trans           &trans           &lt 2 LANGUAGE_2  &lt 8 SPACE    &mo 3  &lt 4 LANGUAGE_1                    &trans            &trans                &trans
+&trans             &trans               &trans           &trans           &lt 3 LANGUAGE_2  &lt 9 SPACE    &mo 4  &lt 5 LANGUAGE_1                    &trans            &trans                &trans
             >;
 
             sensor-bindings = <&mouse_scrl SCRL_DOWN SCRL_UP>;
@@ -296,15 +320,6 @@
 &trans         &kp LS(LC(TAB))  &kp LS(LG(T))     &kp LC(TAB)    &kp SPACE                            &kp LC(K)     &kp LA(LEFT)            &trans   &trans             &kp LA(RIGHT)
 &trans         &kp LG(LEFT)     &trans            &kp LG(RIGHT)  &kp LC(LG(SPACE))                    &kp LC(SEMI)  &ForwardWordDelete_Mac  &trans   &trans             &kp LA(DELETE)
 &trans         &trans           &trans            &trans         &trans             &trans    &trans  &trans                                &trans   &trans             &trans
-            >;
-        };
-
-        Snp {
-            bindings = <
-&trans  &trans  &trans  &trans  &trans                    &trans  &trans    &mkp MB3  &trans    &trans
-&trans  &trans  &trans  &trans  &trans                    &trans  &mkp MB1  &trans    &mkp MB2  &trans
-&trans  &trans  &trans  &trans  &trans                    &trans  &trans    &trans    &trans    &trans
-&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans            &trans    &trans    &trans
             >;
         };
     };
