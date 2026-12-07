@@ -65,6 +65,16 @@
     };
 };
 
+//2026.12.7 AML option
+&zip_temp_layer {
+    excluded-positions = <
+        7 // I
+        16 // J
+        18 // K
+    >;
+    require-prior-idle-ms = <250>;
+};
+
 / {
     combos {
         compatible = "zmk,combos";
