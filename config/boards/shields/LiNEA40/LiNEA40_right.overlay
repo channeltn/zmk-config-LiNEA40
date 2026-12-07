@@ -14,11 +14,23 @@
         ;
 };
 
+//2026.12.7 AML setting
+&zip_temp_layer {
+    excluded-positions = <
+        7 // I
+        16 // J
+        18 // K
+    >;
+    require-prior-idle-ms = <250>;
+};
+
 / {
     trackball_listener {
         compatible = "zmk,input-listener";
         device = <&trackball>;
 
+        //2026.12.7 AML setting
+        input-processors = <&zip_temp_layer 1 10000>;
     };
 };
 
@@ -58,7 +70,7 @@
         reg = <0>;
         spi-max-frequency = <2000000>;
         irq-gpios = <&xiao_d 6 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>; //MOT-D6
-        //automouse-layer = <1>;
+        automouse-layer = <1>;
         snipe-layers = <8>;
         //scroll-layers = <5>;
         //scroll-layers = <4 5 6>;
