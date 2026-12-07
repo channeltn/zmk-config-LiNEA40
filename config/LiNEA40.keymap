@@ -60,8 +60,6 @@
             //スクロール方向を逆転,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
             <&zip_xy_to_scroll_mapper>;
     };
-    //2026.12.7 AML enabled
-    input-processors = <&zip_temp_layer 1 1000>;
 };
 
 / {
