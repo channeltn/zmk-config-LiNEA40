@@ -15,6 +15,11 @@
 #define SCROLL 5
 #define WIRELESS 6
 
+//2026.12.7 AML enabled
+&trackball_listener {
+    input-processors = <&zip_temp_layer 1 1500>;
+};
+
 //mouse cursol
 
 &mmv {
