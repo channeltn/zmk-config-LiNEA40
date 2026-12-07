@@ -14,23 +14,11 @@
         ;
 };
 
-//2026.12.7 AML setting
-&zip_temp_layer {
-    excluded-positions = <
-        7 // I
-        16 // J
-        18 // K
-    >;
-    require-prior-idle-ms = <250>;
-};
-
 / {
     trackball_listener {
         compatible = "zmk,input-listener";
         device = <&trackball>;
 
-        //2026.12.7 AML setting
-        input-processors = <&zip_temp_layer 1 10000>;
     };
 };
 
