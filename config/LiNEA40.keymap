@@ -51,9 +51,6 @@
 };
 
 &trackball_listener {
-    //2026.12.7 AML enabled
-    input-processors = <&zip_temp_layer 1 1500>;
-
     scroller {
         layers = <5>;
         input-processors =
