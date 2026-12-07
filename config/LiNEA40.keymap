@@ -52,6 +52,16 @@
     };
 };
 
+//2026.12.7 AML setting
+&zip_temp_layer {
+    require-prior-idle-ms = <200>;
+    excluded-positions = <
+        7 // I
+        16 // J
+        18 // K
+    >;
+};
+
 &trackball_listener {
     scroller {
         layers = <SCROLL>;
@@ -59,8 +69,8 @@
             <&zip_xy_transform INPUT_TRANSFORM_Y_INVERT>,
             //スクロール方向を逆転,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
             <&zip_xy_to_scroll_mapper>;
-            //2026.12.7 AML setting
-            input-processors = <&zip_temp_layer 1 10000>;
+        //2026.12.7 AML setting
+        input-processors = <&zip_temp_layer 1 1000>;
     };
 };
 
