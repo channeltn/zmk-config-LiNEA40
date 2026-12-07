@@ -35,9 +35,7 @@
 
 //2026.12.7 AML Setting
 
-&mkp_input_listener {
-    input-processors = <&zip_temp_layer 1 250>;
-};
+&mkp_input_listener { input-processors = <&zip_temp_layer 1 250>; };
 
 / {
     input_processors {
@@ -63,7 +61,7 @@
         layers = <SCROLL>;
         input-processors =
             <&zip_xy_transform INPUT_TRANSFORM_Y_INVERT>,
-            //スクロール方向を逆転,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+            //スクロール方向を逆転,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
             <&zip_xy_to_scroll_mapper>;
     };
 };
@@ -108,7 +106,7 @@
         };
 
         SnipeMode {
-            bindings = <&mo 2>;
+            bindings = <&mo 9>;
             key-positions = <10 11>;
         };
 
@@ -191,7 +189,7 @@
         BTWinW_lay6: BTWinW_lay0 {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&bt BT_SEL 0>, <&macro_wait_time 200>, <&to 6>;
+            bindings = <&bt BT_SEL 0>, <&macro_wait_time 200>, <&to 0>;
 
             label = "BTWIN1_LAY0";
         };
@@ -199,7 +197,7 @@
         BTMac_lay8: BTMac_lay3 {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&bt BT_SEL 1>, <&macro_wait_time 200>, <&to 8>;
+            bindings = <&bt BT_SEL 1>, <&macro_wait_time 200>, <&to 2>;
 
             label = "BTMAC_LAY3";
         };
@@ -207,7 +205,7 @@
         BTWinP_lay6: BTWin2_lay0 {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&bt BT_SEL 2>, <&macro_wait_time 200>, <&to 6>;
+            bindings = <&bt BT_SEL 2>, <&macro_wait_time 200>, <&to 0>;
 
             label = "BTWIN2_LAY0";
         };
@@ -215,7 +213,7 @@
         BTiPad_lay8: BTiPad_layer3 {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&bt BT_SEL 3>, <&macro_wait_time 200>, <&to 8>;
+            bindings = <&bt BT_SEL 3>, <&macro_wait_time 200>, <&to 2>;
 
             label = "BTIPAD_LAYER3";
         };
@@ -234,13 +232,15 @@
     keymap {
         compatible = "zmk,keymap";
 
-        Adj {
+        Win {
             bindings = <
-&bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4                    &trans  &trans  &trans  &trans  &trans
-&to 6         &to 8         &to 6         &to 8         &trans                          &trans  &trans  &trans  &trans  &trans
-&BTWinW_lay6  &BTMac_lay8   &BTWinP_lay6  &BTiPad_lay8  &trans                          &trans  &trans  &trans  &trans  &trans
-&trans        &trans        &trans        &trans        &trans        &trans    &trans  &trans          &trans  &trans  &trans
+&kp Q              &kp W            &kp E            &kp R                &kp T                                   &kp Y             &kp U                 &kp I             &kp O             &kp P
+&hml LEFT_SHIFT A  &hml LEFT_GUI S  &hml LEFT_ALT D  &hml LEFT_CONTROL F  &kp G                                   &kp H             &hmr RIGHT_CONTROL J  &hmr RIGHT_ALT K  &hmr RIGHT_GUI L  &hmr RIGHT_SHIFT MINUS
+&kp Z              &kp X            &kp C            &kp V                &kp B                                   &kp N             &kp M                 &kp COMMA         &kp PERIOD        &kp QUESTION
+&trans             &trans           &trans           &trans               &lt 5 LANGUAGE_2  &lt 3 SPACE    &mo 6  &lt 7 LANGUAGE_1                        &trans            &trans            &trans
             >;
+
+            sensor-bindings = <&mouse_scrl SCRL_DOWN SCRL_UP>;
         };
 
         Mse {
@@ -254,15 +254,33 @@
             sensor-bindings = <&mouse_scrl SCRL_DOWN SCRL_UP>;
         };
 
-        Snp {
+        Mac {
             bindings = <
-&trans  &trans  &trans  &trans  &trans                    &trans  &trans    &mkp MB3  &trans    &trans
-&trans  &trans  &trans  &trans  &trans                    &trans  &mkp MB1  &trans    &mkp MB2  &trans
-&trans  &trans  &trans  &trans  &trans                    &trans  &trans    &trans    &trans    &trans
-&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans            &trans    &trans    &trans
+&kp Q              &kp W                &kp E            &kp R            &kp T                                   &kp Y             &kp U             &kp I             &kp O                 &kp P
+&hml LEFT_SHIFT A  &hml LEFT_CONTROL S  &hml LEFT_ALT D  &hml LEFT_GUI F  &kp G                                   &kp H             &hmr RIGHT_GUI J  &hmr RIGHT_ALT K  &hmr RIGHT_CONTROL L  &hmr RIGHT_SHIFT MINUS
+&kp Z              &kp X                &kp C            &kp V            &kp B                                   &kp N             &kp M             &kp COMMA         &kp PERIOD            &kp QUESTION
+&trans             &trans               &trans           &trans           &lt 5 LANGUAGE_2  &lt 4 SPACE    &mo 6  &lt 7 LANGUAGE_1                    &trans            &trans                &trans
             >;
 
-            sensor-bindings = <&inc_dec_kp LEFT_ARROW RIGHT_ARROW>;
+            sensor-bindings = <&mouse_scrl SCRL_DOWN SCRL_UP>;
+        };
+
+        WinNav {
+            bindings = <
+&kp LA(F4)          &kp LC(LG(LEFT))  &kp LG(TAB)    &kp LC(LG(RIGHT))  &kp LG(SLASH)                     &kp LC(LG(F4))  &kp F11            &kp LG(D)         &kp LG(UP_ARROW)   &kp LA(PRINTSCREEN)
+&kp LS(LC(ESCAPE))  &kp LS(LC(TAB))   &kp LS(LC(T))  &kp LC(TAB)        &kp SPACE                         &kp F7          &kp LC(LEFT)       &kp LG(LEFT)      &kp LG(RIGHT)      &kp LC(RIGHT)
+&trans              &kp LA(LEFT)      &trans         &kp LA(RIGHT)      &kp LG(PERIOD)                    &kp F8          &kp LC(BACKSPACE)  &kp LS(LG(LEFT))  &kp LS(LG(RIGHT))  &kp LC(DELETE)
+&trans              &trans            &trans         &trans             &trans          &trans    &trans  &trans                             &trans            &trans             &trans
+            >;
+        };
+
+        MacNav {
+            bindings = <
+&kp LC(LG(S))  &kp LC(LEFT)     &kp LC(UP_ARROW)  &kp LC(RIGHT)  &kp LC(J)                            &trans        &trans                  &kp F11  &kp LA(LC(ENTER))  &trans
+&trans         &kp LS(LC(TAB))  &kp LS(LG(T))     &kp LC(TAB)    &kp SPACE                            &kp LC(K)     &kp LA(LEFT)            &trans   &trans             &kp LA(RIGHT)
+&trans         &kp LG(LEFT)     &trans            &kp LG(RIGHT)  &kp LC(LG(SPACE))                    &kp LC(SEMI)  &ForwardWordDelete_Mac  &trans   &trans             &kp LA(DELETE)
+&trans         &trans           &trans            &trans         &trans             &trans    &trans  &trans                                &trans   &trans             &trans
+            >;
         };
 
         Num {
@@ -296,43 +314,23 @@
             sensor-bindings = <&mouse_scrl SCRL_LEFT SCRL_RIGHT>;
         };
 
-        Win {
+        Snp {
             bindings = <
-&kp Q              &kp W            &kp E            &kp R                &kp T                                   &kp Y             &kp U                 &kp I             &kp O             &kp P
-&hml LEFT_SHIFT A  &hml LEFT_GUI S  &hml LEFT_ALT D  &hml LEFT_CONTROL F  &kp G                                   &kp H             &hmr RIGHT_CONTROL J  &hmr RIGHT_ALT K  &hmr RIGHT_GUI L  &hmr RIGHT_SHIFT MINUS
-&kp Z              &kp X            &kp C            &kp V                &kp B                                   &kp N             &kp M                 &kp COMMA         &kp PERIOD        &kp QUESTION
-&trans             &trans           &trans           &trans               &lt 3 LANGUAGE_2  &lt 7 SPACE    &mo 4  &lt 5 LANGUAGE_1                        &trans            &trans            &trans
+&trans  &trans  &trans  &trans  &trans                    &trans  &trans    &mkp MB3  &trans    &trans
+&trans  &trans  &trans  &trans  &trans                    &trans  &mkp MB1  &trans    &mkp MB2  &trans
+&trans  &trans  &trans  &trans  &trans                    &trans  &trans    &trans    &trans    &trans
+&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans            &trans    &trans    &trans
             >;
 
-            sensor-bindings = <&mouse_scrl SCRL_DOWN SCRL_UP>;
+            sensor-bindings = <&inc_dec_kp LEFT_ARROW RIGHT_ARROW>;
         };
 
-        WinNav {
+        Adj {
             bindings = <
-&kp LA(F4)          &kp LC(LG(LEFT))  &kp LG(TAB)    &kp LC(LG(RIGHT))  &kp LG(SLASH)                     &kp LC(LG(F4))  &kp F11            &kp LG(D)         &kp LG(UP_ARROW)   &kp LA(PRINTSCREEN)
-&kp LS(LC(ESCAPE))  &kp LS(LC(TAB))   &kp LS(LC(T))  &kp LC(TAB)        &kp SPACE                         &kp F7          &kp LC(LEFT)       &kp LG(LEFT)      &kp LG(RIGHT)      &kp LC(RIGHT)
-&trans              &kp LA(LEFT)      &trans         &kp LA(RIGHT)      &kp LG(PERIOD)                    &kp F8          &kp LC(BACKSPACE)  &kp LS(LG(LEFT))  &kp LS(LG(RIGHT))  &kp LC(DELETE)
-&trans              &trans            &trans         &trans             &trans          &trans    &trans  &trans                             &trans            &trans             &trans
-            >;
-        };
-
-        Mac {
-            bindings = <
-&kp Q              &kp W                &kp E            &kp R            &kp T                                   &kp Y             &kp U             &kp I             &kp O                 &kp P
-&hml LEFT_SHIFT A  &hml LEFT_CONTROL S  &hml LEFT_ALT D  &hml LEFT_GUI F  &kp G                                   &kp H             &hmr RIGHT_GUI J  &hmr RIGHT_ALT K  &hmr RIGHT_CONTROL L  &hmr RIGHT_SHIFT MINUS
-&kp Z              &kp X                &kp C            &kp V            &kp B                                   &kp N             &kp M             &kp COMMA         &kp PERIOD            &kp QUESTION
-&trans             &trans               &trans           &trans           &lt 3 LANGUAGE_2  &lt 9 SPACE    &mo 4  &lt 5 LANGUAGE_1                    &trans            &trans                &trans
-            >;
-
-            sensor-bindings = <&mouse_scrl SCRL_DOWN SCRL_UP>;
-        };
-
-        MacNav {
-            bindings = <
-&kp LC(LG(S))  &kp LC(LEFT)     &kp LC(UP_ARROW)  &kp LC(RIGHT)  &kp LC(J)                            &trans        &trans                  &kp F11  &kp LA(LC(ENTER))  &trans
-&trans         &kp LS(LC(TAB))  &kp LS(LG(T))     &kp LC(TAB)    &kp SPACE                            &kp LC(K)     &kp LA(LEFT)            &trans   &trans             &kp LA(RIGHT)
-&trans         &kp LG(LEFT)     &trans            &kp LG(RIGHT)  &kp LC(LG(SPACE))                    &kp LC(SEMI)  &ForwardWordDelete_Mac  &trans   &trans             &kp LA(DELETE)
-&trans         &trans           &trans            &trans         &trans             &trans    &trans  &trans                                &trans   &trans             &trans
+&bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4                    &trans  &trans  &trans  &trans  &trans
+&to 0         &to 2         &to 0         &to 2         &trans                          &trans  &trans  &trans  &trans  &trans
+&BTWinW_lay6  &BTMac_lay8   &BTWinP_lay6  &BTiPad_lay8  &trans                          &trans  &trans  &trans  &trans  &trans
+&trans        &trans        &trans        &trans        &trans        &trans    &trans  &trans          &trans  &trans  &trans
             >;
         };
     };
