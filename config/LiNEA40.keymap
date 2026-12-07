@@ -16,7 +16,6 @@
 #define WIRELESS 6
 
 //mouse cursol
-
 &mmv {
     delay-ms = <20>;
     trigger-period-ms = <5>;
@@ -25,7 +24,6 @@
 };
 
 //mouse scroll
-
 &msc {
     delay-ms = <3>;
     trigger-period-ms = <3>;
@@ -47,18 +45,17 @@
 
 &msc_input_listener {
     speed_up {
-        layers = <FUNCTION>;
+        layers = <4>;
         input-processors = <&zip_wheel_scaler 3 1>; //スクロールを3倍速にする
     };
 };
 
 &trackball_listener {
     //2026.12.7 AML enabled
-
     input-processors = <&zip_temp_layer 1 1500>;
 
     scroller {
-        layers = <SCROLL>;
+        layers = <5>;
         input-processors =
             <&zip_xy_transform INPUT_TRANSFORM_Y_INVERT>,
             //スクロール方向を逆転,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
