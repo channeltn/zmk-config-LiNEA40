@@ -1,5 +1,4 @@
 #include "LiNEA40.dtsi"
-#include <input/processors.dtsi>
 &default_transform {
     col-offset = <6>;
 };
@@ -68,4 +67,6 @@
 &trackball_listener {
     status = "okay";
     device = <&trackball>;
+    //2026.12.7 AML setting
+    input-processors = <&zip_temp_layer 1 10000>;
 };
