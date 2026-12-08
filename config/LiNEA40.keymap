@@ -20,12 +20,13 @@
 #define ADJ 8
 #define MOUSE_MAC 9   // Mac用マウスボタンレイヤー（conditional_layersで自動有効化）
 #define SNIPE 10      // スナイプ（低速）レイヤー
+#define SCROLL 11     // スクロール専用レイヤー（位置32長押し）
 
 // スナイプ時のカーソル速度（SNIPE_MUL/SNIPE_DIV 倍。1/3なら約1/3の速さ）
 #define SNIPE_MUL 1
 #define SNIPE_DIV 3
 
-// スクロールレイヤー(レイヤー5)でのトラックボールのスクロール速度（SCROLL_MUL/SCROLL_DIV 倍）
+// スクロールレイヤー(SCROLL)でのトラックボールのスクロール速度（SCROLL_MUL/SCROLL_DIV 倍）
 // 速すぎ/遅すぎの場合はここを調整（例: 3/2, 1/1, 1/2）
 #define SCROLL_MUL 2
 #define SCROLL_DIV 1
@@ -108,7 +109,7 @@
     input-processors = <&zip_temp_layer MOUSE AML_TIMEOUT_MS>;
 
     scroller {
-        layers = <5>;
+        layers = <SCROLL>;
         input-processors =
             <&zip_xy_transform INPUT_TRANSFORM_Y_INVERT>,
             //スクロール方向を逆転,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -335,7 +336,7 @@
 &kp Q              &kp W            &kp E            &kp R                &kp T                                   &kp Y             &kp U                 &kp I             &kp O             &kp P
 &hml LEFT_SHIFT A  &hml LEFT_GUI S  &hml LEFT_ALT D  &hml LEFT_CONTROL F  &kp G                                   &kp H             &hmr RIGHT_CONTROL J  &hmr RIGHT_ALT K  &hmr RIGHT_GUI L  &hmr RIGHT_SHIFT MINUS
 &kp Z              &kp X            &kp C            &kp V                &kp B                                   &kp N             &kp M                 &kp COMMA         &kp PERIOD        &kp QUESTION
-&trans             &trans           &trans           &trans               &lt 5 LANGUAGE_2  &lt 3 SPACE    &mo 6  &lt 7 LANGUAGE_1                        &trans            &trans            &trans
+&trans             &trans           &mo SCROLL           &trans               &lt 5 LANGUAGE_2  &lt 3 SPACE    &mo 6  &lt 7 LANGUAGE_1                        &trans            &trans            &trans
             >;
 
             sensor-bindings = <&mouse_scrl SCRL_DOWN SCRL_UP>;
@@ -357,7 +358,7 @@
 &kp Q              &kp W                &kp E            &kp R            &kp T                                   &kp Y             &kp U             &kp I             &kp O                 &kp P
 &hml LEFT_SHIFT A  &hml LEFT_CONTROL S  &hml LEFT_ALT D  &hml LEFT_GUI F  &kp G                                   &kp H             &hmr RIGHT_GUI J  &hmr RIGHT_ALT K  &hmr RIGHT_CONTROL L  &hmr RIGHT_SHIFT MINUS
 &kp Z              &kp X                &kp C            &kp V            &kp B                                   &kp N             &kp M             &kp COMMA         &kp PERIOD            &kp QUESTION
-&trans             &trans               &trans           &trans           &lt 5 LANGUAGE_2  &lt 4 SPACE    &mo 6  &lt 7 LANGUAGE_1                    &trans            &trans                &trans
+&trans             &trans               &mo SCROLL           &trans           &lt 5 LANGUAGE_2  &lt 4 SPACE    &mo 6  &lt 7 LANGUAGE_1                    &trans            &trans                &trans
             >;
 
             sensor-bindings = <&mouse_scrl SCRL_DOWN SCRL_UP>;
@@ -435,6 +436,16 @@
 
         // スナイプ（直接は呼ばない。Mouseレイヤーの &mo SNIPE で有効化）
         Snipe {
+            bindings = <
+&trans  &trans  &trans  &trans  &trans                    &trans  &trans    &trans    &trans    &trans
+&trans  &trans  &trans  &trans  &trans                    &trans  &trans    &trans    &trans    &trans
+&trans  &trans  &trans  &trans  &trans                    &trans  &trans    &trans    &trans    &trans
+&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans            &trans    &trans    &trans
+            >;
+        };
+
+        // スクロール専用（直接は呼ばない。Win/Macの &mo SCROLL で有効化）
+        Scroll {
             bindings = <
 &trans  &trans  &trans  &trans  &trans                    &trans  &trans    &trans    &trans    &trans
 &trans  &trans  &trans  &trans  &trans                    &trans  &trans    &trans    &trans    &trans
