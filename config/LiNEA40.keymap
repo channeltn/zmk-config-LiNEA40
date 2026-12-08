@@ -25,6 +25,11 @@
 #define SNIPE_MUL 1
 #define SNIPE_DIV 3
 
+// スクロールレイヤー(レイヤー5)でのトラックボールのスクロール速度（SCROLL_MUL/SCROLL_DIV 倍）
+// 速すぎ/遅すぎの場合はここを調整（例: 3/2, 1/1, 1/2）
+#define SCROLL_MUL 2
+#define SCROLL_DIV 1
+
 // オートマウスレイヤーのタイムアウト(ms)
 #define AML_TIMEOUT_MS 5000
 
@@ -51,6 +56,15 @@
             #input-processor-cells = <2>;
             type = <INPUT_EV_REL>;
             codes = <INPUT_REL_WHEEL>;
+            track-remainders;
+        };
+
+        // トラックボールのスクロール量を縦横とも倍率変更
+        zip_scroll_boost: zip_scroll_boost {
+            compatible = "zmk,input-processor-scaler";
+            #input-processor-cells = <2>;
+            type = <INPUT_EV_REL>;
+            codes = <INPUT_REL_WHEEL INPUT_REL_HWHEEL>;
             track-remainders;
         };
     };
@@ -98,7 +112,8 @@
         input-processors =
             <&zip_xy_transform INPUT_TRANSFORM_Y_INVERT>,
             //スクロール方向を逆転,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-            <&zip_xy_to_scroll_mapper>;
+            <&zip_xy_to_scroll_mapper>,
+            <&zip_scroll_boost SCROLL_MUL SCROLL_DIV>;   // 縦横とも高速化
     };
 
     // スナイプ：&mo SNIPE を押している間、カーソル移動を低速化
