@@ -18,7 +18,5 @@ jobs:
       config_path: "keymap_drawer.config.yaml"
       json_path: "config"          # config/LiNEA40.json を物理レイアウトとして使用
       output_folder: "keymap-drawer"
-      # 補助レイヤー(MseMac)は描画しない（キー名:'引数'）
-      draw_args: "LiNEA40:'-s Win Mse Mac WinNav MacNav Num Sym Fn Adj Snipe Scroll'"
       fail_on_error: true
       debug_mode: true
