@@ -41,5 +41,5 @@ draw_config:
   n_columns: 1
   append_colon_to_layer_header: true
   draw_key_sides: false
-  svg_style: |
+  svg_extra_style: |
     svg.keymap { font-family: "Meiryo", "Noto Sans CJK JP", sans-serif; }
