@@ -1,31 +1,19 @@
-name: Draw Keymap
+name: Draw keymaps
 on:
-  workflow_dispatch: # 手動実行用
+  workflow_dispatch:
   push:
     paths:
-      - "config/*.keymap" # キーマップが更新されたら自動実行
+      - "config/*.keymap"
+      - "config/info.json"
+      - "keymap_drawer.config.yaml"
 
 jobs:
   draw:
-    runs-on: ubuntu-latest
+    uses: caksoylar/keymap-drawer/.github/workflows/draw-zmk.yml@main
     permissions:
-      contents: write
-    steps:
-      - name: Checkout
-        uses: actions/checkout@v3
-
-      - name: Install Python and keymap-drawer
-        run: pip install keymap-drawer
-
-      - name: Parse and Draw Keymap
-        run: |
-          # 1. keymapファイルをYAMLにパース
-          keymap parse -z config/linea40.keymap > config/linea40.yaml
-          # 2. YAMLからSVGを描画（Orthoスプリット指定）
-          keymap draw -o "{split: true, rows: 4, columns: 5}" config/linea40.yaml > config/linea40.svg
-
-      - name: Commit & Push changes
-        uses: stefanzweifel/git-auto-commit-action@v4
-        with:
-          commit_message: "Generate updated keymap SVG"
-          file_pattern: "config/linea40.svg config/linea40.yaml"
+      contents: write          # SVGをコミットするために必要
+    with:
+      keymap_patterns: "config/*.keymap"
+      config_path: "keymap_drawer.config.yaml"
+      json_path: "config/info.json"      # 物理レイアウト
+      output_folder: "keymap-drawer"
