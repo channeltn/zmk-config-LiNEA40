@@ -4,16 +4,19 @@ on:
   push:
     paths:
       - "config/*.keymap"
-      - "config/info.json"
+      - "config/*.json"
+      - "config/*.dtsi"
       - "keymap_drawer.config.yaml"
 
 jobs:
   draw:
     uses: caksoylar/keymap-drawer/.github/workflows/draw-zmk.yml@main
     permissions:
-      contents: write          # SVGをコミットするために必要
+      contents: write   # 生成したSVGをコミットするために必要
     with:
       keymap_patterns: "config/*.keymap"
       config_path: "keymap_drawer.config.yaml"
-      json_path: "config/info.json"      # 物理レイアウト
+      json_path: "config"          # config/LiNEA40.json を物理レイアウトとして使用
       output_folder: "keymap-drawer"
+      # 補助レイヤー(MseMac)は描画しない（キー名:'引数'）
+      draw_args: "LiNEA40:'-s Win Mse Mac WinNav MacNav Num Sym Fn Adj Snipe Scroll'"
