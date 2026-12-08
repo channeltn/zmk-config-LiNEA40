@@ -8,31 +8,12 @@
 #include <dt-bindings/zmk/keys.h>
 #include <dt-bindings/zmk/pointing.h>
 
-// レイヤー番号（keymap内の定義順と一致させること）
-#define WIN 0
-#define MOUSE 1       // オートマウスレイヤー（推奨どおりレイヤー1）
-#define MAC 2
-#define WINNAV 3
-#define MACNAV 4
-#define NUM 5
-#define SYM 6
-#define FN 7
-#define ADJ 8
-#define MOUSE_MAC 9   // Mac用マウスボタンレイヤー（conditional_layersで自動有効化）
-#define SNIPE 10      // スナイプ（低速）レイヤー
-#define SCROLL 11     // スクロール専用レイヤー（位置32長押し）
-
-// スナイプ時のカーソル速度（SNIPE_MUL/SNIPE_DIV 倍。1/3なら約1/3の速さ）
-#define SNIPE_MUL 1
-#define SNIPE_DIV 3
-
-// スクロールレイヤー(SCROLL)でのトラックボールのスクロール速度（SCROLL_MUL/SCROLL_DIV 倍）
-// 速すぎ/遅すぎの場合はここを調整（例: 3/2, 1/1, 1/2）
-#define SCROLL_MUL 2
-#define SCROLL_DIV 1
-
-// オートマウスレイヤーのタイムアウト(ms)
-#define AML_TIMEOUT_MS 5000
+#define MOUSE 1
+#define MARK 2
+#define CURSOR 3
+#define FUNCTION 4
+#define SCROLL 5
+#define WIRELESS 6
 
 //mouse cursol
 &mmv {
@@ -59,15 +40,6 @@
             codes = <INPUT_REL_WHEEL>;
             track-remainders;
         };
-
-        // トラックボールのスクロール量を縦横とも倍率変更
-        zip_scroll_boost: zip_scroll_boost {
-            compatible = "zmk,input-processor-scaler";
-            #input-processor-cells = <2>;
-            type = <INPUT_EV_REL>;
-            codes = <INPUT_REL_WHEEL INPUT_REL_HWHEEL>;
-            track-remainders;
-        };
     };
 };
 
@@ -78,52 +50,13 @@
     };
 };
 
-// オートマウスレイヤー(AML)：Input Processor版
-// ※ overlay側の automouse-layer は無効（コメントアウト）のままにすること
-&zip_temp_layer {
-    // 直前200ms以内にキー入力があればAMLを発動しない（打鍵中の誤爆防止）
-    require-prior-idle-ms = <200>;
-
-    // 下記以外のキーを押すとAMLが解除される
-    excluded-positions = <
-        7    // I位置      MB3
-        16   // J位置      MB1
-        18   // L位置      MB2
-        10   // A位置      hml  ┐ ホームロウModは
-        11   // S位置      hml  │ ホールド時はAML維持（Shift+クリック等）
-        12   // D位置      hml  │ タップ時のみ解除（kp_exit_AML）
-        13   // F位置      hml  │
-        17   // K位置      hmr  │
-        19   // MINUS位置  hmr  ┘
-        33   // スナイプキー（左手側・Mouseレイヤー上の &mo SNIPE）
-    >;
-};
-
-// クリックしたらタイムアウトを延長
-&mkp_input_listener {
-    input-processors = <&zip_temp_layer MOUSE AML_TIMEOUT_MS>;
-};
-
 &trackball_listener {
-    // ボール操作後、AML_TIMEOUT_MSの間レイヤー1を有効化
-    input-processors = <&zip_temp_layer MOUSE AML_TIMEOUT_MS>;
-
     scroller {
-        layers = <SCROLL>;
+        layers = <5>;
         input-processors =
             <&zip_xy_transform INPUT_TRANSFORM_Y_INVERT>,
             //スクロール方向を逆転,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-            <&zip_xy_to_scroll_mapper>,
-            <&zip_scroll_boost SCROLL_MUL SCROLL_DIV>;   // 縦横とも高速化
-    };
-
-    // スナイプ：&mo SNIPE を押している間、カーソル移動を低速化
-    // AMLのタイムアウト維持のため zip_temp_layer も併記
-    snipe {
-        layers = <SNIPE>;
-        input-processors =
-            <&zip_temp_layer MOUSE AML_TIMEOUT_MS>,
-            <&zip_xy_scaler SNIPE_MUL SNIPE_DIV>;
+            <&zip_xy_to_scroll_mapper>;
     };
 };
 
@@ -194,8 +127,7 @@
 
             tapping-term-ms = <280>;
             quick-tap-ms = <175>;
-            // ホールド=kp（AML維持） / タップ=kp後にAML解除
-            bindings = <&kp>, <&kp_exit_AML>;
+            bindings = <&kp>, <&kp>;
 
             // List of keys on the right side of the keyboard
 
@@ -219,8 +151,7 @@
 
             tapping-term-ms = <280>;
             quick-tap-ms = <175>;
-            // ホールド=kp（AML維持） / タップ=kp後にAML解除
-            bindings = <&kp>, <&kp_exit_AML>;
+            bindings = <&kp>, <&kp>;
 
             // List of keys on the left side of the keyboard
 
@@ -241,50 +172,9 @@
 
             tap-ms = <20>;
         };
-
-        // レイヤーをOFFにする（AML解除用）
-        tog_off: toggle_layer_off {
-            compatible = "zmk,behavior-toggle-layer";
-            #binding-cells = <1>;
-            display-name = "Toggle Layer Off";
-            toggle-mode = "off";
-        };
-    };
-
-    // Mac用: レイヤー1(Mouse)と2(Mac)が同時に有効ならレイヤー9を重ねる
-    // （Macレイヤーが番号上Mouseより上位で、MB1/2/3が届かないため）
-    conditional_layers {
-        compatible = "zmk,conditional-layers";
-
-        mac_mouse {
-            if-layers = <MOUSE MAC>;
-            then-layer = <MOUSE_MAC>;
-        };
     };
 
     macros {
-        // AML解除
-        exit_AML: exit_AML {
-            compatible = "zmk,behavior-macro";
-            wait-ms = <0>;
-            tap-ms = <0>;
-            #binding-cells = <0>;
-            bindings = <&tog_off MOUSE>;
-
-            label = "EXIT_AML";
-        };
-
-        // キーを押した後にAML解除
-        kp_exit_AML: kp_exit_AML {
-            compatible = "zmk,behavior-macro-one-param";
-            wait-ms = <0>;
-            tap-ms = <0>;
-            #binding-cells = <1>;
-            bindings = <&macro_param_1to1 &kp MACRO_PLACEHOLDER>, <&exit_AML>;
-
-            label = "KP_EXIT_AML";
-        };
-
         BTWinW_lay6: BTWinW_lay0 {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
@@ -336,7 +226,7 @@
 &kp Q              &kp W            &kp E            &kp R                &kp T                                   &kp Y             &kp U                 &kp I             &kp O             &kp P
 &hml LEFT_SHIFT A  &hml LEFT_GUI S  &hml LEFT_ALT D  &hml LEFT_CONTROL F  &kp G                                   &kp H             &hmr RIGHT_CONTROL J  &hmr RIGHT_ALT K  &hmr RIGHT_GUI L  &hmr RIGHT_SHIFT MINUS
 &kp Z              &kp X            &kp C            &kp V                &kp B                                   &kp N             &kp M                 &kp COMMA         &kp PERIOD        &kp QUESTION
-&trans             &trans           &mo SCROLL           &trans               &lt 5 LANGUAGE_2  &lt 3 SPACE    &mo 6  &lt 7 LANGUAGE_1                        &trans            &trans            &trans
+&trans             &trans           &trans           &trans               &lt 5 LANGUAGE_2  &lt 3 SPACE    &mo 6  &lt 7 LANGUAGE_1                        &trans            &trans            &trans
             >;
 
             sensor-bindings = <&mouse_scrl SCRL_DOWN SCRL_UP>;
@@ -347,7 +237,7 @@
 &trans  &trans  &trans  &trans  &trans                    &trans  &trans    &mkp MB3  &trans    &trans
 &trans  &trans  &trans  &trans  &trans                    &trans  &mkp MB1  &trans    &mkp MB2  &trans
 &trans  &trans  &trans  &trans  &trans                    &trans  &trans    &trans    &trans    &trans
-&trans  &trans  &trans  &mo SNIPE  &trans  &trans    &trans  &trans            &trans    &trans    &trans
+&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans            &trans    &trans    &trans
             >;
 
             sensor-bindings = <&mouse_scrl SCRL_DOWN SCRL_UP>;
@@ -358,7 +248,7 @@
 &kp Q              &kp W                &kp E            &kp R            &kp T                                   &kp Y             &kp U             &kp I             &kp O                 &kp P
 &hml LEFT_SHIFT A  &hml LEFT_CONTROL S  &hml LEFT_ALT D  &hml LEFT_GUI F  &kp G                                   &kp H             &hmr RIGHT_GUI J  &hmr RIGHT_ALT K  &hmr RIGHT_CONTROL L  &hmr RIGHT_SHIFT MINUS
 &kp Z              &kp X                &kp C            &kp V            &kp B                                   &kp N             &kp M             &kp COMMA         &kp PERIOD            &kp QUESTION
-&trans             &trans               &mo SCROLL           &trans           &lt 5 LANGUAGE_2  &lt 4 SPACE    &mo 6  &lt 7 LANGUAGE_1                    &trans            &trans                &trans
+&trans             &trans               &trans           &trans           &lt 5 LANGUAGE_2  &lt 4 SPACE    &mo 6  &lt 7 LANGUAGE_1                    &trans            &trans                &trans
             >;
 
             sensor-bindings = <&mouse_scrl SCRL_DOWN SCRL_UP>;
@@ -419,38 +309,6 @@
 &to 0         &to 2         &to 0         &to 2         &trans                          &trans  &trans  &trans  &trans  &trans
 &BTWinW_lay6  &BTMac_lay8   &BTWinP_lay6  &BTiPad_lay8  &trans                          &trans  &trans  &trans  &trans  &trans
 &trans        &trans        &trans        &trans        &trans        &trans    &trans  &trans          &trans  &trans  &trans
-            >;
-        };
-
-        // Mac用マウスボタン（レイヤー1+2が有効な間だけ自動で重なる。直接は呼ばない）
-        MseMac {
-            bindings = <
-&trans  &trans  &trans  &trans  &trans                    &trans  &trans    &mkp MB3  &trans    &trans
-&trans  &trans  &trans  &trans  &trans                    &trans  &mkp MB1  &trans    &mkp MB2  &trans
-&trans  &trans  &trans  &trans  &trans                    &trans  &trans    &trans    &trans    &trans
-&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans            &trans    &trans    &trans
-            >;
-
-            sensor-bindings = <&mouse_scrl SCRL_DOWN SCRL_UP>;
-        };
-
-        // スナイプ（直接は呼ばない。Mouseレイヤーの &mo SNIPE で有効化）
-        Snipe {
-            bindings = <
-&trans  &trans  &trans  &trans  &trans                    &trans  &trans    &trans    &trans    &trans
-&trans  &trans  &trans  &trans  &trans                    &trans  &trans    &trans    &trans    &trans
-&trans  &trans  &trans  &trans  &trans                    &trans  &trans    &trans    &trans    &trans
-&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans            &trans    &trans    &trans
-            >;
-        };
-
-        // スクロール専用（直接は呼ばない。Win/Macの &mo SCROLL で有効化）
-        Scroll {
-            bindings = <
-&trans  &trans  &trans  &trans  &trans                    &trans  &trans    &trans    &trans    &trans
-&trans  &trans  &trans  &trans  &trans                    &trans  &trans    &trans    &trans    &trans
-&trans  &trans  &trans  &trans  &trans                    &trans  &trans    &trans    &trans    &trans
-&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans            &trans    &trans    &trans
             >;
         };
     };
