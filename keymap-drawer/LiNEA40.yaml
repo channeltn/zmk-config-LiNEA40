@@ -1,0 +1,399 @@
+layout: {zmk_keyboard: LiNEA40}
+layers:
+  Win:
+  - Q
+  - W
+  - E
+  - R
+  - T
+  - Y
+  - U
+  - I
+  - O
+  - P
+  - {t: A, h: Shift}
+  - {t: S, h: Gui}
+  - {t: D, h: Alt}
+  - {t: F, h: Ctrl}
+  - G
+  - H
+  - {t: J, h: Ctrl}
+  - {t: K, h: Alt}
+  - {t: L, h: Gui}
+  - {t: MINUS, h: Shift}
+  - Z
+  - X
+  - C
+  - V
+  - B
+  - N
+  - M
+  - ','
+  - .
+  - QUESTION
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: 英数, h: Num}
+  - {t: SPACE, h: WinNav}
+  - Sym
+  - {t: かな, h: Fn}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  Mse:
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - 中クリ
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - 左クリ
+  - {t: ▽, type: trans}
+  - 右クリ
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  Mac:
+  - Q
+  - W
+  - E
+  - R
+  - T
+  - Y
+  - U
+  - I
+  - O
+  - P
+  - {t: A, h: Shift}
+  - {t: S, h: Ctrl}
+  - {t: D, h: Alt}
+  - {t: F, h: Gui}
+  - G
+  - H
+  - {t: J, h: Gui}
+  - {t: K, h: Alt}
+  - {t: L, h: Ctrl}
+  - {t: MINUS, h: Shift}
+  - Z
+  - X
+  - C
+  - V
+  - B
+  - N
+  - M
+  - ','
+  - .
+  - QUESTION
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: 英数, h: Num}
+  - {t: SPACE, h: MacNav}
+  - Sym
+  - {t: かな, h: Fn}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  WinNav:
+  - Alt+F4
+  - Ctl+Gui+LEFT
+  - Gui+TAB
+  - Ctl+Gui+RIGHT
+  - Gui+SLASH
+  - Ctl+Gui+F4
+  - F11
+  - Gui+D
+  - Gui+UP ARROW
+  - Alt+PRINTSCREEN
+  - Sft+Ctl+Esc
+  - Sft+Ctl+TAB
+  - Sft+Ctl+T
+  - Ctl+TAB
+  - SPACE
+  - F7
+  - Ctl+LEFT
+  - Gui+LEFT
+  - Gui+RIGHT
+  - Ctl+RIGHT
+  - {t: ▽, type: trans}
+  - Alt+LEFT
+  - {t: ▽, type: trans}
+  - Alt+RIGHT
+  - Gui+.
+  - F8
+  - Ctl+BS
+  - Sft+Gui+LEFT
+  - Sft+Gui+RIGHT
+  - Ctl+Del
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  MacNav:
+  - Ctl+Gui+S
+  - Ctl+LEFT
+  - Ctl+UP ARROW
+  - Ctl+RIGHT
+  - Ctl+J
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - F11
+  - Alt+Ctl+ENTER
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - Sft+Ctl+TAB
+  - Sft+Gui+T
+  - Ctl+TAB
+  - SPACE
+  - Ctl+K
+  - Alt+LEFT
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - Alt+RIGHT
+  - {t: ▽, type: trans}
+  - Gui+LEFT
+  - {t: ▽, type: trans}
+  - Gui+RIGHT
+  - Ctl+Gui+SPACE
+  - Ctl+SEMI
+  - '&ForwardWordDelete_Mac'
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - Alt+Del
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  Num:
+  - KP 1
+  - KP 2
+  - KP 3
+  - KP 4
+  - KP 5
+  - KP 6
+  - KP 7
+  - KP 8
+  - KP 9
+  - KP 0
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - SLASH
+  - KP 4
+  - KP 5
+  - KP 6
+  - MINUS
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - ASTERISK
+  - KP 1
+  - KP 2
+  - KP 3
+  - PLUS
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - EQUAL
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  Sym:
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - CARET
+  - GRAVE
+  - LEFT BRACKET
+  - RIGHT BRACKET
+  - AT
+  - EXCL
+  - DOUBLE QUOTES
+  - HASH
+  - DOLLAR
+  - PERCENT
+  - AMPERSAND
+  - SINGLE QUOTE
+  - LEFT PARENTHESIS
+  - RIGHT PARENTHESIS
+  - UNDER
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - LESS THAN
+  - GREATER THAN
+  - PIPE
+  - TILDE
+  - LEFT BRACE
+  - RIGHT BRACKET
+  - BACKSLASH
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  Fn:
+  - {t: ▽, type: trans}
+  - F7
+  - F8
+  - F9
+  - F10
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - F4
+  - F5
+  - F6
+  - F11
+  - PAGE UP
+  - LEFT
+  - UP ARROW
+  - DOWN
+  - RIGHT
+  - {t: ▽, type: trans}
+  - F1
+  - F2
+  - F3
+  - F12
+  - PAGE DOWN
+  - {t: ▽, type: trans}
+  - HOME
+  - END
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  Adj:
+  - {t: BT, h: '0'}
+  - {t: BT, h: '1'}
+  - {t: BT, h: '2'}
+  - {t: BT, h: '3'}
+  - {t: BT, h: '4'}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: Win, h: toggle}
+  - {t: Mac, h: toggle}
+  - {t: Win, h: toggle}
+  - {t: Mac, h: toggle}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - '&BTWinW_lay6'
+  - '&BTMac_lay8'
+  - '&BTWinP_lay6'
+  - '&BTiPad_lay8'
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+combos:
+- p: [12, 13]
+  k: BS
+- p: [16, 17]
+  k: Del
+- p: [11, 12]
+  k: TAB
+- p: [1, 2]
+  k: Esc
+- p: [6, 7]
+  k: SEMICOLON
+- p: [26, 27]
+  k: COLON
+- p: [8, 7]
+  k: DOUBLE QUOTES
+- p: [34, 37]
+  k: Adj
+- p: [18, 19]
+  k: ENTER
