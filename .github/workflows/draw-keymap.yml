@@ -20,3 +20,5 @@ jobs:
       output_folder: "keymap-drawer"
       # 補助レイヤー(MseMac)は描画しない（キー名:'引数'）
       draw_args: "LiNEA40:'-s Win Mse Mac WinNav MacNav Num Sym Fn Adj Snipe Scroll'"
+      fail_on_error: true
+      debug_mode: true
