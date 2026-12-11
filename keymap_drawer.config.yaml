@@ -1,0 +1,45 @@
+# keymap-drawer 設定（LiNEA40）
+parse_config:
+  preprocess: true
+  skip_binding_parsing: false
+  trans_legend: {t: "▽", type: trans}
+  raw_binding_map:
+    # ホームロウMod（タップ＝キー入力＋AML解除）の表示を整える
+    "&kp_exit_AML A": "A"
+    "&kp_exit_AML S": "S"
+    "&kp_exit_AML D": "D"
+    "&kp_exit_AML F": "F"
+    "&kp_exit_AML J": "J"
+    "&kp_exit_AML K": "K"
+    "&kp_exit_AML L": "L"
+    "&kp_exit_AML MINUS": "-"
+    # マウスボタン
+    "&mkp MB1": "左クリ"
+    "&mkp MB2": "右クリ"
+    "&mkp MB3": "中クリ"
+  zmk_keycode_map:
+    LANGUAGE_1: "かな"
+    LANGUAGE_2: "英数"
+    LEFT_SHIFT: "Shift"
+    RIGHT_SHIFT: "Shift"
+    LEFT_CONTROL: "Ctrl"
+    RIGHT_CONTROL: "Ctrl"
+    LEFT_ALT: "Alt"
+    RIGHT_ALT: "Alt"
+    LEFT_GUI: "Gui"
+    RIGHT_GUI: "Gui"
+    ESCAPE: "Esc"
+    BACKSPACE: "BS"
+    DELETE: "Del"
+    COMMA: ","
+    PERIOD: "."
+
+draw_config:
+  key_w: 60
+  key_h: 56
+  split_gap: 40
+  n_columns: 1
+  append_colon_to_layer_header: true
+  draw_key_sides: false
+  svg_extra_style: |
+    svg.keymap { font-family: "Meiryo", "Noto Sans CJK JP", sans-serif; }
