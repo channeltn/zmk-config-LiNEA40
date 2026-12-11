@@ -1,0 +1,22 @@
+name: Draw keymaps
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "config/*.keymap"
+      - "config/*.json"
+      - "config/*.dtsi"
+      - "keymap_drawer.config.yaml"
+
+jobs:
+  draw:
+    uses: caksoylar/keymap-drawer/.github/workflows/draw-zmk.yml@main
+    permissions:
+      contents: write   # 生成したSVGをコミットするために必要
+    with:
+      keymap_patterns: "config/*.keymap"
+      config_path: "keymap_drawer.config.yaml"
+      json_path: "config"          # config/LiNEA40.json を物理レイアウトとして使用
+      output_folder: "keymap-drawer"
+      fail_on_error: true
+      debug_mode: true
