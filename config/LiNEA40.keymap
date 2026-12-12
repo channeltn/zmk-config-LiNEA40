@@ -82,7 +82,7 @@
         layers = <5>;
         input-processors =
             <&zip_xy_transform INPUT_TRANSFORM_Y_INVERT>,
-            //スクロール方向を逆転,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+            //スクロール方向を逆転,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
             <&zip_xy_to_scroll_mapper>;
     };
 };
@@ -113,12 +113,12 @@
 
         Home {
             bindings = <&kp HOME>;
-            key-positions = <20 21>;
+            key-positions = <29 28>;
         };
 
         End {
             bindings = <&kp END>;
-            key-positions = <29 28>;
+            key-positions = <20 21>;
         };
 
         Enter {
