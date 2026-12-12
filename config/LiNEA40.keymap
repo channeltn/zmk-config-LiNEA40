@@ -82,7 +82,7 @@
         layers = <5>;
         input-processors =
             <&zip_xy_transform INPUT_TRANSFORM_Y_INVERT>,
-            //スクロール方向を逆転,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+            //スクロール方向を逆転,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
             <&zip_xy_to_scroll_mapper>;
     };
 };
@@ -129,6 +129,21 @@
         CapsWord {
             bindings = <&caps_word>;
             key-positions = <13 16>;
+        };
+
+        Parenthesis {
+            bindings = <&Parenthesis>;
+            key-positions = <7 8>;
+        };
+
+        Brackets {
+            bindings = <&Brackets>;
+            key-positions = <17 18>;
+        };
+
+        Braces {
+            bindings = <&Braces>;
+            key-positions = <27 28>;
         };
     };
 
@@ -352,18 +367,18 @@
 
         Sym {
             bindings = <
-&kp QUESTION  &kp DOUBLE_QUOTES  &kp EXCLAMATION  &trans         &kp TILDE                           &trans         &kp UNDER      &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp PERCENT
-&kp AT        &kp SINGLE_QUOTE   &kp DOLLAR       &kp LESS_THAN  &kp GREATER_THAN                    &kp HASH       &kp COLON      &kp LEFT_BRACKET      &kp RIGHT_BRACKET      &trans
-&trans        &kp GRAVE          &kp CARET        &kp PIPE       &kp BACKSLASH                       &kp AMPERSAND  &kp SEMICOLON  &kp LEFT_BRACE        &kp RIGHT_BRACE        &trans
-&trans        &trans             &trans           &trans         &trans            &trans    &trans  &trans                        &trans                &trans                 &trans
+&kp QUESTION  &kp DOUBLE_QUOTES  &kp EXCLAMATION  &trans    &kp TILDE                        &trans         &kp UNDER      &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp PERCENT
+&kp AT        &kp SINGLE_QUOTE   &kp DOLLAR       &trans    &trans                           &kp HASH       &kp LESS_THAN  &kp LEFT_BRACKET      &kp RIGHT_BRACKET      &kp GREATER_THAN
+&trans        &kp GRAVE          &kp CARET        &kp PIPE  &kp BACKSLASH                    &kp AMPERSAND  &kp COLON      &kp LEFT_BRACE        &kp RIGHT_BRACE        &kp SEMICOLON
+&trans        &trans             &trans           &trans    &trans         &trans    &trans  &trans                        &trans                &trans                 &trans
             >;
         };
 
         Num {
             bindings = <
 &kp KP_NUMBER_1  &kp KP_NUMBER_2  &kp KP_NUMBER_3  &kp KP_NUMBER_4  &kp KP_NUMBER_5                    &kp KP_NUMBER_6  &kp KP_NUMBER_7  &kp KP_NUMBER_8  &kp KP_NUMBER_9  &kp KP_NUMBER_0
-&kp F1           &kp F2           &kp F3           &kp F4           &kp F5                             &kp F11          &kp SLASH        &trans           &kp EQUAL        &kp MINUS
-&kp F6           &kp F7           &kp F8           &kp F9           &kp F10                            &kp F12          &kp ASTERISK     &trans           &trans           &kp PLUS
+&kp F1           &kp F2           &kp F3           &kp F4           &kp F5                             &kp PLUS         &kp LEFT         &kp DOWN         &kp UP_ARROW     &kp RIGHT
+&kp F6           &kp F7           &kp F8           &kp F9           &kp F10                            &kp ASTERISK     &kp EQUAL        &kp PAGE_DOWN    &kp PAGE_UP      &trans
 &trans           &trans           &trans           &trans           &trans           &trans    &trans  &trans                            &trans           &trans           &trans
             >;
         };
