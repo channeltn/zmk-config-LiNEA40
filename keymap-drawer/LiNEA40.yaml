@@ -33,13 +33,13 @@ layers:
   - SLASH
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - Snipe
+  - Sym
   - INS
   - {t: 英数, h: Win_Func}
   - {t: SPACE, h: Shift}
   - ENTER
   - {t: かな, h: Win_MarkNumMove}
-  - Setting
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   Mac_Default:
@@ -75,13 +75,13 @@ layers:
   - 右クリ
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - Snipe
+  - Sym
   - {t: ▽, type: trans}
   - {t: 英数, h: Mac_Func}
   - {t: SPACE, h: Shift}
-  - ENTER
-  - {t: かな, h: Mac_MarkNumMove}
-  - Setting
+  - Sym
+  - {t: かな, h: Num}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   Win_MarkNumMove:
@@ -206,7 +206,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: SPACE, h: Shift}
   - ENTER
-  - {type: held}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -252,132 +252,6 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  Setting:
-  - {t: BT, h: '0'}
-  - {t: BT, h: '1'}
-  - {t: BT, h: '2'}
-  - {t: BT, h: '3'}
-  - {t: BT, h: '4'}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: Win_Default, h: toggle}
-  - {t: Mac_Default, h: toggle}
-  - {t: Win_Default, h: toggle}
-  - {t: Mac_Default, h: toggle}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - '&BTWinW_lay0'
-  - '&BTMac_lay3'
-  - '&BTWinP_lay0'
-  - '&BTiPad_lay3'
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - BT CLR
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - '&bootloader'
-  - '&studio_unlock'
-  - {type: held}
-  - {t: ▽, type: trans}
-  - BT CLR ALL
-  Snipe:
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - 左クリ
-  - 中クリ
-  - 右クリ
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {type: held}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  Sym:
-  - QUESTION
-  - DOUBLE QUOTES
-  - EXCLAMATION
-  - {t: ▽, type: trans}
-  - TILDE
-  - {t: ▽, type: trans}
-  - UNDER
-  - LEFT PARENTHESIS
-  - RIGHT PARENTHESIS
-  - PERCENT
-  - AT
-  - SINGLE QUOTE
-  - DOLLAR
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - HASH
-  - LESS THAN
-  - LEFT BRACKET
-  - RIGHT BRACKET
-  - GREATER THAN
-  - {t: ▽, type: trans}
-  - GRAVE
-  - CARET
-  - PIPE
-  - BACKSLASH
-  - AMPERSAND
-  - COLON
-  - LEFT BRACE
-  - RIGHT BRACE
-  - SEMICOLON
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
   Num:
   - KP 1
   - KP 2
@@ -416,10 +290,136 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
+  - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  Sym:
+  - QUESTION
+  - DOUBLE QUOTES
+  - EXCLAMATION
+  - {t: ▽, type: trans}
+  - TILDE
+  - {t: ▽, type: trans}
+  - UNDER
+  - LEFT PARENTHESIS
+  - RIGHT PARENTHESIS
+  - PERCENT
+  - AT
+  - SINGLE QUOTE
+  - DOLLAR
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - HASH
+  - LESS THAN
+  - LEFT BRACKET
+  - RIGHT BRACKET
+  - GREATER THAN
+  - {t: ▽, type: trans}
+  - GRAVE
+  - CARET
+  - PIPE
+  - BACKSLASH
+  - AMPERSAND
+  - COLON
+  - LEFT BRACE
+  - RIGHT BRACE
+  - SEMICOLON
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  Snipe:
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - 左クリ
+  - 中クリ
+  - 右クリ
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  Adj:
+  - {t: BT, h: '0'}
+  - {t: BT, h: '1'}
+  - {t: BT, h: '2'}
+  - {t: BT, h: '3'}
+  - {t: BT, h: '4'}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: Win_Default, h: toggle}
+  - {t: Mac_Default, h: toggle}
+  - {t: Win_Default, h: toggle}
+  - {t: Mac_Default, h: toggle}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - '&BTWinW_lay0'
+  - '&BTMac_lay3'
+  - '&BTWinP_lay0'
+  - '&BTiPad_lay3'
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - BT CLR
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {type: held}
+  - {t: ▽, type: trans}
+  - '&bootloader'
+  - {t: '&studio_unlock', type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - BT CLR ALL
 combos:
 - p: [7, 6]
   k: BS
@@ -443,3 +443,5 @@ combos:
   k: '&Brackets'
 - p: [27, 28]
   k: '&Braces'
+- p: [34, 37]
+  k: Adj
