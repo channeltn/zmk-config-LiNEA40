@@ -429,9 +429,9 @@ combos:
   k: TAB
 - p: [1, 2]
   k: Esc
-- p: [20, 21]
-  k: HOME
 - p: [29, 28]
+  k: HOME
+- p: [20, 21]
   k: END
 - p: [18, 19]
   k: ENTER
