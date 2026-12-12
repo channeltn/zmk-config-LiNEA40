@@ -28,9 +28,9 @@ layers:
   - B
   - N
   - M
-  - 左クリ
-  - 中クリ
-  - 右クリ
+  - ','
+  - .
+  - SLASH
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - Snipe
@@ -39,6 +39,48 @@ layers:
   - {t: SPACE, h: Shift}
   - ENTER
   - {t: かな, h: Win_MarkNumMove}
+  - Setting
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  Mac_Default:
+  - Q
+  - W
+  - E
+  - R
+  - T
+  - Y
+  - U
+  - I
+  - O
+  - P
+  - {t: A, h: Shift}
+  - {t: S, h: Ctrl}
+  - {t: D, h: Alt}
+  - {t: F, h: LEFT WIN}
+  - G
+  - H
+  - {t: J, h: RIGHT WIN}
+  - {t: K, h: Alt}
+  - {t: L, h: Ctrl}
+  - {t: MINUS, h: Shift}
+  - Z
+  - X
+  - C
+  - V
+  - B
+  - N
+  - M
+  - 左クリ
+  - 中クリ
+  - 右クリ
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - Snipe
+  - {t: ▽, type: trans}
+  - {t: 英数, h: Mac_Func}
+  - {t: SPACE, h: Shift}
+  - ENTER
+  - {t: かな, h: Mac_MarkNumMove}
   - Setting
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -124,48 +166,6 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  Mac_Default:
-  - Q
-  - W
-  - E
-  - R
-  - T
-  - Y
-  - U
-  - I
-  - O
-  - P
-  - {t: A, h: Shift}
-  - {t: S, h: Ctrl}
-  - {t: D, h: Alt}
-  - {t: F, h: LEFT WIN}
-  - G
-  - H
-  - {t: J, h: RIGHT WIN}
-  - {t: K, h: Alt}
-  - {t: L, h: Ctrl}
-  - {t: MINUS, h: Shift}
-  - Z
-  - X
-  - C
-  - V
-  - B
-  - N
-  - M
-  - 左クリ
-  - 中クリ
-  - 右クリ
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - Snipe
-  - {t: ▽, type: trans}
-  - {t: 英数, h: Mac_Func}
-  - {t: SPACE, h: Shift}
-  - ENTER
-  - {t: かな, h: Mac_MarkNumMove}
-  - Setting
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   Mac_MarkNumMove:
@@ -311,20 +311,20 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
   - 左クリ
   - 中クリ
   - 右クリ
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {type: held}
@@ -336,10 +336,94 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
+  Sym:
+  - QUESTION
+  - DOUBLE QUOTES
+  - EXCLAMATION
+  - {t: ▽, type: trans}
+  - TILDE
+  - {t: ▽, type: trans}
+  - UNDER
+  - LEFT PARENTHESIS
+  - RIGHT PARENTHESIS
+  - PERCENT
+  - AT
+  - SINGLE QUOTE
+  - DOLLAR
+  - LESS THAN
+  - GREATER THAN
+  - HASH
+  - COLON
+  - LEFT BRACKET
+  - RIGHT BRACKET
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - GRAVE
+  - CARET
+  - PIPE
+  - BACKSLASH
+  - AMPERSAND
+  - SEMICOLON
+  - LEFT BRACE
+  - RIGHT BRACE
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  Num:
+  - KP 1
+  - KP 2
+  - KP 3
+  - KP 4
+  - KP 5
+  - KP 6
+  - KP 7
+  - KP 8
+  - KP 9
+  - KP 0
+  - F1
+  - F2
+  - F3
+  - F4
+  - F5
+  - F11
+  - SLASH
+  - {t: ▽, type: trans}
+  - EQUAL
+  - MINUS
+  - F6
+  - F7
+  - F8
+  - F9
+  - F10
+  - F12
+  - ASTERISK
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - PLUS
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
 combos:
-- p: [7, 8]
+- p: [7, 6]
   k: BS
-- p: [28, 27]
+- p: [27, 26]
   k: Del
 - p: [11, 12]
   k: TAB
@@ -349,3 +433,7 @@ combos:
   k: HOME
 - p: [29, 28]
   k: END
+- p: [18, 19]
+  k: ENTER
+- p: [13, 16]
+  k: '&caps_word'
