@@ -82,7 +82,7 @@
         layers = <5>;
         input-processors =
             <&zip_xy_transform INPUT_TRANSFORM_Y_INVERT>,
-            //スクロール方向を逆転,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+            //スクロール方向を逆転,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
             <&zip_xy_to_scroll_mapper>;
     };
 };
@@ -144,6 +144,11 @@
         Braces {
             bindings = <&Braces>;
             key-positions = <27 28>;
+        };
+
+        Adj {
+            bindings = <&mo 9>;
+            key-positions = <34 37>;
         };
     };
 
@@ -284,7 +289,7 @@
 &kp Q              &kp W            &kp E            &kp R                &kp T                                                &kp Y             &kp U                 &kp I             &kp O             &kp P
 &hml LEFT_SHIFT A  &hml LEFT_GUI S  &hml LEFT_ALT D  &hml LEFT_CONTROL F  &kp G                                                &kp H             &hmr RIGHT_CONTROL J  &hmr RIGHT_ALT K  &hmr RIGHT_GUI L  &hmr RIGHT_SHIFT MINUS
 &kp Z              &kp X            &kp C            &kp V                &kp B                                                &kp N             &kp M                 &kp COMMA         &kp PERIOD        &kp SLASH
-&trans             &trans           &mo 7            &kp INS              &lt 3 LANGUAGE_2  &mt LEFT_SHIFT SPACE    &kp ENTER  &lt 2 LANGUAGE_1                        &mo 6             &trans            &trans
+&trans             &trans           &mo 7            &kp INS              &lt 3 LANGUAGE_2  &mt LEFT_SHIFT SPACE    &kp ENTER  &lt 2 LANGUAGE_1                        &trans            &trans            &trans
             >;
 
             sensor-bindings = <&mouse_scrl SCRL_DOWN SCRL_UP>;
@@ -292,10 +297,10 @@
 
         Mac_Default {
             bindings = <
-&kp Q              &kp W                &kp E            &kp R            &kp T                                                &kp Y             &kp U             &kp I             &kp O                 &kp P
-&hml LEFT_SHIFT A  &hml LEFT_CONTROL S  &hml LEFT_ALT D  &hml LEFT_WIN F  &kp G                                                &kp H             &hmr RIGHT_WIN J  &hmr RIGHT_ALT K  &hmr RIGHT_CONTROL L  &hmr RIGHT_SHIFT MINUS
-&kp Z              &kp X                &kp C            &kp V            &kp B                                                &kp N             &kp M             &mkp MB1          &mkp MB3              &mkp MB2
-&trans             &trans               &mo 7            &trans           &lt 5 LANGUAGE_2  &mt LEFT_SHIFT SPACE    &kp ENTER  &lt 4 LANGUAGE_1                    &mo 6             &trans                &trans
+&kp Q              &kp W                &kp E            &kp R            &kp T                                            &kp Y             &kp U             &kp I             &kp O                 &kp P
+&hml LEFT_SHIFT A  &hml LEFT_CONTROL S  &hml LEFT_ALT D  &hml LEFT_WIN F  &kp G                                            &kp H             &hmr RIGHT_WIN J  &hmr RIGHT_ALT K  &hmr RIGHT_CONTROL L  &hmr RIGHT_SHIFT MINUS
+&kp Z              &kp X                &kp C            &kp V            &kp B                                            &kp N             &kp M             &mkp MB1          &mkp MB3              &mkp MB2
+&trans             &trans               &mo 7            &trans           &lt 5 LANGUAGE_2  &mt LEFT_SHIFT SPACE    &mo 7  &lt 6 LANGUAGE_1                    &trans            &trans                &trans
             >;
 
             sensor-bindings = <&mouse_scrl SCRL_DOWN SCRL_UP>;
@@ -345,23 +350,12 @@
             sensor-bindings = <&re_kp C_VOLUME_DOWN C_VOLUME_UP>;
         };
 
-        Setting {
+        Num {
             bindings = <
-&bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4                         &trans          &trans  &trans  &trans  &trans
-&to 0         &to 1         &to 0         &to 1         &trans                               &trans          &trans  &trans  &trans  &trans
-&BTWinW_lay0  &BTMac_lay3   &BTWinP_lay0  &BTiPad_lay3  &trans                               &trans          &trans  &trans  &trans  &bt BT_CLR
-&trans        &trans        &trans        &trans        &trans        &trans    &bootloader  &studio_unlock          &trans  &trans  &bt BT_CLR_ALL
-            >;
-
-            sensor-bindings = <&inc_dec_kp LEFT_ARROW RIGHT_ARROW>;
-        };
-
-        Snipe {
-            bindings = <
-&trans  &trans  &trans  &trans  &trans                    &trans  &trans    &trans    &trans    &trans
-&trans  &trans  &trans  &trans  &trans                    &trans  &mkp MB1  &mkp MB3  &mkp MB2  &trans
-&trans  &trans  &trans  &trans  &trans                    &trans  &trans    &trans    &trans    &trans
-&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans            &trans    &trans    &trans
+&kp KP_NUMBER_1  &kp KP_NUMBER_2  &kp KP_NUMBER_3  &kp KP_NUMBER_4  &kp KP_NUMBER_5                    &kp KP_NUMBER_6  &kp KP_NUMBER_7  &kp KP_NUMBER_8  &kp KP_NUMBER_9  &kp KP_NUMBER_0
+&kp F1           &kp F2           &kp F3           &kp F4           &kp F5                             &kp PLUS         &kp LEFT         &kp DOWN         &kp UP_ARROW     &kp RIGHT
+&kp F6           &kp F7           &kp F8           &kp F9           &kp F10                            &kp ASTERISK     &kp EQUAL        &kp PAGE_DOWN    &kp PAGE_UP      &trans
+&trans           &trans           &trans           &trans           &trans           &trans    &trans  &trans                            &trans           &trans           &trans
             >;
         };
 
@@ -374,13 +368,24 @@
             >;
         };
 
-        Num {
+        Snipe {
             bindings = <
-&kp KP_NUMBER_1  &kp KP_NUMBER_2  &kp KP_NUMBER_3  &kp KP_NUMBER_4  &kp KP_NUMBER_5                    &kp KP_NUMBER_6  &kp KP_NUMBER_7  &kp KP_NUMBER_8  &kp KP_NUMBER_9  &kp KP_NUMBER_0
-&kp F1           &kp F2           &kp F3           &kp F4           &kp F5                             &kp PLUS         &kp LEFT         &kp DOWN         &kp UP_ARROW     &kp RIGHT
-&kp F6           &kp F7           &kp F8           &kp F9           &kp F10                            &kp ASTERISK     &kp EQUAL        &kp PAGE_DOWN    &kp PAGE_UP      &trans
-&trans           &trans           &trans           &trans           &trans           &trans    &trans  &trans                            &trans           &trans           &trans
+&trans  &trans  &trans  &trans  &trans                    &trans  &trans    &trans    &trans    &trans
+&trans  &trans  &trans  &trans  &trans                    &trans  &mkp MB1  &mkp MB3  &mkp MB2  &trans
+&trans  &trans  &trans  &trans  &trans                    &trans  &trans    &trans    &trans    &trans
+&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans            &trans    &trans    &trans
             >;
+        };
+
+        Adj {
+            bindings = <
+&bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4                         &trans          &trans  &trans  &trans  &trans
+&to 0         &to 1         &to 0         &to 1         &trans                               &trans          &trans  &trans  &trans  &trans
+&BTWinW_lay0  &BTMac_lay3   &BTWinP_lay0  &BTiPad_lay3  &trans                               &trans          &trans  &trans  &trans  &bt BT_CLR
+&trans        &trans        &trans        &trans        &trans        &trans    &bootloader  &studio_unlock          &trans  &trans  &bt BT_CLR_ALL
+            >;
+
+            sensor-bindings = <&inc_dec_kp LEFT_ARROW RIGHT_ARROW>;
         };
     };
 };
