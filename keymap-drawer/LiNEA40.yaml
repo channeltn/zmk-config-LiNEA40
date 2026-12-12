@@ -350,23 +350,23 @@ layers:
   - AT
   - SINGLE QUOTE
   - DOLLAR
-  - LESS THAN
-  - GREATER THAN
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - HASH
-  - COLON
+  - LESS THAN
   - LEFT BRACKET
   - RIGHT BRACKET
-  - {t: ▽, type: trans}
+  - GREATER THAN
   - {t: ▽, type: trans}
   - GRAVE
   - CARET
   - PIPE
   - BACKSLASH
   - AMPERSAND
-  - SEMICOLON
+  - COLON
   - LEFT BRACE
   - RIGHT BRACE
-  - {t: ▽, type: trans}
+  - SEMICOLON
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -394,21 +394,21 @@ layers:
   - F3
   - F4
   - F5
-  - F11
-  - SLASH
-  - {t: ▽, type: trans}
-  - EQUAL
-  - MINUS
+  - PLUS
+  - LEFT
+  - DOWN
+  - UP ARROW
+  - RIGHT
   - F6
   - F7
   - F8
   - F9
   - F10
-  - F12
   - ASTERISK
+  - EQUAL
+  - PAGE DOWN
+  - PAGE UP
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - PLUS
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -437,3 +437,9 @@ combos:
   k: ENTER
 - p: [13, 16]
   k: '&caps_word'
+- p: [7, 8]
+  k: '&Parenthesis'
+- p: [17, 18]
+  k: '&Brackets'
+- p: [27, 28]
+  k: '&Braces'
