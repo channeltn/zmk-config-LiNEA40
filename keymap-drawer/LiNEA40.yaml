@@ -226,7 +226,7 @@ layers:
   - F3
   - F4
   - F5
-  - PLUS
+  - COLON
   - LEFT
   - DOWN
   - UP ARROW
@@ -236,8 +236,8 @@ layers:
   - F8
   - F9
   - F10
-  - ASTERISK
-  - EQUAL
+  - DOUBLE QUOTES
+  - UNDER
   - PAGE DOWN
   - PAGE UP
   - {t: ▽, type: trans}
@@ -254,34 +254,34 @@ layers:
   - {t: ▽, type: trans}
   Sym:
   - QUESTION
-  - DOUBLE QUOTES
+  - AT
   - EXCLAMATION
   - {t: ▽, type: trans}
-  - TILDE
+  - PLUS
   - {t: ▽, type: trans}
-  - UNDER
+  - Sft+0x87
+  - ASTERISK
   - LEFT PARENTHESIS
-  - RIGHT PARENTHESIS
   - PERCENT
-  - AT
-  - SINGLE QUOTE
+  - LEFT BRACKET
+  - AMPERSAND
   - DOLLAR
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - HASH
   - LESS THAN
-  - LEFT BRACKET
   - RIGHT BRACKET
+  - BACKSLASH
   - GREATER THAN
   - {t: ▽, type: trans}
-  - GRAVE
-  - CARET
-  - PIPE
-  - BACKSLASH
-  - AMPERSAND
-  - COLON
   - LEFT BRACE
+  - EQUAL
+  - Sft+0x89
+  - '0x89'
+  - CARET
+  - SINGLE QUOTE
   - RIGHT BRACE
+  - PIPE
   - SEMICOLON
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
