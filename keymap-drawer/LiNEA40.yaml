@@ -98,10 +98,10 @@ layers:
   - {t: A, h: Shift}
   - {t: S, h: Ctrl}
   - {t: D, h: Alt}
-  - {t: F, h: LEFT WIN}
+  - {t: F, h: Gui}
   - G
   - H
-  - {t: J, h: RIGHT WIN}
+  - {t: J, h: Gui}
   - {t: K, h: Alt}
   - {t: L, h: Ctrl}
   - {t: MINUS, h: Shift}
