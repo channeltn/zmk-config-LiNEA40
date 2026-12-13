@@ -37,7 +37,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: 英数, h: WinNav}
   - {t: SPACE, h: Shift}
-  - Sym
+  - {t: ENTER, h: Sym}
   - {t: かな, h: Num}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -121,7 +121,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: 英数, h: MacNav}
   - {t: SPACE, h: Shift}
-  - Sym
+  - {t: ENTER, h: Sym}
   - {t: かな, h: Num}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -391,8 +391,6 @@ combos:
   k: HOME
 - p: [20, 21]
   k: END
-- p: [18, 19]
-  k: ENTER
 - p: [13, 16]
   k: '&caps_word'
 - p: [7, 8]
@@ -403,3 +401,9 @@ combos:
   k: '&Braces'
 - p: [34, 37]
   k: Adj
+- p: [16, 17]
+  k: 左クリ
+- p: [18, 19]
+  k: 右クリ
+- p: [16, 17, 18]
+  k: 中クリ
