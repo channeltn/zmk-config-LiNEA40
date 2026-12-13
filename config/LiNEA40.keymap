@@ -25,9 +25,14 @@
 #define SYM 6
 #define ADJ 7
 #define MSEMAC 8   // Mac用マウスボタンレイヤー（conditional_layersで自動有効化）
+#define SNIPE 9    // スナイプ（低速）レイヤー
 
 // オートマウスレイヤーのタイムアウト(ms)
 #define AML_TIMEOUT_MS 5000
+
+// スナイプ時のカーソル速度（SNIPE_MUL/SNIPE_DIV 倍。1/3なら約1/3の速さ）
+#define SNIPE_MUL 1
+#define SNIPE_DIV 3
 
 //mouse cursol
 &mmv {
@@ -81,6 +86,7 @@
         13   // F位置      hml       │
         17   // K位置      hmr       │
         19   // MINUS位置  hmr       ┘
+        34   // スナイプキー（左手側・Mseレイヤー上の &mo SNIPE）
     >;
 };
 
@@ -102,6 +108,15 @@
             <&zip_xy_transform INPUT_TRANSFORM_Y_INVERT>,
             //スクロール方向を逆転,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
             <&zip_xy_to_scroll_mapper>;
+    };
+
+    // スナイプ：&mo SNIPE を押している間、カーソル移動を低速化
+    // AMLのタイムアウト維持のため zip_temp_layer も併記
+    snipe {
+        layers = <SNIPE>;
+        input-processors =
+            <&zip_temp_layer MSE AML_TIMEOUT_MS>,
+            <&zip_xy_scaler SNIPE_MUL SNIPE_DIV>;
     };
 };
 
@@ -395,7 +410,7 @@
 &trans  &trans  &trans  &trans  &trans                    &trans  &trans    &mkp MB3  &trans    &trans
 &trans  &trans  &trans  &trans  &trans                    &trans  &mkp MB1  &trans    &mkp MB2  &trans
 &trans  &trans  &trans  &trans  &trans                    &trans  &trans    &trans    &trans    &trans
-&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans            &trans    &trans    &trans
+&trans  &trans  &trans  &trans  &mo SNIPE   &trans    &trans  &trans            &trans    &trans    &trans
             >;
 
             sensor-bindings = <&mouse_scrl SCRL_DOWN SCRL_UP>;
@@ -477,6 +492,16 @@
             >;
 
             sensor-bindings = <&mouse_scrl SCRL_DOWN SCRL_UP>;
+        };
+
+        // スナイプ（直接は呼ばない。Mseレイヤーの &mo SNIPE で有効化）
+        Snipe {
+            bindings = <
+&trans  &trans  &trans  &trans  &trans                    &trans  &trans    &trans    &trans    &trans
+&trans  &trans  &trans  &trans  &trans                    &trans  &trans    &trans    &trans    &trans
+&trans  &trans  &trans  &trans  &trans                    &trans  &trans    &trans    &trans    &trans
+&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans            &trans    &trans    &trans
+            >;
         };
     };
 };
