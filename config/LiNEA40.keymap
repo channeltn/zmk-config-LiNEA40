@@ -93,7 +93,7 @@
 // クリックしたらAMLタイムアウトを延長
 &mkp_input_listener {
     extend_aml {
-        layers = <MSE MSEMAC SNIPE>;
+        layers = <MSE MSEMAC>;
         input-processors = <&zip_temp_layer MSE AML_TIMEOUT_MS>;
     };
 };
