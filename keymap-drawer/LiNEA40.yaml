@@ -79,7 +79,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: 英数, h: MacNav}
   - {t: SPACE, h: Shift}
-  - Sym
+  - {t: ENTER, h: Sym}
   - {t: かな, h: Num}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
