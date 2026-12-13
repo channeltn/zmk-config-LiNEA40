@@ -295,15 +295,15 @@
             label = "BTWIN1_LAY0";
         };
 
-        BTMac_lay1: BTMac_lay2 {
+        BTMac_lay1: BTMac_lay1 {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
             bindings = <&bt BT_SEL 1>, <&macro_wait_time 200>, <&to 1>;
 
-            label = "BTMAC_LAY2";
+            label = "BTMAC_LAY1";
         };
 
-        BTWinP_lay0: BTWin2_lay0 {
+        BTWinP_lay0: BTWinP_lay0 {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
             bindings = <&bt BT_SEL 2>, <&macro_wait_time 200>, <&to 0>;
@@ -311,12 +311,12 @@
             label = "BTWIN2_LAY0";
         };
 
-        BTiPad_lay1: BTiPad_layer2 {
+        BTiPad_lay1: BTiPad_lay1 {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
             bindings = <&bt BT_SEL 3>, <&macro_wait_time 200>, <&to 1>;
 
-            label = "BTIPAD_LAYER2";
+            label = "BTIPAD_LAY1";
         };
 
         ForwardWordDelete_Mac: ForwardWordDeleteForMac {
