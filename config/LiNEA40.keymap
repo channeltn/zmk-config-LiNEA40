@@ -24,9 +24,8 @@
 #define MACNAV 4
 #define NUM 5
 #define SYM 6
-#define FN 7
-#define ADJ 8
-#define MSEMAC 9   // Mac用マウスボタンレイヤー（conditional_layersで自動有効化）
+#define ADJ 7
+#define MSEMAC 8   // Mac用マウスボタンレイヤー（conditional_layersで自動有効化）
 
 #define JP_DQUOTE       AT                // "
 #define JP_AMPERSAND    CARET             // &
@@ -191,7 +190,7 @@
         };
 
         Adj {
-            bindings = <&mo 8>;
+            bindings = <&mo ADJ>;
             key-positions = <34 37>;
         };
     };
