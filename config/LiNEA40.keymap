@@ -130,7 +130,7 @@
         layers = <5>;
         input-processors =
             <&zip_xy_transform INPUT_TRANSFORM_Y_INVERT>,
-            //スクロール方向を逆転,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+            //スクロール方向を逆転,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
             <&zip_xy_to_scroll_mapper>;
     };
 };
@@ -460,7 +460,7 @@
         Mac {
             bindings = <
 &kp Q              &kp W                &kp E            &kp R            &kp T                                            &kp Y             &kp U             &kp I             &kp O                 &kp P
-&hml LEFT_SHIFT A  &hml LEFT_CONTROL S  &hml LEFT_ALT D  &hml LEFT_WIN F  &kp G                                            &kp H             &hmr RIGHT_WIN J  &hmr RIGHT_ALT K  &hmr RIGHT_CONTROL L  &hmr RIGHT_SHIFT MINUS
+&hml LEFT_SHIFT A  &hml LEFT_CONTROL S  &hml LEFT_ALT D  &hml LEFT_GUI F  &kp G                                            &kp H             &hmr RIGHT_GUI J  &hmr RIGHT_ALT K  &hmr RIGHT_CONTROL L  &hmr RIGHT_SHIFT MINUS
 &kp Z              &kp X                &kp C            &kp V            &kp B                                            &kp N             &kp M             &kp COMMA         &kp PERIOD            &kp SLASH
 &trans             &trans               &trans           &trans           &lt 4 LANGUAGE_2  &mt LEFT_SHIFT SPACE    &mo 6  &lt 5 LANGUAGE_1                    &trans            &trans                &trans
             >;
