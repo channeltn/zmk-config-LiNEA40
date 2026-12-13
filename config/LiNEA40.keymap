@@ -25,14 +25,9 @@
 #define SYM 6
 #define ADJ 7
 #define MSEMAC 8   // Mac用マウスボタンレイヤー（conditional_layersで自動有効化）
-#define SNIPE 9    // スナイプ（低速）レイヤー
 
 // オートマウスレイヤーのタイムアウト(ms)
 #define AML_TIMEOUT_MS 5000
-
-// スナイプ時のカーソル速度（SNIPE_MUL/SNIPE_DIV 倍。1/3なら約1/3の速さ）
-#define SNIPE_MUL 1
-#define SNIPE_DIV 3
 
 //mouse cursol
 &mmv {
@@ -86,7 +81,6 @@
         13   // F位置      hml       │
         17   // K位置      hmr       │
         19   // MINUS位置  hmr       ┘
-        34   // スナイプキー（左手側・Mseレイヤー上の &mo SNIPE）
     >;
 };
 
@@ -108,15 +102,6 @@
             <&zip_xy_transform INPUT_TRANSFORM_Y_INVERT>,
             //スクロール方向を逆転,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
             <&zip_xy_to_scroll_mapper>;
-    };
-
-    // スナイプ：&mo SNIPE を押している間、カーソル移動を低速化
-    // AMLのタイムアウト維持のため zip_temp_layer も併記
-    snipe {
-        layers = <SNIPE>;
-        input-processors =
-            // <&zip_temp_layer MSE AML_TIMEOUT_MS>,
-            <&zip_xy_scaler SNIPE_MUL SNIPE_DIV>;
     };
 };
 
@@ -399,7 +384,7 @@
 &kp Q              &kp W                 &kp E            &kp R                &kp T                                            &kp Y             &kp U                 &kp I             &kp O                  &kp P
 &hml LEFT_SHIFT A  &hml_ring LEFT_GUI S  &hml LEFT_ALT D  &hml LEFT_CONTROL F  &kp G                                            &kp H             &hmr RIGHT_CONTROL J  &hmr RIGHT_ALT K  &hmr_ring RIGHT_GUI L  &hmr RIGHT_SHIFT MINUS
 &kp Z              &kp X                 &kp C            &kp V                &kp B                                            &kp N             &kp M                 &kp COMMA         &kp PERIOD             &kp SLASH
-&trans             &trans                &trans           &trans               &lt 3 LANGUAGE_2  &mt LEFT_SHIFT SPACE    &mo 6  &lt 5 LANGUAGE_1                        &trans            &trans                 &trans
+&trans             &trans                &trans           &trans               &lt WINNAV LANGUAGE_2  &mt LEFT_SHIFT SPACE    &mo SYM  &lt NUM LANGUAGE_1                        &trans            &trans                 &trans
             >;
 
             sensor-bindings = <&mouse_scrl SCRL_DOWN SCRL_UP>;
@@ -410,7 +395,7 @@
 &trans  &trans  &trans  &trans  &trans                    &trans  &trans    &mkp MB3  &trans    &trans
 &trans  &trans  &trans  &trans  &trans                    &trans  &mkp MB1  &trans    &mkp MB2  &trans
 &trans  &trans  &trans  &trans  &trans                    &trans  &trans    &trans    &trans    &trans
-&trans  &trans  &trans  &trans  &mo SNIPE   &trans    &trans  &trans            &trans    &trans    &trans
+&trans  &trans  &trans  &trans  &trans   &trans    &trans  &trans            &trans    &trans    &trans
             >;
 
             sensor-bindings = <&mouse_scrl SCRL_DOWN SCRL_UP>;
@@ -421,7 +406,7 @@
 &kp Q              &kp W                &kp E            &kp R            &kp T                                            &kp Y             &kp U             &kp I             &kp O                 &kp P
 &hml LEFT_SHIFT A  &hml LEFT_CONTROL S  &hml LEFT_ALT D  &hml LEFT_WIN F  &kp G                                            &kp H             &hmr RIGHT_WIN J  &hmr RIGHT_ALT K  &hmr RIGHT_CONTROL L  &hmr RIGHT_SHIFT MINUS
 &kp Z              &kp X                &kp C            &kp V            &kp B                                            &kp N             &kp M             &kp COMMA         &kp PERIOD            &kp SLASH
-&trans             &trans               &trans           &trans           &lt 4 LANGUAGE_2  &mt LEFT_SHIFT SPACE    &mo 6  &lt 5 LANGUAGE_1                    &trans            &trans                &trans
+&trans             &trans               &trans           &trans           &lt MACNAV LANGUAGE_2  &mt LEFT_SHIFT SPACE    &mo SYM  &lt NUM LANGUAGE_1                    &trans            &trans                &trans
             >;
 
             sensor-bindings = <&mouse_scrl SCRL_DOWN SCRL_UP>;
@@ -492,16 +477,6 @@
             >;
 
             sensor-bindings = <&mouse_scrl SCRL_DOWN SCRL_UP>;
-        };
-
-        // スナイプ（直接は呼ばない。Mseレイヤーの &mo SNIPE で有効化）
-        Snipe {
-            bindings = <
-&trans  &trans  &trans  &trans  &trans                    &trans  &trans    &mkp MB3  &trans    &trans
-&trans  &trans  &trans  &trans  &trans                    &trans  &mkp MB1  &trans    &mkp MB2  &trans
-&trans  &trans  &trans  &trans  &trans                    &trans  &trans    &trans    &trans    &trans
-&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans            &trans    &trans    &trans
-            >;
         };
     };
 };
