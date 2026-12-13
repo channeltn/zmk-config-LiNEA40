@@ -14,8 +14,18 @@
 //#define FUNCTION 4
 //#define SCROLL 5
 //#define WIRELESS 6
-// OS設定を日本語キーボードのまま使用するための変換定義
 
+#define WIN 0
+#define MSE 1      // オートマウスレイヤー（推奨どおりレイヤー1）
+#define MAC 2
+#define WINNAV 3
+#define MACNAV 4
+#define NUM 5
+#define SYM 6
+#define SNIPE 7
+#define ADJ 8
+
+// OS設定を日本語キーボードのまま使用するための変換定義
 #define JP_DQUOTE       AT                // "
 #define JP_AMPERSAND    CARET             // &
 #define JP_QUOTE        AMPERSAND         // '
