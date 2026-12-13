@@ -22,8 +22,8 @@
 #define MACNAV 4
 #define NUM 5
 #define SYM 6
-#define SNIPE 7
-#define ADJ 8
+#define ADJ 7
+#define MSE_MAC 8   // Mac用マウスボタンレイヤー（conditional_layersで自動有効化）
 
 // OS設定を日本語キーボードのまま使用するための変換定義
 
@@ -52,11 +52,9 @@
 #define JP_HANZEN       GRAVE             // 半角/全角
 
 // オートマウスレイヤーのタイムアウト(ms)
-
 #define AML_TIMEOUT_MS 5000
 
 //mouse cursol
-
 &mmv {
     delay-ms = <20>;
     trigger-period-ms = <5>;
@@ -65,7 +63,6 @@
 };
 
 //mouse scroll
-
 &msc {
     delay-ms = <3>;
     trigger-period-ms = <3>;
@@ -92,7 +89,35 @@
     };
 };
 
+// オートマウスレイヤー(AML)：Input Processor版
+// ※ overlay側の automouse-layer は無効（コメントアウト）のままにすること
+&zip_temp_layer {
+    // 直前200ms以内にキー入力があればAMLを発動しない（打鍵中の誤爆防止）
+    require-prior-idle-ms = <200>;
+
+    // 下記以外のキーを押すとAMLが解除される
+    excluded-positions = <
+        7    // I位置      MB3
+        16   // J位置      MB1
+        18   // L位置      MB2
+        10   // A位置      hml       ┐ ホームロウModは
+        11   // S位置      hml_ring  │ ホールド時はAML維持（Shift+クリック等）
+        12   // D位置      hml       │ タップ時のみ解除（kp_exit_AML）
+        13   // F位置      hml       │
+        17   // K位置      hmr       │
+        19   // MINUS位置  hmr       ┘
+    >;
+};
+
+// クリックしたらAMLタイムアウトを延長
+&mkp_input_listener {
+    input-processors = <&zip_temp_layer MOUSE AML_TIMEOUT_MS>;
+};
+
 &trackball_listener {
+    // ボール操作後、AML_TIMEOUT_MSの間レイヤー1を有効化
+    input-processors = <&zip_temp_layer MOUSE AML_TIMEOUT_MS>;
+
     scroller {
         layers = <5>;
         input-processors =
@@ -169,105 +194,85 @@
 
     behaviors {
         //HRM_左手
-
         hml: home_row_mod_left {
             compatible = "zmk,behavior-hold-tap";
             #binding-cells = <2>;
 
             // balanced または tap-preferred を指定する
-
             flavor = "balanced";
 
             // 125から150（または170）に増やしてみる
-
             require-prior-idle-ms = <150>;
 
             // 200から280に増やして、長押しの判定を厳しくする
-
             tapping-term-ms = <280>;
             quick-tap-ms = <175>;
             bindings = <&kp>, <&kp>;
 
             // List of keys on the right side of the keyboard
-
             hold-trigger-key-positions = <5 6 7 8 9 15 16 17 18 19 25 26 27 28 29>;
             hold-trigger-on-release;
         };
 
         //HRM_右手
-
         hmr: home_row_mod_right {
             compatible = "zmk,behavior-hold-tap";
             #binding-cells = <2>;
 
             // balanced または tap-preferred を指定する
-
             flavor = "balanced";
 
             // 125から150（または170）に増やしてみる
-
             require-prior-idle-ms = <150>;
 
             // 200から280に増やして、長押しの判定を厳しくする
-
             tapping-term-ms = <280>;
             quick-tap-ms = <175>;
             bindings = <&kp>, <&kp>;
 
             // List of keys on the left side of the keyboard
-
             hold-trigger-key-positions = <0 1 2 3 4 10 11 12 13 14 20 21 22 23 24>;
             hold-trigger-on-release;
         };
 
         //HRM_左手薬指専用(判定時間眺め)
-
         hml_ring: home_row_mod_left_ring {
             compatible = "zmk,behavior-hold-tap";
             #binding-cells = <2>;
 
             // balanced または tap-preferred を指定する
-
             flavor = "tap-preferred";
 
             // 125から150（または170）に増やしてみる
-
             require-prior-idle-ms = <175>;
 
             // 300から350に増やして、長押しの判定を厳しくする
-
             tapping-term-ms = <330>;
             quick-tap-ms = <175>;
             bindings = <&kp>, <&kp>;
 
             // List of keys on the right side of the keyboard
-
             hold-trigger-key-positions = <5 6 7 8 9 15 16 17 18 19 25 26 27 28 29>;
             hold-trigger-on-release;
         };
 
         //HRM_右手薬指専用(判定時間眺め)
-
         hmr_ring: home_row_mod_right_ring {
             compatible = "zmk,behavior-hold-tap";
             #binding-cells = <2>;
 
             // balanced または tap-preferred を指定する
-
             flavor = "tap-preferred";
 
             // 125から150（または170）に増やしてみる
-
             require-prior-idle-ms = <150>;
 
             // 300から350に増やして、長押しの判定を厳しくする
-
             tapping-term-ms = <330>;
             quick-tap-ms = <175>;
             bindings = <&kp>, <&kp>;
 
             // List of keys on the left side of the keyboard
-
             hold-trigger-key-positions = <0 1 2 3 4 10 11 12 13 14 20 21 22 23 24>;
             hold-trigger-on-release;
         };
@@ -285,9 +290,50 @@
 
             tap-ms = <20>;
         };
+
+        // レイヤーをOFFにする（AML解除用）
+        tog_off: toggle_layer_off {
+            compatible = "zmk,behavior-toggle-layer";
+            #binding-cells = <1>;
+            display-name = "Toggle Layer Off";
+            toggle-mode = "off";
+        };
+    };
+
+    // Mac用: レイヤー1(Mse)と2(Mac)が同時に有効ならレイヤー9を重ねる
+    // （Macレイヤーが番号上Mseより上位で、MB1/2/3が届かないため）
+    conditional_layers {
+        compatible = "zmk,conditional-layers";
+
+        mac_mouse {
+            if-layers = <MSE MAC>;
+            then-layer = <MSE_MAC>;
+        };
     };
 
     macros {
+        // AML解除
+        exit_AML: exit_AML {
+            compatible = "zmk,behavior-macro";
+            wait-ms = <0>;
+            tap-ms = <0>;
+            #binding-cells = <0>;
+            bindings = <&tog_off MOUSE>;
+
+            label = "EXIT_AML";
+        };
+
+        // キーを押した後にAML解除
+        kp_exit_AML: kp_exit_AML {
+            compatible = "zmk,behavior-macro-one-param";
+            wait-ms = <0>;
+            tap-ms = <0>;
+            #binding-cells = <1>;
+            bindings = <&macro_param_1to1 &kp MACRO_PLACEHOLDER>, <&exit_AML>;
+
+            label = "KP_EXIT_AML";
+        };
+
         BTWinW_lay0: BTWinW_lay0 {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
@@ -368,8 +414,8 @@
 
         Mse {
             bindings = <
-&trans  &trans  &trans  &trans  &trans                    &trans  &trans    &trans    &trans    &trans
-&trans  &trans  &trans  &trans  &trans                    &trans  &mkp MB1  &mkp MB3  &mkp MB2  &trans
+&trans  &trans  &trans  &trans  &trans                    &trans  &trans    &mkp MB3  &trans    &trans
+&trans  &trans  &trans  &trans  &trans                    &trans  &mkp MB1  &trans    &mkp MB2  &trans
 &trans  &trans  &trans  &trans  &trans                    &trans  &trans    &trans    &trans    &trans
 &trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans            &trans    &trans    &trans
             >;
@@ -441,6 +487,18 @@
             >;
 
             sensor-bindings = <&inc_dec_kp LEFT_ARROW RIGHT_ARROW>;
+        };
+
+        // Mac用マウスボタン（レイヤー1+2が有効な間だけ自動で重なる。直接は呼ばない）
+        MseMac {
+            bindings = <
+&trans  &trans  &trans  &trans  &trans                    &trans  &trans    &mkp MB3  &trans    &trans
+&trans  &trans  &trans  &trans  &trans                    &trans  &mkp MB1  &trans    &mkp MB2  &trans
+&trans  &trans  &trans  &trans  &trans                    &trans  &trans    &trans    &trans    &trans
+&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans            &trans    &trans    &trans
+            >;
+
+            sensor-bindings = <&mouse_scrl SCRL_DOWN SCRL_UP>;
         };
     };
 };
