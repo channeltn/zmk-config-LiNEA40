@@ -93,7 +93,7 @@
 // クリックしたらAMLタイムアウトを延長
 &mkp_input_listener {
     extend_aml {
-        layers = <MSE MSEMAC>;
+        layers = <MSE MSEMAC SNIPE>;
         input-processors = <&zip_temp_layer MSE AML_TIMEOUT_MS>;
     };
 };
@@ -115,7 +115,7 @@
     snipe {
         layers = <SNIPE>;
         input-processors =
-            <&zip_temp_layer MSE AML_TIMEOUT_MS>,
+            // <&zip_temp_layer MSE AML_TIMEOUT_MS>,
             <&zip_xy_scaler SNIPE_MUL SNIPE_DIV>;
     };
 };
@@ -488,7 +488,7 @@
 &trans  &trans  &trans  &trans  &trans                    &trans  &trans    &mkp MB3  &trans    &trans
 &trans  &trans  &trans  &trans  &trans                    &trans  &mkp MB1  &trans    &mkp MB2  &trans
 &trans  &trans  &trans  &trans  &trans                    &trans  &trans    &trans    &trans    &trans
-&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans            &trans    &trans    &trans
+&trans  &trans  &trans  &trans  &mo SNIPE  &trans    &trans  &trans            &trans    &trans    &trans
             >;
 
             sensor-bindings = <&mouse_scrl SCRL_DOWN SCRL_UP>;
@@ -497,8 +497,8 @@
         // スナイプ（直接は呼ばない。Mseレイヤーの &mo SNIPE で有効化）
         Snipe {
             bindings = <
-&trans  &trans  &trans  &trans  &trans                    &trans  &trans    &trans    &trans    &trans
-&trans  &trans  &trans  &trans  &trans                    &trans  &trans    &trans    &trans    &trans
+&trans  &trans  &trans  &trans  &trans                    &trans  &trans    &mkp MB3  &trans    &trans
+&trans  &trans  &trans  &trans  &trans                    &trans  &mkp MB1  &trans    &mkp MB2  &trans
 &trans  &trans  &trans  &trans  &trans                    &trans  &trans    &trans    &trans    &trans
 &trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans            &trans    &trans    &trans
             >;
