@@ -50,8 +50,10 @@
 #define JP_EISU         LANGUAGE_2        // 英数
 #define JP_HANZEN       GRAVE             // 半角/全角
 
-//mouse cursol
+// オートマウスレイヤーのタイムアウト(ms)
+#define AML_TIMEOUT_MS 5000
 
+//mouse cursol
 &mmv {
     delay-ms = <20>;
     trigger-period-ms = <5>;
@@ -60,7 +62,6 @@
 };
 
 //mouse scroll
-
 &msc {
     delay-ms = <3>;
     trigger-period-ms = <3>;
@@ -82,7 +83,7 @@
 
 &msc_input_listener {
     speed_up {
-        layers = <4>;
+        layers = <MACNAV>;
         input-processors = <&zip_wheel_scaler 3 1>; //スクロールを3倍速にする
     };
 };
