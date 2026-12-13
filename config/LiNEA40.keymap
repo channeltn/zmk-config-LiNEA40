@@ -98,14 +98,16 @@
     // 下記以外のキーを押すとAMLが解除される
 
     excluded-positions = <
+        6    // U位置      MB1
         7    // I位置      MB3
-        16   // J位置      MB1
-        18   // L位置      MB2
+        8    // O位置      MB2
         10   // A位置      hml       ┐ ホームロウModは
         11   // S位置      hml_ring  │ ホールド時はAML維持（Shift+クリック等）
         12   // D位置      hml       │ タップ時のみ解除（kp_exit_AML）
         13   // F位置      hml       │
+        16   // J位置      hmr       │
         17   // K位置      hmr       │
+        18   // L位置      hmr       │
         19   // MINUS位置  hmr       ┘
     >;
 };
