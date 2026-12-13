@@ -274,9 +274,9 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - '&BTWinW_lay0'
-  - '&BTMac_lay2'
+  - '&BTMac_lay1'
   - '&BTWinP_lay0'
-  - '&BTiPad_lay2'
+  - '&BTiPad_lay1'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
