@@ -148,17 +148,17 @@
             key-positions = <34 37>;
         };
 
-        MB1 {
+        MouseButton1 {
             bindings = <&mkp MB1>;
             key-positions = <16 17>;
         };
 
-        MB2 {
+        MouseButton2 {
             bindings = <&mkp MB2>;
             key-positions = <18 19>;
         };
 
-        MB3 {
+        MouseButton3 {
             bindings = <&mkp MB3>;
             key-positions = <16 17 18>;
         };
