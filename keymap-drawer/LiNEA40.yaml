@@ -37,7 +37,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: 英数, h: WinNav}
   - {t: SPACE, h: Shift}
-  - {t: Ctrl, h: Sym}
+  - Sym
   - {t: かな, h: Num}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -121,7 +121,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: 英数, h: MacNav}
   - {t: SPACE, h: Shift}
-  - {t: Gui, h: Sym}
+  - Sym
   - {t: かな, h: Num}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
