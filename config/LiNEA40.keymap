@@ -59,7 +59,7 @@
 
 &msc_input_listener {
     speed_up {
-        layers = <MACNAV>;
+        layers = <4>;
         input-processors = <&zip_wheel_scaler 3 1>; //スクロールを3倍速にする
     };
 };
@@ -320,12 +320,12 @@
             label = "BTWIN1_LAY0";
         };
 
-        BTMac_lay2: BTMac_lay3 {
+        BTMac_lay2: BTMac_lay2 {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
             bindings = <&bt BT_SEL 1>, <&macro_wait_time 200>, <&to 2>;
 
-            label = "BTMAC_LAY3";
+            label = "BTMAC_LAY2";
         };
 
         BTWinP_lay0: BTWin2_lay0 {
@@ -336,12 +336,12 @@
             label = "BTWIN2_LAY0";
         };
 
-        BTiPad_lay2: BTiPad_layer3 {
+        BTiPad_lay2: BTiPad_layer2 {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
             bindings = <&bt BT_SEL 3>, <&macro_wait_time 200>, <&to 2>;
 
-            label = "BTIPAD_LAYER3";
+            label = "BTIPAD_LAYER2";
         };
 
         ForwardWordDelete_Mac: ForwardWordDeleteForMac {
@@ -384,7 +384,7 @@
 &kp Q              &kp W                 &kp E            &kp R                &kp T                                            &kp Y             &kp U                 &kp I             &kp O                  &kp P
 &hml LEFT_SHIFT A  &hml_ring LEFT_GUI S  &hml LEFT_ALT D  &hml LEFT_CONTROL F  &kp G                                            &kp H             &hmr RIGHT_CONTROL J  &hmr RIGHT_ALT K  &hmr_ring RIGHT_GUI L  &hmr RIGHT_SHIFT MINUS
 &kp Z              &kp X                 &kp C            &kp V                &kp B                                            &kp N             &kp M                 &kp COMMA         &kp PERIOD             &kp SLASH
-&trans             &trans                &trans           &trans               &lt WINNAV LANGUAGE_2  &mt LEFT_SHIFT SPACE    &mo SYM  &lt NUM LANGUAGE_1                        &trans            &trans                 &trans
+&trans             &trans                &trans           &trans               &lt 3 LANGUAGE_2  &mt LEFT_SHIFT SPACE    &mo 6  &lt 5 LANGUAGE_1                        &trans            &trans                 &trans
             >;
 
             sensor-bindings = <&mouse_scrl SCRL_DOWN SCRL_UP>;
@@ -406,7 +406,7 @@
 &kp Q              &kp W                &kp E            &kp R            &kp T                                            &kp Y             &kp U             &kp I             &kp O                 &kp P
 &hml LEFT_SHIFT A  &hml LEFT_CONTROL S  &hml LEFT_ALT D  &hml LEFT_WIN F  &kp G                                            &kp H             &hmr RIGHT_WIN J  &hmr RIGHT_ALT K  &hmr RIGHT_CONTROL L  &hmr RIGHT_SHIFT MINUS
 &kp Z              &kp X                &kp C            &kp V            &kp B                                            &kp N             &kp M             &kp COMMA         &kp PERIOD            &kp SLASH
-&trans             &trans               &trans           &trans           &lt MACNAV LANGUAGE_2  &mt LEFT_SHIFT SPACE    &mo SYM  &lt NUM LANGUAGE_1                    &trans            &trans                &trans
+&trans             &trans               &trans           &trans           &lt 4 LANGUAGE_2  &mt LEFT_SHIFT SPACE    &mo 6  &lt 5 LANGUAGE_1                    &trans            &trans                &trans
             >;
 
             sensor-bindings = <&mouse_scrl SCRL_DOWN SCRL_UP>;
