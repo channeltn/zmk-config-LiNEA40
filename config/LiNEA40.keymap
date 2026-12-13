@@ -86,7 +86,9 @@
 
 // クリックしたらAMLタイムアウトを延長
 &mkp_input_listener {
-    input-processors = <&zip_temp_layer MSE AML_TIMEOUT_MS>;
+    extend_aml {
+        input-processors = <&zip_temp_layer MSE AML_TIMEOUT_MS>;
+    };
 };
 
 &trackball_listener {
