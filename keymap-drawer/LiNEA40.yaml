@@ -305,8 +305,8 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - {type: held}
+  - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -403,3 +403,5 @@ combos:
   k: '&Braces'
 - p: [34, 37]
   k: Adj
+- p: [10, 11]
+  k: Snipe
