@@ -45,7 +45,7 @@
 #define JP_HANZEN       GRAVE             // 半角/全角
 
 // オートマウスレイヤーのタイムアウト(ms)
-#define AML_TIMEOUT_MS 5000
+#define AML_TIMEOUT_MS 1000
 
 //mouse cursol
 &mmv {
