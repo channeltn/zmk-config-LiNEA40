@@ -24,7 +24,7 @@
 #define NUM 5
 #define SYM 6
 #define ADJ 7
-#define MSE_MAC 8   // Mac用マウスボタンレイヤー（conditional_layersで自動有効化）
+#define MSEMAC 8   // Mac用マウスボタンレイヤー（conditional_layersで自動有効化）
 
 // オートマウスレイヤーのタイムアウト(ms)
 #define AML_TIMEOUT_MS 5000
@@ -282,7 +282,7 @@
 
         mac_mouse {
             if-layers = <MSE MAC>;
-            then-layer = <MSE_MAC>;
+            then-layer = <MSEMAC>;
         };
     };
 
