@@ -26,6 +26,32 @@
 #define SNIPE_DIV 3
 
 // OS設定を日本語キーボードのまま使用するための変換定義
+#ifdef KEYMAP_DRAWER
+// キー配列図(keymap-drawer)の描画専用：実際に入力される記号を凡例に表示する
+#define JP_DQUOTE       DOUBLE_QUOTES
+#define JP_AMPERSAND    AMPERSAND
+#define JP_QUOTE        SINGLE_QUOTE
+#define JP_EQUAL        EQUAL
+#define JP_CARET        CARET
+#define JP_YEN          YEN
+#define JP_PLUS         PLUS
+#define JP_TILDE        TILDE
+#define JP_PIPE         PIPE
+#define JP_AT           AT
+#define JP_COLON        COLON
+#define JP_ASTERISK     ASTERISK
+#define JP_BACKQUOTE    GRAVE
+#define JP_UNDERSCORE   UNDERSCORE
+#define JP_LBRACKET     LEFT_BRACKET
+#define JP_RBRACKET     RIGHT_BRACKET
+#define JP_LPAREN       LEFT_PARENTHESIS
+#define JP_RPAREN       RIGHT_PARENTHESIS
+#define JP_LBRACE       LEFT_BRACE
+#define JP_RBRACE       RIGHT_BRACE
+#define JP_KANA         LANGUAGE_1
+#define JP_EISU         LANGUAGE_2
+#define JP_HANZEN       GRAVE
+#else
 #define JP_DQUOTE       AT                // "
 #define JP_AMPERSAND    CARET             // &
 #define JP_QUOTE        AMPERSAND         // '
@@ -49,6 +75,7 @@
 #define JP_KANA         LANGUAGE_1        // かな
 #define JP_EISU         LANGUAGE_2        // 英数
 #define JP_HANZEN       GRAVE             // 半角/全角
+#endif
 
 // オートマウスレイヤーのタイムアウト(ms)
 #define AML_TIMEOUT_MS 1000
