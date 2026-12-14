@@ -20,7 +20,7 @@ layers:
   - {t: J, h: Ctrl}
   - {t: K, h: Alt}
   - {t: L, h: Gui}
-  - {t: MINUS, h: Shift}
+  - {t: '-', h: Shift}
   - Z
   - X
   - C
@@ -104,7 +104,7 @@ layers:
   - {t: J, h: RIGHT WIN}
   - {t: K, h: Alt}
   - {t: L, h: Ctrl}
-  - {t: MINUS, h: Shift}
+  - {t: '-', h: Shift}
   - Z
   - X
   - C
