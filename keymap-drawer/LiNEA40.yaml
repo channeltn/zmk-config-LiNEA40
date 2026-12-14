@@ -256,7 +256,7 @@ layers:
   - QUESTION
   - AT
   - EXCLAMATION
-  - {t: ▽, type: trans}
+  - COLON
   - PLUS
   - {t: ▽, type: trans}
   - Sft+0x87
@@ -266,8 +266,8 @@ layers:
   - LEFT BRACKET
   - AMPERSAND
   - DOLLAR
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - DOUBLE QUOTES
+  - UNDER
   - HASH
   - LESS THAN
   - RIGHT BRACKET
