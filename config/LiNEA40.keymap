@@ -211,7 +211,8 @@
             // 200から280に増やして、長押しの判定を厳しくする
             tapping-term-ms = <280>;
             quick-tap-ms = <175>;
-            bindings = <&kp>, <&kp>;
+            bindings = <&kp>, <&kp_exit_AML>;
+            //bindings = <&kp>, <&kp>;
 
             // List of keys on the right side of the keyboard
             hold-trigger-key-positions = <5 6 7 8 9 15 16 17 18 19 25 26 27 28 29 34 35 36 37>;
@@ -232,7 +233,8 @@
             // 200から280に増やして、長押しの判定を厳しくする
             tapping-term-ms = <280>;
             quick-tap-ms = <175>;
-            bindings = <&kp>, <&kp>;
+            bindings = <&kp>, <&kp_exit_AML>;
+            //bindings = <&kp>, <&kp>;
 
             // List of keys on the left side of the keyboard
             hold-trigger-key-positions = <0 1 2 3 4 10 11 12 13 14 20 21 22 23 24 34 35 36 37>;
@@ -253,7 +255,8 @@
             // 300から350に増やして、長押しの判定を厳しくする
             tapping-term-ms = <330>;
             quick-tap-ms = <175>;
-            bindings = <&kp>, <&kp>;
+            bindings = <&kp>, <&kp_exit_AML>;
+            //bindings = <&kp>, <&kp>;
 
             // List of keys on the right side of the keyboard
             hold-trigger-key-positions = <5 6 7 8 9 15 16 17 18 19 25 26 27 28 29 34 35 36 37>;
@@ -274,7 +277,8 @@
             // 300から350に増やして、長押しの判定を厳しくする
             tapping-term-ms = <330>;
             quick-tap-ms = <175>;
-            bindings = <&kp>, <&kp>;
+            bindings = <&kp>, <&kp_exit_AML>;
+            //bindings = <&kp>, <&kp>;
 
             // List of keys on the left side of the keyboard
             hold-trigger-key-positions = <0 1 2 3 4 10 11 12 13 14 20 21 22 23 24 34 35 36 37>;
