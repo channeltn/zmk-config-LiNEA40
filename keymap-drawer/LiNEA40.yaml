@@ -211,22 +211,22 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   Num:
-  - KP 1
-  - KP 2
-  - KP 3
-  - KP 4
-  - KP 5
-  - KP 6
-  - KP 7
-  - KP 8
-  - KP 9
-  - KP 0
+  - '1'
+  - '2'
+  - '3'
+  - '4'
+  - '5'
+  - '6'
+  - '7'
+  - '8'
+  - '9'
+  - '0'
   - F1
   - F2
   - F3
   - F4
   - F5
-  - COLON
+  - {t: ▽, type: trans}
   - LEFT
   - DOWN
   - UP ARROW
@@ -236,8 +236,8 @@ layers:
   - F8
   - F9
   - F10
-  - DOUBLE QUOTES
-  - UNDER
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - PAGE DOWN
   - PAGE UP
   - {t: ▽, type: trans}
@@ -393,11 +393,5 @@ combos:
   k: END
 - p: [13, 16]
   k: '&caps_word'
-- p: [7, 8]
-  k: '&Parenthesis'
-- p: [17, 18]
-  k: '&Brackets'
-- p: [27, 28]
-  k: '&Braces'
 - p: [34, 37]
   k: Adj
