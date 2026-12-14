@@ -30,7 +30,7 @@ layers:
   - M
   - ','
   - .
-  - SLASH
+  - /
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -114,7 +114,7 @@ layers:
   - M
   - ','
   - .
-  - SLASH
+  - /
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -211,36 +211,36 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   WinSym:
-  - QUESTION
-  - AT
-  - EXCLAMATION
-  - COLON
-  - PLUS
+  - '?'
+  - '"'
+  - '!'
+  - +
+  - '~'
   - {t: ▽, type: trans}
-  - Sft+0x87
-  - ASTERISK
-  - LEFT PARENTHESIS
-  - PERCENT
-  - LEFT BRACKET
-  - AMPERSAND
-  - DOLLAR
-  - DOUBLE QUOTES
-  - UNDER
-  - HASH
-  - LESS THAN
-  - RIGHT BRACKET
-  - BACKSLASH
-  - GREATER THAN
+  - _
+  - (
+  - )
+  - '%'
+  - '@'
+  - ''''
+  - $
+  - '*'
+  - '='
+  - '#'
+  - <
+  - '['
+  - ']'
+  - '>'
   - {t: ▽, type: trans}
-  - LEFT BRACE
-  - EQUAL
-  - Sft+0x89
-  - '0x89'
-  - CARET
-  - SINGLE QUOTE
-  - RIGHT BRACE
-  - PIPE
-  - SEMICOLON
+  - '`'
+  - ^
+  - '|'
+  - ¥
+  - '&'
+  - ':'
+  - '{'
+  - '}'
+  - ;
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -253,36 +253,36 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   MacSym:
-  - QUESTION
-  - DOUBLE QUOTES
-  - EXCLAMATION
-  - PLUS
-  - TILDE
+  - '?'
+  - '"'
+  - '!'
+  - +
+  - '~'
   - {t: ▽, type: trans}
-  - UNDERSCORE
-  - LEFT PARENTHESIS
-  - RIGHT PARENTHESIS
-  - PERCENT
-  - AT
-  - SINGLE QUOTE
-  - DOLLAR
-  - ASTERISK
-  - EQUAL
-  - HASH
-  - LESS THAN
-  - LEFT BRACKET
-  - RIGHT BRACKET
-  - GREATER THAN
+  - _
+  - (
+  - )
+  - '%'
+  - '@'
+  - ''''
+  - $
+  - '*'
+  - '='
+  - '#'
+  - <
+  - '['
+  - ']'
+  - '>'
   - {t: ▽, type: trans}
-  - GRAVE
-  - CARET
-  - PIPE
-  - Alt+Y
-  - AMPERSAND
-  - COLON
-  - LEFT BRACE
-  - RIGHT BRACE
-  - SEMICOLON
+  - '`'
+  - ^
+  - '|'
+  - ¥
+  - '&'
+  - ':'
+  - '{'
+  - '}'
+  - ;
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
