@@ -169,36 +169,36 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   MacNav:
-  - Ctl+Gui+S
+  - {t: ▽, type: trans}
+  - Sft+Ctl+TAB
+  - Ctl+UP ARROW
+  - Ctl+TAB
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - Alt+Ctl+LEFT ARROW
+  - Alt+Ctl+ENTER
+  - Alt+Ctl+RIGHT ARROW
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - Ctl+LEFT ARROW
-  - Ctl+UP ARROW
+  - Sft+Gui+T
   - Ctl+RIGHT ARROW
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - Sft+Ctl+TAB
-  - Sft+Gui+T
-  - Ctl+TAB
-  - '&ForwardWordDelete_Mac'
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - Alt+LEFT ARROW
+  - F11
+  - Alt+RIGHT ARROW
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - Gui+LEFT ARROW
-  - Alt+LEFT ARROW
+  - Ctl+DOWN ARROW
   - Gui+RIGHT ARROW
-  - Alt+RIGHT ARROW
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - '&ForwardWordDelete_Mac'
+  - {t: ▽, type: trans}
   - Alt+Del
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -343,7 +343,7 @@ layers:
   - {t: BT, h: '3'}
   - {t: BT, h: '4'}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - Ctl+Gui+S
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -463,9 +463,9 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
 combos:
-- p: [7, 6]
+- p: [7, 8]
   k: BS
-- p: [27, 26]
+- p: [17, 18]
   k: Del
 - p: [11, 12]
   k: TAB
