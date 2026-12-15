@@ -127,36 +127,36 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   WinNav:
-  - Alt+F4
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - Ctl+Gui+F4
-  - Ctl+Gui+LEFT ARROW
+  - Sft+Ctl+TAB
   - Gui+TAB
-  - Ctl+Gui+RIGHT ARROW
+  - Ctl+TAB
+  - Ctl+Gui+F4
+  - {t: ▽, type: trans}
+  - Gui+LEFT ARROW
+  - Gui+UP ARROW
+  - Gui+RIGHT ARROW
   - Alt+PRINTSCREEN
   - Sft+Ctl+Esc
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - Alt+SPACE
-  - Sft+Ctl+TAB
+  - Ctl+Gui+LEFT ARROW
   - Sft+Ctl+T
-  - Ctl+TAB
-  - Ctl+BS
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - Ctl+Gui+RIGHT ARROW
+  - Gui+/
+  - Alt+SPACE
+  - Ctl+LEFT ARROW
+  - Gui+D
+  - Ctl+RIGHT ARROW
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - Alt+LEFT ARROW
-  - Ctl+LEFT ARROW
+  - {t: ▽, type: trans}
   - Alt+RIGHT ARROW
-  - Ctl+RIGHT ARROW
+  - {t: ▽, type: trans}
+  - Sft+Gui+LEFT ARROW
+  - Ctl+BS
+  - {t: ▽, type: trans}
   - Ctl+Del
+  - Sft+Gui+RIGHT ARROW
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -342,7 +342,7 @@ layers:
   - {t: BT, h: '2'}
   - {t: BT, h: '3'}
   - {t: BT, h: '4'}
-  - {t: ▽, type: trans}
+  - Alt+F4
   - Ctl+Gui+S
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
