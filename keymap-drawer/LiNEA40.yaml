@@ -190,21 +190,23 @@ layers:
   - {t: 窓を右, h: ⌃⌥→, type: shortcut}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ←1語, h: ^←, type: shortcut}
+  - {t: ←仮想DT, h: ^←, type: shortcut2}
   - {t: タブ復元, h: ⇧⌘T, type: shortcut}
-  - {t: 1語→, h: ^→, type: shortcut}
+  - {t: 仮想DT→, h: ^→, type: shortcut2}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: 戻る, h: Alt+←, type: shortcut}
-  - F11
-  - {t: 進む, h: Alt+→, type: shortcut}
+  - {t: ←1語, h: ⌥←, type: shortcut}
+  - {t: 'デスクトップ
+
+      表示', h: F11, type: shortcut2}
+  - {t: 1語→, h: ⌥→, type: shortcut}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: 窓を左, h: Win+←, type: shortcut}
+  - {t: 行頭/戻る, h: ⌘←, type: shortcut}
   - {t: 'ウィンドウ
 
       一覧', h: ^↓, type: shortcut2}
-  - {t: 窓を右, h: Win+→, type: shortcut}
+  - {t: 行末/進む, h: ⌘→, type: shortcut}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ←1語削除, h: fn⌥BS, type: shortcut}
