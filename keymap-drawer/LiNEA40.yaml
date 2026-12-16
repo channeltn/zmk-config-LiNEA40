@@ -12,14 +12,14 @@ layers:
   - O
   - P
   - {t: A, h: Shift}
-  - {t: S, h: Gui}
+  - {t: S, h: Win}
   - {t: D, h: Alt}
   - {t: F, h: Ctrl}
   - G
   - H
   - {t: J, h: Ctrl}
   - {t: K, h: Alt}
-  - {t: L, h: Gui}
+  - {t: L, h: Win}
   - {t: '-', h: Shift}
   - Z
   - X
@@ -98,10 +98,10 @@ layers:
   - {t: A, h: Shift}
   - {t: S, h: Ctrl}
   - {t: D, h: Alt}
-  - {t: F, h: LEFT WIN}
+  - {t: F, h: Cmd}
   - G
   - H
-  - {t: J, h: RIGHT WIN}
+  - {t: J, h: Cmd}
   - {t: K, h: Alt}
   - {t: L, h: Ctrl}
   - {t: '-', h: Shift}
@@ -128,35 +128,43 @@ layers:
   - {t: ▽, type: trans}
   WinNav:
   - {t: ▽, type: trans}
-  - Sft+Ctl+TAB
-  - Gui+TAB
-  - Ctl+TAB
-  - Ctl+Gui+F4
+  - {t: 前のタブ, h: ^⇧Tab, type: shortcut}
+  - {t: タスク表示, h: Win+Tab, type: shortcut}
+  - {t: 次のタブ, h: ^Tab, type: shortcut}
+  - {t: '仮想DT
+
+      閉じる', h: ^Win+F4, type: shortcut2}
   - {t: ▽, type: trans}
-  - Gui+LEFT ARROW
-  - Gui+UP ARROW
-  - Gui+RIGHT ARROW
-  - Alt+PRINTSCREEN
-  - Sft+Ctl+Esc
-  - Ctl+Gui+LEFT ARROW
-  - Sft+Ctl+T
-  - Ctl+Gui+RIGHT ARROW
-  - Gui+/
-  - Alt+SPACE
-  - Ctl+LEFT ARROW
-  - Gui+D
-  - Ctl+RIGHT ARROW
+  - {t: 窓を左, h: Win+←, type: shortcut}
+  - {t: 最大化, h: Win+↑, type: shortcut}
+  - {t: 窓を右, h: Win+→, type: shortcut}
+  - {t: 'Print
+
+      Screen', h: Alt+PrtSc, type: shortcut2}
+  - {t: 'タスク
+
+      マネージャ', h: ^⇧Esc, type: shortcut2}
+  - {t: ←仮想DT, h: ^Win+←, type: shortcut2}
+  - {t: タブ復元, h: ^⇧T, type: shortcut}
+  - {t: 仮想DT→, h: ^Win+→, type: shortcut2}
+  - {t: 再変換, h: Win+/, type: shortcut}
+  - {t: メニュー, h: Alt+Spc, type: shortcut}
+  - {t: ←1語, h: ^←, type: shortcut}
+  - {t: 'デスクトップ
+
+      表示', h: Win+D, type: shortcut2}
+  - {t: 1語→, h: ^→, type: shortcut}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - Alt+LEFT ARROW
+  - {t: 戻る, h: Alt+←, type: shortcut}
   - {t: ▽, type: trans}
-  - Alt+RIGHT ARROW
+  - {t: 進む, h: Alt+→, type: shortcut}
   - {t: ▽, type: trans}
-  - Sft+Gui+LEFT ARROW
-  - Ctl+BS
+  - {t: 左画面へ, h: ⇧Win+←, type: shortcut}
+  - {t: ←1語削除, h: ^BS, type: shortcut}
   - {t: ▽, type: trans}
-  - Ctl+Del
-  - Sft+Gui+RIGHT ARROW
+  - {t: 1語削除→, h: ^Del, type: shortcut}
+  - {t: 右画面へ, h: ⇧Win+→, type: shortcut}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -170,34 +178,38 @@ layers:
   - {t: ▽, type: trans}
   MacNav:
   - {t: ▽, type: trans}
-  - Sft+Ctl+TAB
-  - Ctl+UP ARROW
-  - Ctl+TAB
+  - {t: 前のタブ, h: ^⇧Tab, type: shortcut}
+  - {t: 'Mission
+
+      Control', h: ^↑, type: shortcut2}
+  - {t: 次のタブ, h: ^Tab, type: shortcut}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - Alt+Ctl+LEFT ARROW
-  - Alt+Ctl+ENTER
-  - Alt+Ctl+RIGHT ARROW
+  - {t: 窓を左, h: ⌃⌥←, type: shortcut}
+  - {t: 最大化, h: ⌃⌥↵, type: shortcut}
+  - {t: 窓を右, h: ⌃⌥→, type: shortcut}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - Ctl+LEFT ARROW
-  - Sft+Gui+T
-  - Ctl+RIGHT ARROW
+  - {t: ←1語, h: ^←, type: shortcut}
+  - {t: タブ復元, h: ⇧⌘T, type: shortcut}
+  - {t: 1語→, h: ^→, type: shortcut}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - Alt+LEFT ARROW
+  - {t: 戻る, h: Alt+←, type: shortcut}
   - F11
-  - Alt+RIGHT ARROW
+  - {t: 進む, h: Alt+→, type: shortcut}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - Gui+LEFT ARROW
-  - Ctl+DOWN ARROW
-  - Gui+RIGHT ARROW
+  - {t: 窓を左, h: Win+←, type: shortcut}
+  - {t: 'ウィンドウ
+
+      一覧', h: ^↓, type: shortcut2}
+  - {t: 窓を右, h: Win+→, type: shortcut}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - '&ForwardWordDelete_Mac'
+  - {t: ←1語削除, h: fn⌥BS, type: shortcut}
   - {t: ▽, type: trans}
-  - Alt+Del
+  - {t: 1語削除→, h: ⌥Del, type: shortcut}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -311,10 +323,10 @@ layers:
   - F4
   - F5
   - F11
-  - LEFT
-  - DOWN
-  - UP ARROW
-  - RIGHT
+  - ←
+  - ↓
+  - ↑
+  - →
   - F6
   - F7
   - F8
@@ -322,8 +334,8 @@ layers:
   - F10
   - F12
   - {t: ▽, type: trans}
-  - PAGE DOWN
-  - PAGE UP
+  - PgDn
+  - PgUp
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -342,8 +354,8 @@ layers:
   - {t: BT, h: '2'}
   - {t: BT, h: '3'}
   - {t: BT, h: '4'}
-  - Alt+F4
-  - Ctl+Gui+S
+  - {t: 閉じる, h: Alt+F4, type: shortcut}
+  - {t: スリープ, h: ^⌘S, type: shortcut}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -357,13 +369,13 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - BT CLR
-  - '&BTWin1_lay0'
-  - '&BTMac_lay2'
-  - '&BTWin2_lay0'
-  - '&BTiPad_lay2'
+  - {t: Win1, h: BT0}
+  - {t: Mac, h: BT1}
+  - {t: Win2, h: BT2}
+  - {t: iPad, h: BT3}
   - {t: ▽, type: trans}
-  - '&bootloader'
-  - '&studio_unlock'
+  - Boot
+  - Studio
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - BT CLR ALL
