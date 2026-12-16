@@ -20,6 +20,54 @@ parse_config:
     '&mkp MB2': 右クリ
     '&mkp MB3': 中クリ
     '&kp LA(Y)': ¥
+    # Adjレイヤー
+    "&BTWin1_lay0": {t: "Win1", h: "BT0"}
+    "&BTMac_lay2": {t: "Mac", h: "BT1"}
+    "&BTWin2_lay0": {t: "Win2", h: "BT2"}
+    "&BTiPad_lay2": {t: "iPad", h: "BT3"}
+    "&bootloader": "Boot"
+    "&studio_unlock": "Studio"
+    # ショートカット：上=説明、下=キー入力
+    "&kp LS(LC(TAB))": {t: "前のタブ", h: "^⇧Tab", type: shortcut}
+    "&kp LC(TAB)": {t: "次のタブ", h: "^Tab", type: shortcut}
+    "&kp LS(LC(T))": {t: "タブ復元", h: "^⇧T", type: shortcut}
+    "&kp LG(TAB)": {t: "タスク表示", h: "Win+Tab", type: shortcut}
+    "&kp LC(LG(F4))": {t: "仮想DT\n閉じる", h: "^Win+F4", type: shortcut2}
+    "&kp LC(LG(LEFT_ARROW))": {t: "←仮想DT", h: "^Win+←", type: shortcut2}
+    "&kp LC(LG(RIGHT_ARROW))": {t: "仮想DT→", h: "^Win+→", type: shortcut2}
+    "&kp LG(UP_ARROW)": {t: "最大化", h: "Win+↑", type: shortcut}
+    "&kp LG(LEFT_ARROW)": {t: "窓を左", h: "Win+←", type: shortcut}
+    "&kp LG(RIGHT_ARROW)": {t: "窓を右", h: "Win+→", type: shortcut}
+    "&kp LS(LG(LEFT_ARROW))": {t: "左画面へ", h: "⇧Win+←", type: shortcut}
+    "&kp LS(LG(RIGHT_ARROW))": {t: "右画面へ", h: "⇧Win+→", type: shortcut}
+    "&kp LG(D)": {t: "デスクトップ\n表示", h: "Win+D", type: shortcut2}
+    "&kp LG(SLASH)": {t: "再変換", h: "Win+/", type: shortcut}
+    "&kp LA(PRINTSCREEN)": {t: "Print\nScreen", h: "Alt+PrtSc", type: shortcut2}
+    "&kp LS(LC(ESCAPE))": {t: "タスク\nマネージャ", h: "^⇧Esc", type: shortcut2}
+    "&kp LA(SPACE)": {t: "メニュー", h: "Alt+Spc", type: shortcut}
+    "&kp LA(LEFT_ARROW)": {t: "戻る", h: "Alt+←", type: shortcut}
+    "&kp LA(RIGHT_ARROW)": {t: "進む", h: "Alt+→", type: shortcut}
+    "&kp LC(LEFT_ARROW)": {t: "←1語", h: "^←", type: shortcut}
+    "&kp LC(RIGHT_ARROW)": {t: "1語→", h: "^→", type: shortcut}
+    "&kp LC(BACKSPACE)": {t: "←1語削除", h: "^BS", type: shortcut}
+    "&kp LC(DELETE)": {t: "1語削除→", h: "^Del", type: shortcut}
+    "&kp LA(F4)": {t: "閉じる", h: "Alt+F4", type: shortcut}
+    "&kp MAC_SPACE_L": {t: "←仮想DT", h: "^←", type: shortcut2}
+    "&kp MAC_SPACE_R": {t: "仮想DT→", h: "^→", type: shortcut2}
+    "&kp MAC_WORD_L": {t: "←1語", h: "⌥←", type: shortcut}
+    "&kp MAC_WORD_R": {t: "1語→", h: "⌥→", type: shortcut}
+    "&kp MAC_LINE_HEAD": {t: "行頭/戻る", h: "⌘←", type: shortcut}
+    "&kp MAC_LINE_END": {t: "行末/進む", h: "⌘→", type: shortcut}
+    "&kp MAC_SHOW_DESK": {t: "デスクトップ\n表示", h: "F11", type: shortcut2}
+    "&kp LC(UP_ARROW)": {t: "Mission\nControl", h: "^↑", type: shortcut2}
+    "&kp LC(DOWN_ARROW)": {t: "ウィンドウ\n一覧", h: "^↓", type: shortcut2}
+    "&kp LS(LG(T))": {t: "タブ復元", h: "⇧⌘T", type: shortcut}
+    "&kp LA(LC(LEFT_ARROW))": {t: "窓を左", h: "⌃⌥←", type: shortcut}
+    "&kp LA(LC(ENTER))": {t: "最大化", h: "⌃⌥↵", type: shortcut}
+    "&kp LA(LC(RIGHT_ARROW))": {t: "窓を右", h: "⌃⌥→", type: shortcut}
+    "&ForwardWordDelete_Mac": {t: "←1語削除", h: "fn⌥BS", type: shortcut}
+    "&kp LA(DELETE)": {t: "1語削除→", h: "⌥Del", type: shortcut}
+    "&kp LC(LG(S))": {t: "スリープ", h: "^⌘S", type: shortcut}
   zmk_keycode_map:
     EXCLAMATION: '!'
     EXCL: '!'
@@ -93,18 +141,34 @@ parse_config:
     RIGHT_CONTROL: Ctrl
     LEFT_ALT: Alt
     RIGHT_ALT: Alt
-    LEFT_GUI: Gui
-    RIGHT_GUI: Gui
+    LEFT_GUI: Win
+    RIGHT_GUI: Win
+    LEFT_WIN: Cmd
+    RIGHT_WIN: Cmd
     ESCAPE: Esc
     BACKSPACE: BS
     DELETE: Del
     YEN: ¥
+    LEFT: "←"
+    RIGHT: "→"
+    DOWN: "↓"
+    UP_ARROW: "↑"
+    PAGE_UP: PgUp
+    PAGE_DOWN: PgDn
 draw_config:
-  key_w: 60
-  key_h: 56
+  key_w: 68
+  key_h: 68
   split_gap: 40
+  combo_w: 22
+  combo_h: 18
   n_columns: 1
   append_colon_to_layer_header: true
   draw_key_sides: false
   svg_extra_style: |
     svg.keymap { font-family: "Meiryo", "Noto Sans CJK JP", sans-serif; }
+    /* ショートカット表示：上=説明、下=キー入力 */
+    .shortcut text.tap { font-size: 12px; }
+    .shortcut text.hold { font-size: 10px; fill: #6a737d; }
+    /* 2行表示・長い説明用 */
+    .shortcut2 text.tap { font-size: 10px; }
+    .shortcut2 text.hold { font-size: 10px; fill: #6a737d; }
