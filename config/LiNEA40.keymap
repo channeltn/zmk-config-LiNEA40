@@ -81,6 +81,18 @@
 
 #endif
 
+// Macのナビゲーション用ショートカット
+// WinNavと同じキーコードで意味が異なるものは別名にしている（キー配列図で個別の説明を表示するため）
+#ifndef KEYMAP_DRAWER
+#define MAC_SPACE_L     LC(LEFT_ARROW)    // 左のSpace(デスクトップ)へ
+#define MAC_SPACE_R     LC(RIGHT_ARROW)   // 右のSpace(デスクトップ)へ
+#define MAC_WORD_L      LA(LEFT_ARROW)    // 1語左へ
+#define MAC_WORD_R      LA(RIGHT_ARROW)   // 1語右へ
+#define MAC_LINE_HEAD   LG(LEFT_ARROW)    // 行頭 / 戻る
+#define MAC_LINE_END    LG(RIGHT_ARROW)   // 行末 / 進む
+#define MAC_SHOW_DESK   F11               // デスクトップを表示
+#endif
+
 // オートマウスレイヤーのタイムアウト(ms)
 #define AML_TIMEOUT_MS 2000
 
@@ -462,8 +474,8 @@
         MacNav {
             bindings = <
 &trans  &kp LS(LC(TAB))     &kp LC(UP_ARROW)    &kp LC(TAB)          &trans                    &trans  &kp LA(LC(LEFT_ARROW))  &kp LA(LC(ENTER))  &kp LA(LC(RIGHT_ARROW))  &trans
-&trans  &kp LC(LEFT_ARROW)  &kp LS(LG(T))       &kp LC(RIGHT_ARROW)  &trans                    &trans  &kp LA(LEFT_ARROW)      &kp F11            &kp LA(RIGHT_ARROW)      &trans
-&trans  &kp LG(LEFT_ARROW)  &kp LC(DOWN_ARROW)  &kp LG(RIGHT_ARROW)  &trans                    &trans  &ForwardWordDelete_Mac  &trans             &kp LA(DELETE)           &trans
+&trans  &kp MAC_SPACE_L  &kp LS(LG(T))       &kp MAC_SPACE_R  &trans                    &trans  &kp MAC_WORD_L      &kp MAC_SHOW_DESK            &kp MAC_WORD_R      &trans
+&trans  &kp MAC_LINE_HEAD  &kp LC(DOWN_ARROW)  &kp MAC_LINE_END  &trans                    &trans  &ForwardWordDelete_Mac  &trans             &kp LA(DELETE)           &trans
 &trans  &trans              &trans              &trans               &trans  &trans    &trans  &trans                          &trans             &trans                   &trans
             >;
         };
