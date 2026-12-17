@@ -832,7 +832,7 @@ svg.keymap { font-family: "Meiryo", "Noto Sans CJK JP", sans-serif; }
 </g>
 <g transform="translate(646, 34)" class="key shortcut keypos-6">
 <rect rx="6" ry="6" x="-32" y="-32" width="64" height="64" class="key shortcut"/>
-<text x="0" y="0" class="key shortcut tap">窓を左</text>
+<text x="0" y="0" class="key shortcut tap">左半分</text>
 <text x="0" y="30" class="key shortcut hold">Win+←</text>
 </g>
 <g transform="translate(714, 34)" class="key shortcut keypos-7">
@@ -842,7 +842,7 @@ svg.keymap { font-family: "Meiryo", "Noto Sans CJK JP", sans-serif; }
 </g>
 <g transform="translate(782, 34)" class="key shortcut keypos-8">
 <rect rx="6" ry="6" x="-32" y="-32" width="64" height="64" class="key shortcut"/>
-<text x="0" y="0" class="key shortcut tap">窓を右</text>
+<text x="0" y="0" class="key shortcut tap">右半分</text>
 <text x="0" y="30" class="key shortcut hold">Win+→</text>
 </g>
 <g transform="translate(850, 34)" class="key shortcut2 keypos-9">
@@ -1072,18 +1072,18 @@ svg.keymap { font-family: "Meiryo", "Noto Sans CJK JP", sans-serif; }
 </g>
 <g transform="translate(646, 34)" class="key shortcut keypos-6">
 <rect rx="6" ry="6" x="-32" y="-32" width="64" height="64" class="key shortcut"/>
-<text x="0" y="0" class="key shortcut tap">窓を左</text>
-<text x="0" y="30" class="key shortcut hold">⌃⌥←</text>
+<text x="0" y="0" class="key shortcut tap">左半分</text>
+<text x="0" y="30" class="key shortcut hold">^⌥←</text>
 </g>
 <g transform="translate(714, 34)" class="key shortcut keypos-7">
 <rect rx="6" ry="6" x="-32" y="-32" width="64" height="64" class="key shortcut"/>
 <text x="0" y="0" class="key shortcut tap">最大化</text>
-<text x="0" y="30" class="key shortcut hold">⌃⌥↵</text>
+<text x="0" y="30" class="key shortcut hold">^⌥↵</text>
 </g>
 <g transform="translate(782, 34)" class="key shortcut keypos-8">
 <rect rx="6" ry="6" x="-32" y="-32" width="64" height="64" class="key shortcut"/>
-<text x="0" y="0" class="key shortcut tap">窓を右</text>
-<text x="0" y="30" class="key shortcut hold">⌃⌥→</text>
+<text x="0" y="0" class="key shortcut tap">右半分</text>
+<text x="0" y="30" class="key shortcut hold">^⌥→</text>
 </g>
 <g transform="translate(850, 34)" class="key trans keypos-9">
 <rect rx="6" ry="6" x="-32" y="-32" width="64" height="64" class="key trans"/>

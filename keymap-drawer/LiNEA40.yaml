@@ -135,9 +135,9 @@ layers:
 
       閉じる', h: ^Win+F4, type: shortcut2}
   - {t: ▽, type: trans}
-  - {t: 窓を左, h: Win+←, type: shortcut}
+  - {t: 左半分, h: Win+←, type: shortcut}
   - {t: 最大化, h: Win+↑, type: shortcut}
-  - {t: 窓を右, h: Win+→, type: shortcut}
+  - {t: 右半分, h: Win+→, type: shortcut}
   - {t: 'Print
 
       Screen', h: Alt+PrtSc, type: shortcut2}
@@ -185,9 +185,9 @@ layers:
   - {t: 次のタブ, h: ^Tab, type: shortcut}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: 窓を左, h: ⌃⌥←, type: shortcut}
-  - {t: 最大化, h: ⌃⌥↵, type: shortcut}
-  - {t: 窓を右, h: ⌃⌥→, type: shortcut}
+  - {t: 左半分, h: ^⌥←, type: shortcut}
+  - {t: 最大化, h: ^⌥↵, type: shortcut}
+  - {t: 右半分, h: ^⌥→, type: shortcut}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ←仮想DT, h: ^←, type: shortcut2}
