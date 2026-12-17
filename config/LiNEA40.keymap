@@ -466,7 +466,7 @@
             bindings = <
 &trans              &kp LS(LC(TAB))         &kp LG(TAB)    &kp LC(TAB)              &kp LC(LG(F4))                    &trans                  &kp LG(LEFT_ARROW)  &kp LG(UP_ARROW)  &kp LG(RIGHT_ARROW)  &kp LA(PRINTSCREEN)
 &kp LS(LC(ESCAPE))  &kp LC(LG(LEFT_ARROW))  &kp LS(LC(T))  &kp LC(LG(RIGHT_ARROW))  &kp LG(SLASH)                     &kp LA(SPACE)           &kp LC(LEFT_ARROW)  &kp LG(D)         &kp LC(RIGHT_ARROW)  &trans
-&trans              &kp LA(LEFT_ARROW)      &trans         &kp LA(RIGHT_ARROW)      &trans                            &kp LS(LG(LEFT_ARROW))  &kp LC(BACKSPACE)   &trans            &kp LC(DELETE)       &kp LS(LG(RIGHT_ARROW))
+&trans              &kp LA(LEFT_ARROW)      &trans         &kp LA(RIGHT_ARROW)      &trans                            &kp LS(LG(LEFT_ARROW))  &kp LC(BACKSPACE)   &kp LG(DOWN_ARROW)            &kp LC(DELETE)       &kp LS(LG(RIGHT_ARROW))
 &trans              &trans                  &trans         &trans                   &trans          &trans    &trans  &trans                                      &trans            &trans               &trans
             >;
         };
@@ -475,7 +475,7 @@
             bindings = <
 &trans  &kp LS(LC(TAB))     &kp LC(UP_ARROW)    &kp LC(TAB)          &trans                    &trans  &kp LA(LC(LEFT_ARROW))  &kp LA(LC(ENTER))  &kp LA(LC(RIGHT_ARROW))  &trans
 &trans  &kp MAC_SPACE_L  &kp LS(LG(T))       &kp MAC_SPACE_R  &kp LC(LS(R))                    &trans  &kp MAC_WORD_L      &kp MAC_SHOW_DESK            &kp MAC_WORD_R      &trans
-&trans  &kp MAC_LINE_HEAD  &kp LC(DOWN_ARROW)  &kp MAC_LINE_END  &trans                    &kp LC(LA(LG(LEFT_ARROW)))  &ForwardWordDelete_Mac  &trans             &kp LA(DELETE)           &kp LC(LA(LG(RIGHT_ARROW)))
+&trans  &kp MAC_LINE_HEAD  &kp LC(DOWN_ARROW)  &kp MAC_LINE_END  &trans                    &kp LC(LA(LG(LEFT_ARROW)))  &ForwardWordDelete_Mac  &kp LC(LA(BACKSPACE))             &kp LA(DELETE)           &kp LC(LA(LG(RIGHT_ARROW)))
 &trans  &trans              &trans              &trans               &trans  &trans    &trans  &trans                          &trans             &trans                   &trans
             >;
         };
