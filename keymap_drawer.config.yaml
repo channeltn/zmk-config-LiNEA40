@@ -36,8 +36,8 @@ parse_config:
     "&kp LC(LG(LEFT_ARROW))": {t: "←仮想DT", h: "^Win+←", type: shortcut2}
     "&kp LC(LG(RIGHT_ARROW))": {t: "仮想DT→", h: "^Win+→", type: shortcut2}
     "&kp LG(UP_ARROW)": {t: "最大化", h: "Win+↑", type: shortcut}
-    "&kp LG(LEFT_ARROW)": {t: "窓を左", h: "Win+←", type: shortcut}
-    "&kp LG(RIGHT_ARROW)": {t: "窓を右", h: "Win+→", type: shortcut}
+    "&kp LG(LEFT_ARROW)": {t: "左半分", h: "Win+←", type: shortcut}
+    "&kp LG(RIGHT_ARROW)": {t: "右半分", h: "Win+→", type: shortcut}
     "&kp LS(LG(LEFT_ARROW))": {t: "左画面へ", h: "⇧Win+←", type: shortcut}
     "&kp LS(LG(RIGHT_ARROW))": {t: "右画面へ", h: "⇧Win+→", type: shortcut}
     "&kp LG(D)": {t: "デスクトップ\n表示", h: "Win+D", type: shortcut2}
@@ -62,11 +62,14 @@ parse_config:
     "&kp LC(UP_ARROW)": {t: "Mission\nControl", h: "^↑", type: shortcut2}
     "&kp LC(DOWN_ARROW)": {t: "ウィンドウ\n一覧", h: "^↓", type: shortcut2}
     "&kp LS(LG(T))": {t: "タブ復元", h: "⇧⌘T", type: shortcut}
-    "&kp LA(LC(LEFT_ARROW))": {t: "窓を左", h: "⌃⌥←", type: shortcut}
-    "&kp LA(LC(ENTER))": {t: "最大化", h: "⌃⌥↵", type: shortcut}
-    "&kp LA(LC(RIGHT_ARROW))": {t: "窓を右", h: "⌃⌥→", type: shortcut}
+    "&kp LA(LC(LEFT_ARROW))": {t: "左半分", h: "^⌥←", type: shortcut}
+    "&kp LA(LC(ENTER))": {t: "最大化", h: "^⌥↵", type: shortcut}
+    "&kp LA(LC(RIGHT_ARROW))": {t: "右半分", h: "^⌥→", type: shortcut}
     "&ForwardWordDelete_Mac": {t: "←1語削除", h: "fn⌥BS", type: shortcut}
     "&kp LA(DELETE)": {t: "1語削除→", h: "⌥Del", type: shortcut}
+    "&kp LC(LS(R))": {t: "再変換", h: "^⇧R", type: shortcut}
+    "&kp LC(LA(LG(LEFT_ARROW)))": {t: "左画面へ", h: "^⌥⌘←", type: shortcut}
+    "&kp LC(LA(LG(RIGHT_ARROW)))": {t: "右画面へ", h: "^⌥⌘→", type: shortcut}
     "&kp LC(LG(S))": {t: "スリープ", h: "^⌘S", type: shortcut}
   zmk_keycode_map:
     EXCLAMATION: '!'
