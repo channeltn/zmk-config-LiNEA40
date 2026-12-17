@@ -937,9 +937,12 @@ svg.keymap { font-family: "Meiryo", "Noto Sans CJK JP", sans-serif; }
 <text x="0" y="0" class="key shortcut tap">←1語削除</text>
 <text x="0" y="30" class="key shortcut hold">^BS</text>
 </g>
-<g transform="translate(714, 170)" class="key trans keypos-27">
-<rect rx="6" ry="6" x="-32" y="-32" width="64" height="64" class="key trans"/>
-<text x="0" y="0" class="key trans tap">▽</text>
+<g transform="translate(714, 170)" class="key shortcut2 keypos-27">
+<rect rx="6" ry="6" x="-32" y="-32" width="64" height="64" class="key shortcut2"/>
+<text x="0" y="0" class="key shortcut2 tap">
+<tspan x="0" dy="-0.9em">元の配置</tspan><tspan x="0" dy="1.2em">に戻す</tspan>
+</text>
+<text x="0" y="30" class="key shortcut2 hold">Win+↓</text>
 </g>
 <g transform="translate(782, 170)" class="key shortcut keypos-28">
 <rect rx="6" ry="6" x="-32" y="-32" width="64" height="64" class="key shortcut"/>
@@ -1173,9 +1176,12 @@ svg.keymap { font-family: "Meiryo", "Noto Sans CJK JP", sans-serif; }
 <text x="0" y="0" class="key shortcut tap">←1語削除</text>
 <text x="0" y="30" class="key shortcut hold">fn⌥BS</text>
 </g>
-<g transform="translate(714, 170)" class="key trans keypos-27">
-<rect rx="6" ry="6" x="-32" y="-32" width="64" height="64" class="key trans"/>
-<text x="0" y="0" class="key trans tap">▽</text>
+<g transform="translate(714, 170)" class="key shortcut2 keypos-27">
+<rect rx="6" ry="6" x="-32" y="-32" width="64" height="64" class="key shortcut2"/>
+<text x="0" y="0" class="key shortcut2 tap">
+<tspan x="0" dy="-0.9em">元の配置</tspan><tspan x="0" dy="1.2em">に戻す</tspan>
+</text>
+<text x="0" y="30" class="key shortcut2 hold">^⌥⌫</text>
 </g>
 <g transform="translate(782, 170)" class="key shortcut keypos-28">
 <rect rx="6" ry="6" x="-32" y="-32" width="64" height="64" class="key shortcut"/>
