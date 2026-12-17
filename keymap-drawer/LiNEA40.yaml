@@ -193,7 +193,7 @@ layers:
   - {t: ←仮想DT, h: ^←, type: shortcut2}
   - {t: タブ復元, h: ⇧⌘T, type: shortcut}
   - {t: 仮想DT→, h: ^→, type: shortcut2}
-  - {t: ▽, type: trans}
+  - {t: 再変換, h: ^⇧R, type: shortcut}
   - {t: ▽, type: trans}
   - {t: ←1語, h: ⌥←, type: shortcut}
   - {t: 'デスクトップ
@@ -208,11 +208,11 @@ layers:
       一覧', h: ^↓, type: shortcut2}
   - {t: 行末/進む, h: ⌘→, type: shortcut}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - {t: 左画面へ, h: ^⌥⌘←, type: shortcut}
   - {t: ←1語削除, h: fn⌥BS, type: shortcut}
   - {t: ▽, type: trans}
   - {t: 1語削除→, h: ⌥Del, type: shortcut}
-  - {t: ▽, type: trans}
+  - {t: 右画面へ, h: ^⌥⌘→, type: shortcut}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}

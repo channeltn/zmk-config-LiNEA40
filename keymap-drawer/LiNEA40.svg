@@ -1108,9 +1108,10 @@ svg.keymap { font-family: "Meiryo", "Noto Sans CJK JP", sans-serif; }
 <text x="0" y="0" class="key shortcut2 tap">仮想DT→</text>
 <text x="0" y="30" class="key shortcut2 hold">^→</text>
 </g>
-<g transform="translate(306, 102)" class="key trans keypos-14">
-<rect rx="6" ry="6" x="-32" y="-32" width="64" height="64" class="key trans"/>
-<text x="0" y="0" class="key trans tap">▽</text>
+<g transform="translate(306, 102)" class="key shortcut keypos-14">
+<rect rx="6" ry="6" x="-32" y="-32" width="64" height="64" class="key shortcut"/>
+<text x="0" y="0" class="key shortcut tap">再変換</text>
+<text x="0" y="30" class="key shortcut hold">^⇧R</text>
 </g>
 <g transform="translate(578, 102)" class="key trans keypos-15">
 <rect rx="6" ry="6" x="-32" y="-32" width="64" height="64" class="key trans"/>
@@ -1162,9 +1163,10 @@ svg.keymap { font-family: "Meiryo", "Noto Sans CJK JP", sans-serif; }
 <rect rx="6" ry="6" x="-32" y="-32" width="64" height="64" class="key trans"/>
 <text x="0" y="0" class="key trans tap">▽</text>
 </g>
-<g transform="translate(578, 170)" class="key trans keypos-25">
-<rect rx="6" ry="6" x="-32" y="-32" width="64" height="64" class="key trans"/>
-<text x="0" y="0" class="key trans tap">▽</text>
+<g transform="translate(578, 170)" class="key shortcut keypos-25">
+<rect rx="6" ry="6" x="-32" y="-32" width="64" height="64" class="key shortcut"/>
+<text x="0" y="0" class="key shortcut tap">左画面へ</text>
+<text x="0" y="30" class="key shortcut hold">^⌥⌘←</text>
 </g>
 <g transform="translate(646, 170)" class="key shortcut keypos-26">
 <rect rx="6" ry="6" x="-32" y="-32" width="64" height="64" class="key shortcut"/>
@@ -1180,9 +1182,10 @@ svg.keymap { font-family: "Meiryo", "Noto Sans CJK JP", sans-serif; }
 <text x="0" y="0" class="key shortcut tap">1語削除→</text>
 <text x="0" y="30" class="key shortcut hold">⌥Del</text>
 </g>
-<g transform="translate(850, 170)" class="key trans keypos-29">
-<rect rx="6" ry="6" x="-32" y="-32" width="64" height="64" class="key trans"/>
-<text x="0" y="0" class="key trans tap">▽</text>
+<g transform="translate(850, 170)" class="key shortcut keypos-29">
+<rect rx="6" ry="6" x="-32" y="-32" width="64" height="64" class="key shortcut"/>
+<text x="0" y="0" class="key shortcut tap">右画面へ</text>
+<text x="0" y="30" class="key shortcut hold">^⌥⌘→</text>
 </g>
 <g transform="translate(34, 238)" class="key trans keypos-30">
 <rect rx="6" ry="6" x="-32" y="-32" width="64" height="64" class="key trans"/>
