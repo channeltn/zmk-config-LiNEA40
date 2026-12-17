@@ -70,6 +70,8 @@ parse_config:
     "&kp LC(LS(R))": {t: "再変換", h: "^⇧R", type: shortcut}
     "&kp LC(LA(LG(LEFT_ARROW)))": {t: "左画面へ", h: "^⌥⌘←", type: shortcut}
     "&kp LC(LA(LG(RIGHT_ARROW)))": {t: "右画面へ", h: "^⌥⌘→", type: shortcut}
+    "&kp LG(DOWN_ARROW)": {t: "元の配置\nに戻す", h: "Win+↓", type: shortcut2}
+    "&kp LC(LA(BACKSPACE))": {t: "元の配置\nに戻す", h: "^⌥⌫", type: shortcut2}
     "&kp LC(LG(S))": {t: "スリープ", h: "^⌘S", type: shortcut}
   zmk_keycode_map:
     EXCLAMATION: '!'
