@@ -474,8 +474,8 @@
         MacNav {
             bindings = <
 &trans  &kp LS(LC(TAB))     &kp LC(UP_ARROW)    &kp LC(TAB)          &trans                    &trans  &kp LA(LC(LEFT_ARROW))  &kp LA(LC(ENTER))  &kp LA(LC(RIGHT_ARROW))  &trans
-&trans  &kp MAC_SPACE_L  &kp LS(LG(T))       &kp MAC_SPACE_R  &trans                    &trans  &kp MAC_WORD_L      &kp MAC_SHOW_DESK            &kp MAC_WORD_R      &trans
-&trans  &kp MAC_LINE_HEAD  &kp LC(DOWN_ARROW)  &kp MAC_LINE_END  &trans                    &trans  &ForwardWordDelete_Mac  &trans             &kp LA(DELETE)           &trans
+&trans  &kp MAC_SPACE_L  &kp LS(LG(T))       &kp MAC_SPACE_R  &kp LC(LS(R))                    &trans  &kp MAC_WORD_L      &kp MAC_SHOW_DESK            &kp MAC_WORD_R      &trans
+&trans  &kp MAC_LINE_HEAD  &kp LC(DOWN_ARROW)  &kp MAC_LINE_END  &trans                    &kp LC(LA(LG(LEFT_ARROW)))  &ForwardWordDelete_Mac  &trans             &kp LA(DELETE)           &kp LC(LA(LG(RIGHT_ARROW)))
 &trans  &trans              &trans              &trans               &trans  &trans    &trans  &trans                          &trans             &trans                   &trans
             >;
         };
