@@ -333,27 +333,19 @@ svg.keymap { font-family: "Meiryo", "Noto Sans CJK JP", sans-serif; }
 <text x="136" y="34" class="combo tap">Esc</text>
 </g>
 <g class="combo combopos-4">
-<rect rx="6" ry="6" x="805" y="161" width="22" height="18" class="combo"/>
-<text x="816" y="170" class="combo tap">HOME</text>
-</g>
-<g class="combo combopos-5">
-<rect rx="6" ry="6" x="57" y="161" width="22" height="18" class="combo"/>
-<text x="68" y="170" class="combo tap">END</text>
-</g>
-<g class="combo combopos-6">
 <path d="M442,102 l-181,0" class="combo"/>
 <path d="M442,102 l181,0" class="combo"/>
 <rect rx="6" ry="6" x="431" y="93" width="22" height="18" class="combo"/>
 <text x="442" y="102" class="combo tap"><tspan style="font-size: 70%">&amp;caps_word</tspan></text>
 </g>
-<g class="combo combopos-7">
+<g class="combo combopos-5">
 <path d="M442,238 l-113,0" class="combo"/>
 <path d="M442,238 l113,0" class="combo"/>
 <rect rx="6" ry="6" x="431" y="229" width="22" height="18" class="combo"/>
 <a href="#Adj">
 <text x="442" y="238" class="combo tap layer-activator">Adj</text>
 </a></g>
-<g class="combo combopos-8">
+<g class="combo combopos-6">
 <rect rx="6" ry="6" x="193" y="93" width="22" height="18" class="combo"/>
 <a href="#Snipe">
 <text x="204" y="102" class="combo tap layer-activator">Snipe</text>
@@ -443,25 +435,30 @@ svg.keymap { font-family: "Meiryo", "Noto Sans CJK JP", sans-serif; }
 <rect rx="6" ry="6" x="-32" y="-32" width="64" height="64" class="key trans"/>
 <text x="0" y="0" class="key trans tap">▽</text>
 </g>
-<g transform="translate(34, 170)" class="key trans keypos-20">
-<rect rx="6" ry="6" x="-32" y="-32" width="64" height="64" class="key trans"/>
-<text x="0" y="0" class="key trans tap">▽</text>
+<g transform="translate(34, 170)" class="key shortcut keypos-20">
+<rect rx="6" ry="6" x="-32" y="-32" width="64" height="64" class="key shortcut"/>
+<text x="0" y="0" class="key shortcut tap">元に戻す</text>
+<text x="0" y="30" class="key shortcut hold">^Z</text>
 </g>
-<g transform="translate(102, 170)" class="key trans keypos-21">
-<rect rx="6" ry="6" x="-32" y="-32" width="64" height="64" class="key trans"/>
-<text x="0" y="0" class="key trans tap">▽</text>
+<g transform="translate(102, 170)" class="key shortcut keypos-21">
+<rect rx="6" ry="6" x="-32" y="-32" width="64" height="64" class="key shortcut"/>
+<text x="0" y="0" class="key shortcut tap">切り取り</text>
+<text x="0" y="30" class="key shortcut hold">^X</text>
 </g>
-<g transform="translate(170, 170)" class="key trans keypos-22">
-<rect rx="6" ry="6" x="-32" y="-32" width="64" height="64" class="key trans"/>
-<text x="0" y="0" class="key trans tap">▽</text>
+<g transform="translate(170, 170)" class="key shortcut keypos-22">
+<rect rx="6" ry="6" x="-32" y="-32" width="64" height="64" class="key shortcut"/>
+<text x="0" y="0" class="key shortcut tap">コピー</text>
+<text x="0" y="30" class="key shortcut hold">^C</text>
 </g>
-<g transform="translate(238, 170)" class="key trans keypos-23">
-<rect rx="6" ry="6" x="-32" y="-32" width="64" height="64" class="key trans"/>
-<text x="0" y="0" class="key trans tap">▽</text>
+<g transform="translate(238, 170)" class="key shortcut keypos-23">
+<rect rx="6" ry="6" x="-32" y="-32" width="64" height="64" class="key shortcut"/>
+<text x="0" y="0" class="key shortcut tap">貼り付け</text>
+<text x="0" y="30" class="key shortcut hold">^V</text>
 </g>
-<g transform="translate(306, 170)" class="key trans keypos-24">
-<rect rx="6" ry="6" x="-32" y="-32" width="64" height="64" class="key trans"/>
-<text x="0" y="0" class="key trans tap">▽</text>
+<g transform="translate(306, 170)" class="key shortcut keypos-24">
+<rect rx="6" ry="6" x="-32" y="-32" width="64" height="64" class="key shortcut"/>
+<text x="0" y="0" class="key shortcut tap">やり直し</text>
+<text x="0" y="30" class="key shortcut hold">^Y</text>
 </g>
 <g transform="translate(578, 170)" class="key trans keypos-25">
 <rect rx="6" ry="6" x="-32" y="-32" width="64" height="64" class="key trans"/>
@@ -544,27 +541,19 @@ svg.keymap { font-family: "Meiryo", "Noto Sans CJK JP", sans-serif; }
 <text x="136" y="34" class="combo tap">Esc</text>
 </g>
 <g class="combo combopos-4">
-<rect rx="6" ry="6" x="805" y="161" width="22" height="18" class="combo"/>
-<text x="816" y="170" class="combo tap">HOME</text>
-</g>
-<g class="combo combopos-5">
-<rect rx="6" ry="6" x="57" y="161" width="22" height="18" class="combo"/>
-<text x="68" y="170" class="combo tap">END</text>
-</g>
-<g class="combo combopos-6">
 <path d="M442,102 l-181,0" class="combo"/>
 <path d="M442,102 l181,0" class="combo"/>
 <rect rx="6" ry="6" x="431" y="93" width="22" height="18" class="combo"/>
 <text x="442" y="102" class="combo tap"><tspan style="font-size: 70%">&amp;caps_word</tspan></text>
 </g>
-<g class="combo combopos-7">
+<g class="combo combopos-5">
 <path d="M442,238 l-113,0" class="combo"/>
 <path d="M442,238 l113,0" class="combo"/>
 <rect rx="6" ry="6" x="431" y="229" width="22" height="18" class="combo"/>
 <a href="#Adj">
 <text x="442" y="238" class="combo tap layer-activator">Adj</text>
 </a></g>
-<g class="combo combopos-8">
+<g class="combo combopos-6">
 <rect rx="6" ry="6" x="193" y="93" width="22" height="18" class="combo"/>
 <a href="#Snipe">
 <text x="204" y="102" class="combo tap layer-activator">Snipe</text>
@@ -770,27 +759,19 @@ svg.keymap { font-family: "Meiryo", "Noto Sans CJK JP", sans-serif; }
 <text x="136" y="34" class="combo tap">Esc</text>
 </g>
 <g class="combo combopos-4">
-<rect rx="6" ry="6" x="805" y="161" width="22" height="18" class="combo"/>
-<text x="816" y="170" class="combo tap">HOME</text>
-</g>
-<g class="combo combopos-5">
-<rect rx="6" ry="6" x="57" y="161" width="22" height="18" class="combo"/>
-<text x="68" y="170" class="combo tap">END</text>
-</g>
-<g class="combo combopos-6">
 <path d="M442,102 l-181,0" class="combo"/>
 <path d="M442,102 l181,0" class="combo"/>
 <rect rx="6" ry="6" x="431" y="93" width="22" height="18" class="combo"/>
 <text x="442" y="102" class="combo tap"><tspan style="font-size: 70%">&amp;caps_word</tspan></text>
 </g>
-<g class="combo combopos-7">
+<g class="combo combopos-5">
 <path d="M442,238 l-113,0" class="combo"/>
 <path d="M442,238 l113,0" class="combo"/>
 <rect rx="6" ry="6" x="431" y="229" width="22" height="18" class="combo"/>
 <a href="#Adj">
 <text x="442" y="238" class="combo tap layer-activator">Adj</text>
 </a></g>
-<g class="combo combopos-8">
+<g class="combo combopos-6">
 <rect rx="6" ry="6" x="193" y="93" width="22" height="18" class="combo"/>
 <a href="#Snipe">
 <text x="204" y="102" class="combo tap layer-activator">Snipe</text>
@@ -1014,27 +995,19 @@ svg.keymap { font-family: "Meiryo", "Noto Sans CJK JP", sans-serif; }
 <text x="136" y="34" class="combo tap">Esc</text>
 </g>
 <g class="combo combopos-4">
-<rect rx="6" ry="6" x="805" y="161" width="22" height="18" class="combo"/>
-<text x="816" y="170" class="combo tap">HOME</text>
-</g>
-<g class="combo combopos-5">
-<rect rx="6" ry="6" x="57" y="161" width="22" height="18" class="combo"/>
-<text x="68" y="170" class="combo tap">END</text>
-</g>
-<g class="combo combopos-6">
 <path d="M442,102 l-181,0" class="combo"/>
 <path d="M442,102 l181,0" class="combo"/>
 <rect rx="6" ry="6" x="431" y="93" width="22" height="18" class="combo"/>
 <text x="442" y="102" class="combo tap"><tspan style="font-size: 70%">&amp;caps_word</tspan></text>
 </g>
-<g class="combo combopos-7">
+<g class="combo combopos-5">
 <path d="M442,238 l-113,0" class="combo"/>
 <path d="M442,238 l113,0" class="combo"/>
 <rect rx="6" ry="6" x="431" y="229" width="22" height="18" class="combo"/>
 <a href="#Adj">
 <text x="442" y="238" class="combo tap layer-activator">Adj</text>
 </a></g>
-<g class="combo combopos-8">
+<g class="combo combopos-6">
 <rect rx="6" ry="6" x="193" y="93" width="22" height="18" class="combo"/>
 <a href="#Snipe">
 <text x="204" y="102" class="combo tap layer-activator">Snipe</text>
@@ -1253,27 +1226,19 @@ svg.keymap { font-family: "Meiryo", "Noto Sans CJK JP", sans-serif; }
 <text x="136" y="34" class="combo tap">Esc</text>
 </g>
 <g class="combo combopos-4">
-<rect rx="6" ry="6" x="805" y="161" width="22" height="18" class="combo"/>
-<text x="816" y="170" class="combo tap">HOME</text>
-</g>
-<g class="combo combopos-5">
-<rect rx="6" ry="6" x="57" y="161" width="22" height="18" class="combo"/>
-<text x="68" y="170" class="combo tap">END</text>
-</g>
-<g class="combo combopos-6">
 <path d="M442,102 l-181,0" class="combo"/>
 <path d="M442,102 l181,0" class="combo"/>
 <rect rx="6" ry="6" x="431" y="93" width="22" height="18" class="combo"/>
 <text x="442" y="102" class="combo tap"><tspan style="font-size: 70%">&amp;caps_word</tspan></text>
 </g>
-<g class="combo combopos-7">
+<g class="combo combopos-5">
 <path d="M442,238 l-113,0" class="combo"/>
 <path d="M442,238 l113,0" class="combo"/>
 <rect rx="6" ry="6" x="431" y="229" width="22" height="18" class="combo"/>
 <a href="#Adj">
 <text x="442" y="238" class="combo tap layer-activator">Adj</text>
 </a></g>
-<g class="combo combopos-8">
+<g class="combo combopos-6">
 <rect rx="6" ry="6" x="193" y="93" width="22" height="18" class="combo"/>
 <a href="#Snipe">
 <text x="204" y="102" class="combo tap layer-activator">Snipe</text>
@@ -1463,27 +1428,19 @@ svg.keymap { font-family: "Meiryo", "Noto Sans CJK JP", sans-serif; }
 <text x="136" y="34" class="combo tap">Esc</text>
 </g>
 <g class="combo combopos-4">
-<rect rx="6" ry="6" x="805" y="161" width="22" height="18" class="combo"/>
-<text x="816" y="170" class="combo tap">HOME</text>
-</g>
-<g class="combo combopos-5">
-<rect rx="6" ry="6" x="57" y="161" width="22" height="18" class="combo"/>
-<text x="68" y="170" class="combo tap">END</text>
-</g>
-<g class="combo combopos-6">
 <path d="M442,102 l-181,0" class="combo"/>
 <path d="M442,102 l181,0" class="combo"/>
 <rect rx="6" ry="6" x="431" y="93" width="22" height="18" class="combo"/>
 <text x="442" y="102" class="combo tap"><tspan style="font-size: 70%">&amp;caps_word</tspan></text>
 </g>
-<g class="combo combopos-7">
+<g class="combo combopos-5">
 <path d="M442,238 l-113,0" class="combo"/>
 <path d="M442,238 l113,0" class="combo"/>
 <rect rx="6" ry="6" x="431" y="229" width="22" height="18" class="combo"/>
 <a href="#Adj">
 <text x="442" y="238" class="combo tap layer-activator">Adj</text>
 </a></g>
-<g class="combo combopos-8">
+<g class="combo combopos-6">
 <rect rx="6" ry="6" x="193" y="93" width="22" height="18" class="combo"/>
 <a href="#Snipe">
 <text x="204" y="102" class="combo tap layer-activator">Snipe</text>
@@ -1673,27 +1630,19 @@ svg.keymap { font-family: "Meiryo", "Noto Sans CJK JP", sans-serif; }
 <text x="136" y="34" class="combo tap">Esc</text>
 </g>
 <g class="combo combopos-4">
-<rect rx="6" ry="6" x="805" y="161" width="22" height="18" class="combo"/>
-<text x="816" y="170" class="combo tap">HOME</text>
-</g>
-<g class="combo combopos-5">
-<rect rx="6" ry="6" x="57" y="161" width="22" height="18" class="combo"/>
-<text x="68" y="170" class="combo tap">END</text>
-</g>
-<g class="combo combopos-6">
 <path d="M442,102 l-181,0" class="combo"/>
 <path d="M442,102 l181,0" class="combo"/>
 <rect rx="6" ry="6" x="431" y="93" width="22" height="18" class="combo"/>
 <text x="442" y="102" class="combo tap"><tspan style="font-size: 70%">&amp;caps_word</tspan></text>
 </g>
-<g class="combo combopos-7">
+<g class="combo combopos-5">
 <path d="M442,238 l-113,0" class="combo"/>
 <path d="M442,238 l113,0" class="combo"/>
 <rect rx="6" ry="6" x="431" y="229" width="22" height="18" class="combo"/>
 <a href="#Adj">
 <text x="442" y="238" class="combo tap layer-activator">Adj</text>
 </a></g>
-<g class="combo combopos-8">
+<g class="combo combopos-6">
 <rect rx="6" ry="6" x="193" y="93" width="22" height="18" class="combo"/>
 <a href="#Snipe">
 <text x="204" y="102" class="combo tap layer-activator">Snipe</text>
@@ -1773,11 +1722,11 @@ svg.keymap { font-family: "Meiryo", "Noto Sans CJK JP", sans-serif; }
 </g>
 <g transform="translate(714, 102)" class="key keypos-17">
 <rect rx="6" ry="6" x="-32" y="-32" width="64" height="64" class="key"/>
-<text x="0" y="0" class="key tap">↓</text>
+<text x="0" y="0" class="key tap">↑</text>
 </g>
 <g transform="translate(782, 102)" class="key keypos-18">
 <rect rx="6" ry="6" x="-32" y="-32" width="64" height="64" class="key"/>
-<text x="0" y="0" class="key tap">↑</text>
+<text x="0" y="0" class="key tap">↓</text>
 </g>
 <g transform="translate(850, 102)" class="key keypos-19">
 <rect rx="6" ry="6" x="-32" y="-32" width="64" height="64" class="key"/>
@@ -1807,9 +1756,9 @@ svg.keymap { font-family: "Meiryo", "Noto Sans CJK JP", sans-serif; }
 <rect rx="6" ry="6" x="-32" y="-32" width="64" height="64" class="key"/>
 <text x="0" y="0" class="key tap">F12</text>
 </g>
-<g transform="translate(646, 170)" class="key trans keypos-26">
-<rect rx="6" ry="6" x="-32" y="-32" width="64" height="64" class="key trans"/>
-<text x="0" y="0" class="key trans tap">▽</text>
+<g transform="translate(646, 170)" class="key keypos-26">
+<rect rx="6" ry="6" x="-32" y="-32" width="64" height="64" class="key"/>
+<text x="0" y="0" class="key tap">HOME</text>
 </g>
 <g transform="translate(714, 170)" class="key keypos-27">
 <rect rx="6" ry="6" x="-32" y="-32" width="64" height="64" class="key"/>
@@ -1819,9 +1768,9 @@ svg.keymap { font-family: "Meiryo", "Noto Sans CJK JP", sans-serif; }
 <rect rx="6" ry="6" x="-32" y="-32" width="64" height="64" class="key"/>
 <text x="0" y="0" class="key tap">PgUp</text>
 </g>
-<g transform="translate(850, 170)" class="key trans keypos-29">
-<rect rx="6" ry="6" x="-32" y="-32" width="64" height="64" class="key trans"/>
-<text x="0" y="0" class="key trans tap">▽</text>
+<g transform="translate(850, 170)" class="key keypos-29">
+<rect rx="6" ry="6" x="-32" y="-32" width="64" height="64" class="key"/>
+<text x="0" y="0" class="key tap">END</text>
 </g>
 <g transform="translate(34, 238)" class="key trans keypos-30">
 <rect rx="6" ry="6" x="-32" y="-32" width="64" height="64" class="key trans"/>
@@ -1883,27 +1832,19 @@ svg.keymap { font-family: "Meiryo", "Noto Sans CJK JP", sans-serif; }
 <text x="136" y="34" class="combo tap">Esc</text>
 </g>
 <g class="combo combopos-4">
-<rect rx="6" ry="6" x="805" y="161" width="22" height="18" class="combo"/>
-<text x="816" y="170" class="combo tap">HOME</text>
-</g>
-<g class="combo combopos-5">
-<rect rx="6" ry="6" x="57" y="161" width="22" height="18" class="combo"/>
-<text x="68" y="170" class="combo tap">END</text>
-</g>
-<g class="combo combopos-6">
 <path d="M442,102 l-181,0" class="combo"/>
 <path d="M442,102 l181,0" class="combo"/>
 <rect rx="6" ry="6" x="431" y="93" width="22" height="18" class="combo"/>
 <text x="442" y="102" class="combo tap"><tspan style="font-size: 70%">&amp;caps_word</tspan></text>
 </g>
-<g class="combo combopos-7">
+<g class="combo combopos-5">
 <path d="M442,238 l-113,0" class="combo"/>
 <path d="M442,238 l113,0" class="combo"/>
 <rect rx="6" ry="6" x="431" y="229" width="22" height="18" class="combo"/>
 <a href="#Adj">
 <text x="442" y="238" class="combo tap layer-activator">Adj</text>
 </a></g>
-<g class="combo combopos-8">
+<g class="combo combopos-6">
 <rect rx="6" ry="6" x="193" y="93" width="22" height="18" class="combo"/>
 <a href="#Snipe">
 <text x="204" y="102" class="combo tap layer-activator">Snipe</text>
@@ -2116,27 +2057,19 @@ svg.keymap { font-family: "Meiryo", "Noto Sans CJK JP", sans-serif; }
 <text x="136" y="34" class="combo tap">Esc</text>
 </g>
 <g class="combo combopos-4">
-<rect rx="6" ry="6" x="805" y="161" width="22" height="18" class="combo"/>
-<text x="816" y="170" class="combo tap">HOME</text>
-</g>
-<g class="combo combopos-5">
-<rect rx="6" ry="6" x="57" y="161" width="22" height="18" class="combo"/>
-<text x="68" y="170" class="combo tap">END</text>
-</g>
-<g class="combo combopos-6">
 <path d="M442,102 l-181,0" class="combo"/>
 <path d="M442,102 l181,0" class="combo"/>
 <rect rx="6" ry="6" x="431" y="93" width="22" height="18" class="combo"/>
 <text x="442" y="102" class="combo tap"><tspan style="font-size: 70%">&amp;caps_word</tspan></text>
 </g>
-<g class="combo combopos-7">
+<g class="combo combopos-5">
 <path d="M442,238 l-113,0" class="combo"/>
 <path d="M442,238 l113,0" class="combo"/>
 <rect rx="6" ry="6" x="431" y="229" width="22" height="18" class="combo"/>
 <a href="#Adj">
 <text x="442" y="238" class="combo tap layer-activator">Adj</text>
 </a></g>
-<g class="combo combopos-8">
+<g class="combo combopos-6">
 <rect rx="6" ry="6" x="193" y="93" width="22" height="18" class="combo"/>
 <a href="#Snipe">
 <text x="204" y="102" class="combo tap layer-activator">Snipe</text>
@@ -2226,25 +2159,30 @@ svg.keymap { font-family: "Meiryo", "Noto Sans CJK JP", sans-serif; }
 <rect rx="6" ry="6" x="-32" y="-32" width="64" height="64" class="key trans"/>
 <text x="0" y="0" class="key trans tap">▽</text>
 </g>
-<g transform="translate(34, 170)" class="key trans keypos-20">
-<rect rx="6" ry="6" x="-32" y="-32" width="64" height="64" class="key trans"/>
-<text x="0" y="0" class="key trans tap">▽</text>
+<g transform="translate(34, 170)" class="key shortcut keypos-20">
+<rect rx="6" ry="6" x="-32" y="-32" width="64" height="64" class="key shortcut"/>
+<text x="0" y="0" class="key shortcut tap">元に戻す</text>
+<text x="0" y="30" class="key shortcut hold">⌘Z</text>
 </g>
-<g transform="translate(102, 170)" class="key trans keypos-21">
-<rect rx="6" ry="6" x="-32" y="-32" width="64" height="64" class="key trans"/>
-<text x="0" y="0" class="key trans tap">▽</text>
+<g transform="translate(102, 170)" class="key shortcut keypos-21">
+<rect rx="6" ry="6" x="-32" y="-32" width="64" height="64" class="key shortcut"/>
+<text x="0" y="0" class="key shortcut tap">切り取り</text>
+<text x="0" y="30" class="key shortcut hold">⌘X</text>
 </g>
-<g transform="translate(170, 170)" class="key trans keypos-22">
-<rect rx="6" ry="6" x="-32" y="-32" width="64" height="64" class="key trans"/>
-<text x="0" y="0" class="key trans tap">▽</text>
+<g transform="translate(170, 170)" class="key shortcut keypos-22">
+<rect rx="6" ry="6" x="-32" y="-32" width="64" height="64" class="key shortcut"/>
+<text x="0" y="0" class="key shortcut tap">コピー</text>
+<text x="0" y="30" class="key shortcut hold">⌘C</text>
 </g>
-<g transform="translate(238, 170)" class="key trans keypos-23">
-<rect rx="6" ry="6" x="-32" y="-32" width="64" height="64" class="key trans"/>
-<text x="0" y="0" class="key trans tap">▽</text>
+<g transform="translate(238, 170)" class="key shortcut keypos-23">
+<rect rx="6" ry="6" x="-32" y="-32" width="64" height="64" class="key shortcut"/>
+<text x="0" y="0" class="key shortcut tap">貼り付け</text>
+<text x="0" y="30" class="key shortcut hold">⌘V</text>
 </g>
-<g transform="translate(306, 170)" class="key trans keypos-24">
-<rect rx="6" ry="6" x="-32" y="-32" width="64" height="64" class="key trans"/>
-<text x="0" y="0" class="key trans tap">▽</text>
+<g transform="translate(306, 170)" class="key shortcut keypos-24">
+<rect rx="6" ry="6" x="-32" y="-32" width="64" height="64" class="key shortcut"/>
+<text x="0" y="0" class="key shortcut tap">やり直し</text>
+<text x="0" y="30" class="key shortcut hold">⇧⌘Z</text>
 </g>
 <g transform="translate(578, 170)" class="key trans keypos-25">
 <rect rx="6" ry="6" x="-32" y="-32" width="64" height="64" class="key trans"/>
@@ -2327,27 +2265,19 @@ svg.keymap { font-family: "Meiryo", "Noto Sans CJK JP", sans-serif; }
 <text x="136" y="34" class="combo tap">Esc</text>
 </g>
 <g class="combo combopos-4">
-<rect rx="6" ry="6" x="805" y="161" width="22" height="18" class="combo"/>
-<text x="816" y="170" class="combo tap">HOME</text>
-</g>
-<g class="combo combopos-5">
-<rect rx="6" ry="6" x="57" y="161" width="22" height="18" class="combo"/>
-<text x="68" y="170" class="combo tap">END</text>
-</g>
-<g class="combo combopos-6">
 <path d="M442,102 l-181,0" class="combo"/>
 <path d="M442,102 l181,0" class="combo"/>
 <rect rx="6" ry="6" x="431" y="93" width="22" height="18" class="combo"/>
 <text x="442" y="102" class="combo tap"><tspan style="font-size: 70%">&amp;caps_word</tspan></text>
 </g>
-<g class="combo combopos-7">
+<g class="combo combopos-5">
 <path d="M442,238 l-113,0" class="combo"/>
 <path d="M442,238 l113,0" class="combo"/>
 <rect rx="6" ry="6" x="431" y="229" width="22" height="18" class="combo"/>
 <a href="#Adj">
 <text x="442" y="238" class="combo tap layer-activator">Adj</text>
 </a></g>
-<g class="combo combopos-8">
+<g class="combo combopos-6">
 <rect rx="6" ry="6" x="193" y="93" width="22" height="18" class="combo"/>
 <a href="#Snipe">
 <text x="204" y="102" class="combo tap layer-activator">Snipe</text>
@@ -2536,27 +2466,19 @@ svg.keymap { font-family: "Meiryo", "Noto Sans CJK JP", sans-serif; }
 <text x="136" y="34" class="combo tap">Esc</text>
 </g>
 <g class="combo combopos-4">
-<rect rx="6" ry="6" x="805" y="161" width="22" height="18" class="combo"/>
-<text x="816" y="170" class="combo tap">HOME</text>
-</g>
-<g class="combo combopos-5">
-<rect rx="6" ry="6" x="57" y="161" width="22" height="18" class="combo"/>
-<text x="68" y="170" class="combo tap">END</text>
-</g>
-<g class="combo combopos-6">
 <path d="M442,102 l-181,0" class="combo"/>
 <path d="M442,102 l181,0" class="combo"/>
 <rect rx="6" ry="6" x="431" y="93" width="22" height="18" class="combo"/>
 <text x="442" y="102" class="combo tap"><tspan style="font-size: 70%">&amp;caps_word</tspan></text>
 </g>
-<g class="combo combopos-7">
+<g class="combo combopos-5">
 <path d="M442,238 l-113,0" class="combo"/>
 <path d="M442,238 l113,0" class="combo"/>
 <rect rx="6" ry="6" x="431" y="229" width="22" height="18" class="combo"/>
 <a href="#Adj">
 <text x="442" y="238" class="combo tap layer-activator">Adj</text>
 </a></g>
-<g class="combo combopos-8">
+<g class="combo combopos-6">
 <rect rx="6" ry="6" x="193" y="93" width="22" height="18" class="combo"/>
 <a href="#Snipe">
 <text x="204" y="102" class="combo tap layer-activator">Snipe</text>

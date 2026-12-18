@@ -63,11 +63,11 @@ layers:
   - {t: ▽, type: trans}
   - 右クリ
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - {t: 元に戻す, h: ^Z, type: shortcut}
+  - {t: 切り取り, h: ^X, type: shortcut}
+  - {t: コピー, h: ^C, type: shortcut}
+  - {t: 貼り付け, h: ^V, type: shortcut}
+  - {t: やり直し, h: ^Y, type: shortcut}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -330,8 +330,8 @@ layers:
   - F5
   - F11
   - ←
-  - ↓
   - ↑
+  - ↓
   - →
   - F6
   - F7
@@ -339,10 +339,10 @@ layers:
   - F9
   - F10
   - F12
-  - {t: ▽, type: trans}
+  - HOME
   - PgDn
   - PgUp
-  - {t: ▽, type: trans}
+  - END
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -417,11 +417,11 @@ layers:
   - {t: ▽, type: trans}
   - 右クリ
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - {t: 元に戻す, h: ⌘Z, type: shortcut}
+  - {t: 切り取り, h: ⌘X, type: shortcut}
+  - {t: コピー, h: ⌘C, type: shortcut}
+  - {t: 貼り付け, h: ⌘V, type: shortcut}
+  - {t: やり直し, h: ⇧⌘Z, type: shortcut}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -489,10 +489,6 @@ combos:
   k: TAB
 - p: [1, 2]
   k: Esc
-- p: [29, 28]
-  k: HOME
-- p: [20, 21]
-  k: END
 - p: [13, 16]
   k: '&caps_word'
 - p: [34, 37]
