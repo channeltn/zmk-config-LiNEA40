@@ -1,4 +1,5 @@
 # keymap-drawer 設定（LiNEA40）
+# 凡例の表記：^=Ctrl ⇧=Shift ⌥=Option(Alt) ⌘=Command
 parse_config:
   preprocess: true
   skip_binding_parsing: false
@@ -15,9 +16,11 @@ parse_config:
     '&kp_exit_AML K': K
     '&kp_exit_AML L': L
     '&kp_exit_AML MINUS': '-'
+    # マウスボタン
     '&mkp MB1': 左クリ
     '&mkp MB2': 右クリ
     '&mkp MB3': 中クリ
+    # Mac用記号レイヤー：Option+Y = ¥
     '&kp LA(Y)': ¥
     # Adjレイヤー
     "&BTWin1_lay0": {t: "Win1", h: "BT0"}
@@ -27,6 +30,9 @@ parse_config:
     "&bootloader": "Boot"
     "&studio_unlock": "Studio"
     # ショートカット：上=説明、下=キー入力
+    # ※ Windows(WinNav)とMac(MacNav)で同じキーコードでも意味が異なるものは、
+    #    keymap側で別名(MAC_*)にして区別している
+    # --- Windows（WinNav / Adj）---
     "&kp LS(LC(TAB))": {t: "前のタブ", h: "^⇧Tab", type: shortcut}
     "&kp LC(TAB)": {t: "次のタブ", h: "^Tab", type: shortcut}
     "&kp LS(LC(T))": {t: "タブ復元", h: "^⇧T", type: shortcut}
@@ -51,6 +57,7 @@ parse_config:
     "&kp LC(BACKSPACE)": {t: "←1語削除", h: "^BS", type: shortcut}
     "&kp LC(DELETE)": {t: "1語削除→", h: "^Del", type: shortcut}
     "&kp LA(F4)": {t: "閉じる", h: "Alt+F4", type: shortcut}
+    # --- Mac（MacNav）---
     "&kp MAC_SPACE_L": {t: "←仮想DT", h: "^←", type: shortcut2}
     "&kp MAC_SPACE_R": {t: "仮想DT→", h: "^→", type: shortcut2}
     "&kp MAC_WORD_L": {t: "←1語", h: "⌥←", type: shortcut}
@@ -82,7 +89,11 @@ parse_config:
     "&kp LG(C)": {t: "コピー", h: "⌘C", type: shortcut}
     "&kp LG(V)": {t: "貼り付け", h: "⌘V", type: shortcut}
     "&kp LS(LG(Z))": {t: "やり直し", h: "⇧⌘Z", type: shortcut}
+    "&kp LC(A)": {t: "全選択", h: "^A", type: shortcut}
+    "&kp LG(A)": {t: "全選択", h: "⌘A", type: shortcut}
+    # Adjレイヤー
     "&kp LC(LG(S))": {t: "スリープ", h: "^⌘S", type: shortcut}
+  # キー名の表示対応。keymap-drawer標準の記号表に、独自の表記（かな/英数、修飾キーなど）を追加したもの
   zmk_keycode_map:
     EXCLAMATION: '!'
     EXCL: '!'
@@ -148,6 +159,7 @@ parse_config:
     NON_US_HASH: '#'
     NUHS: '#'
     TILDE2: '~'
+    # 独自の表記
     LANGUAGE_1: かな
     LANGUAGE_2: 英数
     LEFT_SHIFT: Shift
@@ -171,9 +183,11 @@ parse_config:
     PAGE_UP: PgUp
     PAGE_DOWN: PgDn
 draw_config:
+  # キーの大きさ（JSONレイアウトを使う場合は key_h が幅にも効く）
   key_w: 68
   key_h: 68
   split_gap: 40
+  # コンボ表示（小さめにして、キーの説明と重なりにくくする）
   combo_w: 22
   combo_h: 18
   n_columns: 1
