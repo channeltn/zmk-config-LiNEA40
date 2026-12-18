@@ -148,6 +148,11 @@
         13   // F位置      hml       │
         17   // K位置      hmr       │
         19   // MINUS位置  hmr       │
+        20   // Z位置      Undo      ┐ AML中の編集ショートカット
+        21   // X位置      Cut       │ （Win:Mse / Mac:MseMac）
+        22   // C位置      Copy      │ 押してもAMLを解除しない
+        23   // V位置      Paste     │
+        24   // B位置      Redo      │
         35   // SPACE,Shift         ┘
     >;
 };
@@ -206,16 +211,6 @@
         Escape {
             bindings = <&kp ESCAPE>;
             key-positions = <1 2>;
-        };
-
-        Home {
-            bindings = <&kp HOME>;
-            key-positions = <29 28>;
-        };
-
-        End {
-            bindings = <&kp END>;
-            key-positions = <20 21>;
         };
 
         CapsWord {
@@ -444,7 +439,7 @@
             bindings = <
 &trans  &trans  &trans  &trans  &trans                    &trans  &trans    &mkp MB3  &trans    &trans
 &trans  &trans  &trans  &trans  &trans                    &trans  &mkp MB1  &trans    &mkp MB2  &trans
-&trans  &trans  &trans  &trans  &trans                    &trans  &trans    &trans    &trans    &trans
+&kp LC(Z)  &kp LC(X)  &kp LC(C)  &kp LC(V)  &kp LC(Y)                    &trans  &trans    &trans    &trans    &trans
 &trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans            &trans    &trans    &trans
             >;
 
@@ -505,8 +500,8 @@
         Num {
             bindings = <
 &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp NUMBER_4  &kp NUMBER_5                    &kp NUMBER_6  &kp NUMBER_7  &kp NUMBER_8   &kp NUMBER_9  &kp NUMBER_0
-&kp F1        &kp F2        &kp F3        &kp F4        &kp F5                          &kp F11       &kp LEFT      &kp DOWN       &kp UP_ARROW  &kp RIGHT
-&kp F6        &kp F7        &kp F8        &kp F9        &kp F10                         &kp F12       &trans        &kp PAGE_DOWN  &kp PAGE_UP   &trans
+&kp F1        &kp F2        &kp F3        &kp F4        &kp F5                          &kp F11       &kp LEFT      &kp UP_ARROW       &kp DOWN  &kp RIGHT
+&kp F6        &kp F7        &kp F8        &kp F9        &kp F10                         &kp F12       &kp HOME        &kp PAGE_DOWN  &kp PAGE_UP   &kp END
 &trans        &trans        &trans        &trans        &trans        &trans    &trans  &trans                      &trans         &trans        &trans
             >;
 
@@ -527,7 +522,7 @@
             bindings = <
 &trans  &trans  &trans  &trans  &trans                    &trans  &trans    &mkp MB3  &trans    &trans
 &trans  &trans  &trans  &trans  &trans                    &trans  &mkp MB1  &trans    &mkp MB2  &trans
-&trans  &trans  &trans  &trans  &trans                    &trans  &trans    &trans    &trans    &trans
+&kp LG(Z)  &kp LG(X)  &kp LG(C)  &kp LG(V)  &kp LS(LG(Z))                    &trans  &trans    &trans    &trans    &trans
 &trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans            &trans    &trans    &trans
             >;
 
