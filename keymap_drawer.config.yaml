@@ -15,7 +15,6 @@ parse_config:
     '&kp_exit_AML K': K
     '&kp_exit_AML L': L
     '&kp_exit_AML MINUS': '-'
-    # マウスボタン
     '&mkp MB1': 左クリ
     '&mkp MB2': 右クリ
     '&mkp MB3': 中クリ
@@ -72,6 +71,17 @@ parse_config:
     "&kp LC(LA(LG(RIGHT_ARROW)))": {t: "右画面へ", h: "^⌥⌘→", type: shortcut}
     "&kp LG(DOWN_ARROW)": {t: "元の配置\nに戻す", h: "Win+↓", type: shortcut2}
     "&kp LC(LA(BACKSPACE))": {t: "元の配置\nに戻す", h: "^⌥⌫", type: shortcut2}
+    # AMLレイヤー(左手)：編集ショートカット
+    "&kp LC(Z)": {t: "元に戻す", h: "^Z", type: shortcut}
+    "&kp LC(X)": {t: "切り取り", h: "^X", type: shortcut}
+    "&kp LC(C)": {t: "コピー", h: "^C", type: shortcut}
+    "&kp LC(V)": {t: "貼り付け", h: "^V", type: shortcut}
+    "&kp LC(Y)": {t: "やり直し", h: "^Y", type: shortcut}
+    "&kp LG(Z)": {t: "元に戻す", h: "⌘Z", type: shortcut}
+    "&kp LG(X)": {t: "切り取り", h: "⌘X", type: shortcut}
+    "&kp LG(C)": {t: "コピー", h: "⌘C", type: shortcut}
+    "&kp LG(V)": {t: "貼り付け", h: "⌘V", type: shortcut}
+    "&kp LS(LG(Z))": {t: "やり直し", h: "⇧⌘Z", type: shortcut}
     "&kp LC(LG(S))": {t: "スリープ", h: "^⌘S", type: shortcut}
   zmk_keycode_map:
     EXCLAMATION: '!'
