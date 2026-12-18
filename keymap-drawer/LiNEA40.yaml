@@ -340,8 +340,8 @@ layers:
   - F10
   - F12
   - HOME
-  - PgDn
   - PgUp
+  - PgDn
   - END
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
