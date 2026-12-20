@@ -53,7 +53,7 @@ layers:
   - 中クリ
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: 全選択, h: ^A, type: shortcut}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -407,7 +407,7 @@ layers:
   - 中クリ
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: 全選択, h: ⌘A, type: shortcut}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
