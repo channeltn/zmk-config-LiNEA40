@@ -89,8 +89,6 @@ parse_config:
     "&kp LG(C)": {t: "コピー", h: "⌘C", type: shortcut}
     "&kp LG(V)": {t: "貼り付け", h: "⌘V", type: shortcut}
     "&kp LS(LG(Z))": {t: "やり直し", h: "⇧⌘Z", type: shortcut}
-    # "&kp LC(A)": {t: "全選択", h: "^A", type: shortcut}
-    # "&kp LG(A)": {t: "全選択", h: "⌘A", type: shortcut}
     # Adjレイヤー
     "&kp LC(LG(S))": {t: "スリープ", h: "^⌘S", type: shortcut}
   # キー名の表示対応。keymap-drawer標準の記号表に、独自の表記（かな/英数、修飾キーなど）を追加したもの
